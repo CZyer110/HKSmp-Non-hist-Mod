@@ -88,6 +88,26 @@ HKS_decisions = {
 			set_country_flag = show_industry_ranking
 		}	
 	}
+	HKS_show_change_tag_interface_decision = {
+		icon = GFX_decision_SWI_dismiss_council
+		available = {
+		}
+		visible = {
+			has_country_flag = host
+		}
+		
+		
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+		
+		priority = 90
+		
+		complete_effect = {
+			set_country_flag = show_change_tag_gui
+		}	
+	}
 	sooo_ai_to_player = {
 		name = sooo_ai_to_player_name
 		icon = GFX_decision_eng_trade_unions_demand

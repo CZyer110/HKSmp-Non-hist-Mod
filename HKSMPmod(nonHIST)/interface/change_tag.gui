@@ -42,7 +42,7 @@ guiTypes = {
 	}
 
 	containerWindowType = {
-		name = "peace_kick_player_entry"
+		name = "change_tag_entry"
 		position = { x = 0 y = 0 }
 		size = { width = 42 height = 65 }
 
