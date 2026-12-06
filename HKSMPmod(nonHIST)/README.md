@@ -16,6 +16,6 @@ CZyer founded and owns the HKSmp community and publishes the mod. Steam Workshop
 
 © 2025–2026 HKSmp contributors. All rights reserved in their respective original contributions, subject to applicable law and permissions.
 
-The [HKS Proprietary Mod License (HKS-PML v1.0)](LICENSE.txt) is pending rightsholder approval. It covers only authorized original contributions after adoption. See the [third-party notices](THIRD_PARTY_NOTICES.txt) for Toolpack, Horst Tool and other external material. HKSmp is an independent community project. “Official” refers to HKSmp and its authorized releases.
+The [HKS Proprietary Mod License (HKS-PML v1.0)](LICENSE.txt) is in effect for the authorized original contributions of CZyer, Kupina and Chaplygin. Coverage depends on the necessary rightsholder authorizations for each contribution. See the [third-party notices](THIRD_PARTY_NOTICES.txt) for Toolpack, Horst Tool and other external material. HKSmp is an independent community project. “Official” refers to HKSmp and its authorized releases.
 
 For licensing and other intellectual property inquiries, contact CZyer through the [official HKSmp Discord](https://discord.gg/gumWqBbFJ5).

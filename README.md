@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3536010404"><img alt="Steam Workshop" src="https://img.shields.io/badge/Steam-Workshop-1b2838?style=flat-square&amp;logo=steam&amp;logoColor=white"></a>
   <a href="https://discord.gg/gumWqBbFJ5"><img alt="Join HKSmp on Discord" src="https://img.shields.io/badge/HKSmp-Discord-5865f2?style=flat-square&amp;logo=discord&amp;logoColor=white"></a>
-  <a href="LICENSE.txt"><img alt="HKS-PML v1.0, pending rightsholder approval" src="https://img.shields.io/badge/HKS--PML_v1.0-pending_approval-a16207?style=flat-square"></a>
+  <a href="LICENSE.txt"><img alt="HKS-PML v1.0, authorized original contributions" src="https://img.shields.io/badge/HKS--PML_v1.0-authorized_contributions-18794e?style=flat-square"></a>
   <a href="https://github.com/CZyer110/HKSmp-Non-hist-Mod/commits/main/"><img alt="Active development" src="https://img.shields.io/badge/Development-active-18794e?style=flat-square"></a>
 </p>
 
@@ -29,6 +29,6 @@ CZyer founded and owns the HKSmp community and publishes the mod. Steam Workshop
 
 © 2025–2026 HKSmp contributors. All rights reserved in their respective original contributions, subject to applicable law and permissions.
 
-The [HKS Proprietary Mod License (HKS-PML v1.0)](LICENSE.txt) is pending rightsholder approval. Its scope is limited to authorized original contributions. The [third-party notices](<HKSMPmod(nonHIST)/THIRD_PARTY_NOTICES.txt>) identify external material, including Toolpack and Horst Tool, and describe how those rights are handled. Hearts of Iron IV is a Paradox Interactive game. “Official” refers to the HKSmp community project and its authorized releases. HKSmp is independent of Valve and Paradox Interactive.
+The [HKS Proprietary Mod License (HKS-PML v1.0)](LICENSE.txt) is in effect for the authorized original contributions of CZyer, Kupina and Chaplygin. Coverage depends on the necessary rightsholder authorizations for each contribution. The [third-party notices](<HKSMPmod(nonHIST)/THIRD_PARTY_NOTICES.txt>) identify external material, including Toolpack and Horst Tool, and describe how those rights are handled. Hearts of Iron IV is a Paradox Interactive game. “Official” refers to the HKSmp community project and its authorized releases. HKSmp is independent of Valve and Paradox Interactive.
 
 For copyright inquiries, licensing requests or other intellectual property questions, contact CZyer through the [official HKSmp Discord](https://discord.gg/gumWqBbFJ5).

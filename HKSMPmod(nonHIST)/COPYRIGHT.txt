@@ -16,10 +16,12 @@ contributions remain with their respective rightsholders as established
 by applicable law and agreements. The scope of any authority to license
 or enforce those rights is determined for each contribution.
 
-HKS Proprietary Mod License (HKS-PML v1.0) is pending rightsholder
-approval. See LICENSE.txt for scope and adoption, and
-THIRD_PARTY_NOTICES.txt for external material. Earlier lawful grants
-and applicable statutory rights remain available.
+The HKS Proprietary Mod License (HKS-PML v1.0) is in effect for the
+authorized original contributions of CZyer, Kupina and Chaplygin.
+Coverage depends on the necessary rightsholder authorizations for
+each contribution, including jointly owned material. See LICENSE.txt
+for scope and THIRD_PARTY_NOTICES.txt for external material. Earlier
+lawful grants and applicable statutory rights remain available.
 
 Official Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3536010404
 Official GitHub: https://github.com/CZyer110/HKSmp-Non-hist-Mod

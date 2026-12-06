@@ -2,13 +2,14 @@ HKS Proprietary Mod License (HKS-PML v1.0)
 HKSmp | Non-hist Mod
 Steam Workshop item 3536010404
 
-Status for this version of the project: Pending rightsholder approval.
-The terms below are proposed. A grant under this license takes effect
-for an identified contribution only when its respective rightsholder
-authorizes release under these terms and the publisher or that rightsholder
-expressly designates the contribution as released under these terms.
-Merely including this text establishes neither consent nor a grant.
-Other lawful permissions continue on their own terms.
+Status: In effect for authorized original contributions.
+HKSmp has adopted this license for original contributions by CZyer,
+Kupina and Chaplygin to the extent their respective rightsholders
+authorize release under these terms. Coverage is contribution-specific
+and requires all necessary authorizations for jointly owned material.
+Other original contributions are covered once their rightsholders
+authorize release under these terms and the contributions are expressly
+designated as covered. Other lawful permissions continue on their own terms.
 
 1. Scope and authority
 
