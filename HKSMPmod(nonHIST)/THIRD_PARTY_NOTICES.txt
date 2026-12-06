@@ -1,0 +1,57 @@
+HKSmp | Non-hist Mod
+Third-party notices
+
+External materials remain subject to the rights, terms and notices
+of their respective rightsholders. HKS-PML v1.0 applies only to
+authorized original contributions. Credits and source references
+provide attribution and identify material for rights review.
+
+Hearts of Iron IV
+
+The mod uses and modifies Hearts of Iron IV game material, including
+game and DLC-related files, graphics and interface elements. Rights
+in those materials remain with Paradox Interactive and its licensors.
+Hearts of Iron IV and Steam are identified for compatibility and
+distribution. HKSmp is an independent community project.
+
+Hearts of Iron IV terms: https://store.steampowered.com/eula/394360_eula_0
+Paradox Interactive User Agreement: https://legal.paradoxplaza.com/eula?locale=en
+Steam Subscriber Agreement: https://store.steampowered.com/subscriber_agreement/
+
+Toolpack and Horst Tool
+
+Toolpack, by pranksi, credits Dimitrus for Russian translation.
+Toolpack without the Errors, by marijn211, credits AP (ex1leduser)
+for Russian translation. The HKSmp integration contains features
+and assets consistent with that upstream branch. The imported
+revision and applicable redistribution permissions remain unconfirmed.
+https://steamcommunity.com/sharedfiles/filedetails/?id=1417069016
+https://steamcommunity.com/sharedfiles/filedetails/?id=2913150560
+
+The Horst Tool files are a separate host-tool integration. Relevant
+source references include HOST Tool 2.0, credited to Вадя ✓ and
+Mixatron, which in turn credits Dziggy's Host Tool (Updated), listed
+under Dziggy and vikkar. The exact upstream revision and applicable
+redistribution permissions for the bundled Horst Tool are unconfirmed.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3278142935
+https://steamcommunity.com/sharedfiles/filedetails/?id=2789662654
+
+HKSmp has integrated and modified the bundled host tools and added
+project-specific functions. Protected upstream material retains its
+own terms, including when mixed with HKSmp contributions in one file.
+
+Other source references
+
+The generic focus tree and RCP localisation include identifiers
+associated with Amazing_Adam's Generic Focus Tree Rework and its
+Random Country Placement lineage. The Colored Puppets integration
+has identifiers and a country roster consistent with Dziurkacz's
+Colored Puppets. The exact source revisions and redistribution
+permissions for these integrations remain unconfirmed.
+https://steamcommunity.com/sharedfiles/filedetails/?id=1815375450
+https://steamcommunity.com/sharedfiles/filedetails/?id=1085252317
+
+Artwork
+
+The provenance and reuse terms for portions of the legacy thumbnail,
+loading screens and other embedded artwork remain unconfirmed.
