@@ -6,5 +6,5 @@ tags={
 	"Balance"
 	"Fixes"
 }
-name="HKS MP nonhist"
+name="HKSmp | Non-hist Mod"
 supported_version="1.20.*"

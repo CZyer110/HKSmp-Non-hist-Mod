@@ -1,0 +1,29 @@
+HKSmp | Non-hist Mod
+Copyright and project credits
+
+© 2025–2026 HKSmp contributors. All rights reserved in their respective
+original contributions, subject to applicable law and permissions.
+
+HKSmp | Non-hist Mod is an official project of the HKSmp community.
+CZyer founded and owns the community and publishes the mod. Steam Workshop
+credits CZyer, Kupina and Chaplygin. The HKSmp Development Team includes
+these developers and other contributors whose work is recorded in the
+project history. The first publication of Workshop item 3536010404 was
+on 27 July 2025.
+
+Credits record contributions and project roles. Rights in original
+contributions remain with their respective rightsholders as established
+by applicable law and agreements. The scope of any authority to license
+or enforce those rights is determined for each contribution.
+
+HKS Proprietary Mod License (HKS-PML v1.0) is pending rightsholder
+approval. See LICENSE.txt for scope and adoption, and
+THIRD_PARTY_NOTICES.txt for external material. Earlier lawful grants
+and applicable statutory rights remain available.
+
+Official Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3536010404
+Official GitHub: https://github.com/CZyer110/HKSmp-Non-hist-Mod
+Official Discord: https://discord.gg/gumWqBbFJ5
+
+Contact CZyer through the official HKSmp Discord for copyright,
+licensing and other intellectual property inquiries.

@@ -1,0 +1,119 @@
+HKS Proprietary Mod License (HKS-PML v1.0)
+HKSmp | Non-hist Mod
+Steam Workshop item 3536010404
+
+Status for this version of the project: Pending rightsholder approval.
+The terms below are proposed. A grant under this license takes effect
+for an identified contribution only when its respective rightsholder
+authorizes release under these terms and the publisher or that rightsholder
+expressly designates the contribution as released under these terms.
+Merely including this text establishes neither consent nor a grant.
+Other lawful permissions continue on their own terms.
+
+1. Scope and authority
+
+This license applies to copyright-protected original contributions to
+HKSmp | Non-hist Mod released under these terms with the authority of
+their respective rightsholders (Covered Material). Covered Material may
+include original code, scripts, artwork, interface designs, text and
+localisation. For adaptations, coverage extends only to independently
+protectable original additions that the relevant rightsholder is entitled
+to license. Each grant comes from the relevant rightsholder, directly
+or through an authorized representative. Credits and publisher status
+identify project roles. Licensing authority depends on the applicable
+rights and agreements.
+
+Paradox Interactive materials, third-party materials, public-domain
+matter and elements outside copyright protection are outside the scope
+of this license. This includes ideas, methods, facts and game mechanics
+as such, where they are outside copyright protection. The applicable
+rights, permissions and notices govern their respective material,
+including in files that combine multiple sources. See COPYRIGHT.txt
+and THIRD_PARTY_NOTICES.txt.
+
+2. Player permissions
+
+Each rightsholder grants you a worldwide, royalty-free, non-exclusive,
+non-transferable and non-sublicensable license to download, install,
+store, load and run Covered Material obtained through an authorized
+channel in a lawfully accessible copy of Hearts of Iron IV for personal,
+non-commercial play. This includes making the copies reasonably
+necessary to install and use the mod on your devices, keeping a
+personal backup, adjusting your settings and making private local
+adaptations for such play. You may host or join non-commercial
+multiplayer sessions in which participants obtain their own authorized
+copies. You may share screenshots, videos and streams depicting
+Covered Material as part of non-commercial play, subject to applicable
+game, platform and third-party terms. The grant runs for the duration
+of the applicable copyright, subject to section 6 and mandatory law.
+
+3. Redistribution, reuse and attribution
+
+Rights in Covered Material are reserved except as permitted by
+sections 2 and 5 or by written permission under section 4. Where
+rightsholder permission is required, obtain it before you:
+
+(a) reproduce, redistribute, mirror, re-upload, transmit or make
+    available Covered Material, including on Steam Workshop, another
+    repository or a file-sharing service;
+(b) extract, adapt, port, translate, bundle or incorporate Covered
+    Material or a protected part of it in another work for distribution,
+    or distribute a derivative work containing it; or
+(c) sell, paywall, sublicense or otherwise commercially exploit
+    Covered Material.
+
+Preserve applicable copyright, license and author-credit notices on
+permitted copies of Covered Material, subject to section 5. For
+separately authorized distribution, credit the relevant contributors
+and identify changes as required by the authorization or applicable
+law. Avoid false claims of authorship, ownership or endorsement.
+
+Official releases are issued or expressly designated by the HKSmp
+publisher. The official Workshop item is 3536010404. Label any
+permitted independent release as unofficial and avoid presenting it as
+an HKSmp release. Honest reference to the project, including compatibility
+information and linking to official channels, remains available. This
+license grants no trademark or other branding rights.
+
+4. Requests for additional permission
+
+Contact CZyer through the official HKSmp Discord at
+https://discord.gg/gumWqBbFJ5. Identify the material or file paths,
+the proposed changes and use, the channels of distribution, any
+commercial element and the proposed credit. Obtain express written
+permission from the relevant rightsholder or their authorized
+representative where required. CZyer coordinates requests. Obtain any
+required third-party permission separately. Public access, attribution
+and silence do not grant permission.
+
+5. Platform terms, existing rights and statutory exceptions
+
+The Steam Subscriber Agreement, applicable Steam Workshop terms,
+GitHub Terms of Service and Paradox Interactive User Agreement remain
+applicable according to their terms, including applicable grants to
+Valve, GitHub, Paradox and other entitled parties. This license
+preserves applicable rights and obligations under those terms. These
+include the rights to view and fork the public repository through
+GitHub's service and to use, display, perform and reproduce content
+through its functionality to the extent allowed under its terms.
+Public access and the in-service fork permission provide no separate
+grant for external redistribution or reuse.
+
+This license preserves mandatory legal protections, including consumer
+protections and mandatory lawful-user rights in computer programs.
+Applicable copyright exceptions and limitations, public-domain use,
+independent creation and other statutory rights or remedies remain
+available. Author moral rights remain governed by applicable law.
+Separate permissions and earlier lawful grants remain subject to
+their own terms.
+
+6. Release and breach
+
+Version 1.0 applies to Covered Material released under it. A later
+license version or the addition of this notice to a current release
+has no retroactive effect on rights already lawfully obtained. Rights
+under section 2 end for the affected Covered Material on a material
+breach to the extent permitted by applicable law. The relevant
+rightsholder may reinstate them in writing. Sections 3 through 6
+continue to apply as relevant, subject to section 5. If a provision
+is unenforceable, the remainder applies to the extent permitted by law.
