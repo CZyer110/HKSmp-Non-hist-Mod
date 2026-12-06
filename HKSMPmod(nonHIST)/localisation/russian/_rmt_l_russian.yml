@@ -1,4 +1,7 @@
 ﻿l_russian:
+ horsttool_on:0 "Хорстул: £trigger_yes"
+ horsttool_off:0 "Хорстул: £trigger_no"
+ pause_text:0 "Пауза"
  
  rmt_on:0 "Инструмент управления ресурсами: £trigger_yes"
  rmt_off:0 "Инструмент управления ресурсами: £trigger_no"

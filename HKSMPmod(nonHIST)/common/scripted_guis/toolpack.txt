@@ -202,6 +202,15 @@ scripted_gui = {
 					clr_country_flag = cct_enabled
 				}
 			}
+			Horsttool_open_click = {
+				if = {
+					limit = { NOT = { has_country_flag = transfer_enabled } }
+					set_country_flag = transfer_enabled
+				}
+				else = {
+					clr_country_flag = transfer_enabled
+				}
+			}
 		}
 
 		triggers = {
@@ -306,6 +315,12 @@ scripted_gui = {
 				has_country_flag = tp_page_2
 			}
 			cct_title_visible = {
+				has_country_flag = tp_page_2
+			}
+			Horsttool_open_visible = {
+				has_country_flag = tp_page_2
+			}
+			Horsttool_title_visible = {
 				has_country_flag = tp_page_2
 			}
 		}

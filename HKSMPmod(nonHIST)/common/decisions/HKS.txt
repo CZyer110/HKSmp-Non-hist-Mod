@@ -69,7 +69,7 @@ HKS_decisions = {
             factor = 0
         }
     }
-	HKS_interface = {
+	HKS_show_industry_interface = {
 		icon = GFX_decision_generic_unknown
 		available = {
 		}

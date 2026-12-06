@@ -1,4 +1,17 @@
 defined_text = {
+	name = HORSTTOOL_ACTIVITY
+
+	text = {
+		trigger = {
+			has_country_flag = transfer_enabled
+		}
+		localization_key = horsttool_on
+	}
+	text = {
+		localization_key = horsttool_off
+	}
+}
+defined_text = {
 	name = RMT_ACTIVITY
 
 	text = {

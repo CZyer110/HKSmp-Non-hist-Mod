@@ -1,28 +1,4 @@
 scripted_gui = {
-		
-	tool_open= { 
-		context_type = player_context
-		window_name = "horsttool_open_container"
-		visible = {	has_country_flag = host	}
-		effects = {
-			tool_open_click = {
-				if = {
-					limit = { ROOT = { NOT = { has_country_flag = transfer_enabled } } }
-					ROOT = { set_country_flag = transfer_enabled }
-				}
-				else = {
-					ROOT = { clr_country_flag = transfer_enabled }
-				}
-			}
-		}
-		triggers = {
-			tool_open_click_enabled = {
-				always = yes
-			}
-		}
-	}
-	
-	
 	st_country_powers = {	
 		context_type = selected_state_context	
 		window_name = "horsttool_container"	
@@ -317,6 +293,9 @@ scripted_gui = {
 				owner = { 				
 				set_temp_variable = { ROOT.marks = this}	var:marks = { news_event = { id = news.4004 } }	DDR = {change_tag_from =var:marks}
 				}			
+			}
+			change_tag_open_click = {
+				owner = { set_country_flag = show_change_tag_gui }
 			}
 			change_host_nation_click = {
 				ROOT = { clr_country_flag = host }

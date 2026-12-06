@@ -1,0 +1,50 @@
+scripted_gui = {
+	change_tag_gui = {
+		context_type = player_context
+		window_name = "change_tag_main_container"
+
+		visible = {
+			has_country_flag = show_change_tag_gui
+			is_ai = no
+		}
+
+		dynamic_lists = {
+			change_tag_grid = {
+				array = global.exist_countries
+				change_scope = yes
+				entry_container = "peace_kick_player_entry"
+			}
+		}
+
+		properties = {
+			change_tag_button = {
+				image = "[This.GetFlag]"
+			}
+		}
+
+		effects = {
+			change_tag_button_click = {
+				ROOT = { clr_country_flag = show_change_tag_gui }
+				set_temp_variable = { ROOT.marks = this }
+				var:marks = { 
+					if = {
+						limit = { ROOT = { has_country_flag = host } }
+						every_country = {
+							clr_country_flag = host
+							clr_country_flag = tp_is_host
+						}
+						set_variable = { global.toolpack_owner = THIS }
+						set_variable = { marked_states = 0 }
+						set_country_flag = host
+						set_country_flag = tp_is_host
+					}
+					change_tag_from = ROOT
+					#var:marks = { change_tag_from = ROOT }
+				}
+			}
+			close_button_click = {
+                clr_country_flag = show_change_tag_gui
+            }
+		}
+	}
+}

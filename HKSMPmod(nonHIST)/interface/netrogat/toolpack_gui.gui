@@ -436,6 +436,28 @@ guiTypes = {
 		format = center
 		alwaystransparent = yes
 	}
+	
+### Horsttool menu ###
+
+	buttonType = {
+		name = "Horsttool_open"
+		quadTextureSprite = "GFX_generic_text_bg_203"
+		position = { x = 25 y = 230 }
+		#shortcut = "ctrl+alt+a"
+		clicksound = click_ok
+		oversound = ui_menu_over
+	}
+
+	instantTextboxType = {
+		position = {x = 0 y = 234 }
+		name = "Horsttool_title"
+		font = "hoi_18mbs"
+		text = "[HORSTTOOL_ACTIVITY]"
+		maxWidth = 250
+		maxHeight = 23
+		format = center
+		alwaystransparent = yes
+	}
 }
 
 #########################################

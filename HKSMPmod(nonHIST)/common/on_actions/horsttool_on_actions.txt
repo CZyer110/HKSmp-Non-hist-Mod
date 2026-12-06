@@ -3,14 +3,23 @@ on_actions = {
         effect = {
             ROOT = {
                 every_controlled_state = {
-                    limit = { NOT = {is_core_of = ROOT} }   # только неосновные регионы
+                    limit = { NOT = {is_core_of = ROOT} } 
                     add_compliance = 50
                 }
             }
         }
     }
+
 	on_startup = {
 		effect = {
+			every_country = {
+				limit = {
+					exists = yes
+					#is_ai = no 
+				}
+				add_to_array = { global.exist_countries = THIS }
+			}
+			
 			if = {
 				limit = {has_game_rule = {rule = horst_host_country option = GER}}
 				set_variable={host = GER.id}
@@ -147,5 +156,17 @@ on_actions = {
 			}
 		}
 	}
+	on_monthly = {
+        effect = {
+			clear_array = global.exist_countries
+            every_country = {
+				limit = {
+					exists = yes
+					#is_ai = no 
+				}
+				add_to_array = { global.exist_countries = THIS }
+			}
+        }
+    }
 } 
 

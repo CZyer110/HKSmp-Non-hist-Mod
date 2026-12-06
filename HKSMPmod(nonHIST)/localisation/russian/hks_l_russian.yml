@@ -5,6 +5,7 @@
  custom_status_major_loc: "§GМажор§!"
  custom_status_minor_loc: "§GМинор§!"
  custom_status_factories_loc: "§Y[?f_temp|0]§! фабрик"
+ CHANGE_TAG_COUNTRY_TT: "[This.GetNameWithFlag]"
  joining_rule_countries_limit: "Лимит стран в альянсе"
  war_declaration_rule_limit: "Лимит войн альянсов"
 
@@ -46,7 +47,7 @@
  HKS_decisions: "HKS Mp"
  HKS_decisions_desc: "Сейчас тулпак у [?global.toolpack_owner.GetName]"
  HKS_xp_mio: "Опыт для шаблонов"
- HKS_interface: "Открыть рейтинг мировых держав"
+ HKS_show_industry_interface: "Открыть рейтинг мировых держав"
  HKS_give_me_horsttool: "Забрать тулпак"
  
  HKS_add_convoy: "Получить конвой"
