@@ -1,4 +1,6 @@
-NDefines.NGame.GAME_SPEED_SECONDS = { 0.8, 0.2, 0.1, 0.05, 0.0 }
+NDefines.NGame.GAME_SPEED_SECONDS = { 0.8, 0.3, 0.15, 0.075, 0.0 }
+NDefines.NOperatives.INTEL_NETWORK_INTELLIGENCE_AGENCY_DEFENSE_TO_DETECTION_FACTOR = 5.0 -- 2.0 ванила --- влияние контр сети на поимку
+NDefines.NOperatives.INTEL_NETWORK_DETECTION_GLOBAL_FACTOR = 0.01 -- 0.01 ванила --- общее влияние на поимку
 NDefines.NFactions.FACTION_INITIATIVE_CHANGE_RULE_COST = 0
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_GROUP_COST = 1
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_CHANGE_COST = 1

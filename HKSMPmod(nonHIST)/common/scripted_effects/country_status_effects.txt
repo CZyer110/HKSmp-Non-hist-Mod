@@ -51,7 +51,7 @@ calculate_custom_statuses_effect = {
     
     # НАХОДИМ ЛИМИТЫ -----------------------------------------------------------
     set_variable = { global.supermajor_threshold_up = global.max_factories_var }
-    multiply_variable = { global.supermajor_threshold_up = 0.6 }
+    multiply_variable = { global.supermajor_threshold_up = 0.65 }
     set_variable = { global.major_threshold_up = global.max_factories_var }
     multiply_variable = { global.major_threshold_up = 0.3 }
     
@@ -67,7 +67,7 @@ calculate_custom_statuses_effect = {
 			limit = {
 				OR = {
 					is_core_of = PREV
-					compliance > 40
+					compliance > 30
 				}
 			}
             PREV = {
@@ -116,28 +116,28 @@ calculate_custom_statuses_effect = {
             set_country_flag = custom_status_minor
             news_event = { id = country_status_events.4 days = 4 }
         }
-        else_if = {                                                               # Мажор -> Сверхмажор
-            limit = {
-                is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
-                check_variable = { f_temp > global.supermajor_threshold_up }
-                has_country_flag = custom_status_major
-				NOT = { has_country_flag = custom_status_supermajor }
-            }
-            clr_country_flag = custom_status_major
-            set_country_flag = custom_status_supermajor
-            news_event = { id = country_status_events.1 days = 1 }
-        }
-        else_if = {                                                               # Сверхмажор -> Мажор
-            limit = {
-                is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
-                check_variable = { f_temp < global.supermajor_threshold_down }
-                has_country_flag = custom_status_supermajor
-				NOT = { has_country_flag = custom_status_major }
-            }
-            clr_country_flag = custom_status_supermajor
-            set_country_flag = custom_status_major
-            news_event = { id = country_status_events.2 days = 2 }
-        }
+        #else_if = {                                                               # Мажор -> Сверхмажор
+        #    limit = {
+        #        is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
+        #        check_variable = { f_temp > global.supermajor_threshold_up }
+        #        has_country_flag = custom_status_major
+		#		NOT = { has_country_flag = custom_status_supermajor }
+        #    }
+        #    clr_country_flag = custom_status_major
+        #    set_country_flag = custom_status_supermajor
+        #    news_event = { id = country_status_events.1 days = 1 }
+        #}
+        #else_if = {                                                               # Сверхмажор -> Мажор            ######  ВЫРЕЗАНО ######
+        #    limit = {
+        #        is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
+        #        check_variable = { f_temp < global.supermajor_threshold_down }
+        #        has_country_flag = custom_status_supermajor
+		#		NOT = { has_country_flag = custom_status_major }
+        #    }
+        #    clr_country_flag = custom_status_supermajor
+        #    set_country_flag = custom_status_major
+        #    news_event = { id = country_status_events.2 days = 2 }
+        #}
         else_if = {                                                               # Минор -> Мажор
             limit = {
                 is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
