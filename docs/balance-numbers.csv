@@ -1,0 +1,1258 @@
+﻿Категория,Тег страны,Название,ID объекта,Параметр,Ваниль 1.20.1,GitHub 309924c,Изменение,Единицы,Workshop 2.5.1 (отличия),Источник в моде
+Глобальные настройки,,,NDefines.NBuildings.SAM_MISSION_SUPERIORITY,$значение,5,1000,995,игровое значение,,common/defines/HKS_defines.lua:34
+Глобальные настройки,,,NDefines.NCountry.EVENT_PROCESS_OFFSET,$значение,20,30,10,дн.,,common/defines/HKS_defines.lua:15
+Глобальные настройки,,,NDefines.NCountry.SPECIAL_FORCES_CAP_BASE,$значение,5,1,-4,% (изменение в п.п.),,common/defines/HKS_defines.lua:32
+Глобальные настройки,,,NDefines.NFactions.FACTION_INITIATIVE_CHANGE_RULE_COST,$значение,1,0,-1,игровое значение,,common/defines/HKS_defines.lua:4
+Глобальные настройки,,,NDefines.NFocus.MAX_SAVED_FOCUS_PROGRESS,$значение,10,35,25,дн. накопленного прогресса,,common/defines/HKS_defines.lua:31
+Глобальные настройки,,,NDefines.NGame.GAME_SPEED_SECONDS,Уровень скорости 1,2,0.8,-1.2,сек.,,common/defines/HKS_defines.lua:1
+Глобальные настройки,,,NDefines.NGame.GAME_SPEED_SECONDS,Уровень скорости 2,0.5,0.3,-0.2,сек.,0.2,common/defines/HKS_defines.lua:1
+Глобальные настройки,,,NDefines.NGame.GAME_SPEED_SECONDS,Уровень скорости 3,0.2,0.15,-0.05,сек.,0.1,common/defines/HKS_defines.lua:1
+Глобальные настройки,,,NDefines.NGame.GAME_SPEED_SECONDS,Уровень скорости 4,0.1,0.075,-0.025,сек.,0.05,common/defines/HKS_defines.lua:1
+Глобальные настройки,,,NDefines.NGame.LAG_DAYS_FOR_LOWER_SPEED,$значение,10,1000,990,дн.,,common/defines/HKS_defines.lua:22
+Глобальные настройки,,,NDefines.NGame.LAG_DAYS_FOR_PAUSE,$значение,25,1100,1075,дн.,,common/defines/HKS_defines.lua:23
+Глобальные настройки,,,NDefines.NGame.MESSAGE_TIMEOUT_DAYS,$значение,60,5,-55,дн.,,common/defines/HKS_defines.lua:24
+Глобальные настройки,,,NDefines.NMilitary.AIR_EQUIPMENT_BASE_COST,$значение,25,1,-24,ед. опыта,,common/defines/HKS_defines.lua:29
+Глобальные настройки,,,NDefines.NMilitary.AIR_EQUIPMENT_RAMP_COST,$значение,5,1,-4,ед. опыта,,common/defines/HKS_defines.lua:30
+Глобальные настройки,,,NDefines.NMilitary.BASE_DIVISION_BRIGADE_CHANGE_COST,$значение,5,1,-4,ед. опыта,,common/defines/HKS_defines.lua:6
+Глобальные настройки,,,NDefines.NMilitary.BASE_DIVISION_BRIGADE_GROUP_COST,$значение,20,1,-19,ед. опыта,,common/defines/HKS_defines.lua:5
+Глобальные настройки,,,NDefines.NMilitary.BASE_DIVISION_SUPPORT_SLOT_COST,$значение,10,1,-9,ед. опыта,,common/defines/HKS_defines.lua:7
+Глобальные настройки,,,NDefines.NMilitary.LAND_EQUIPMENT_BASE_COST,$значение,10,1,-9,ед. опыта,,common/defines/HKS_defines.lua:25
+Глобальные настройки,,,NDefines.NMilitary.LAND_EQUIPMENT_RAMP_COST,$значение,5,1,-4,ед. опыта,,common/defines/HKS_defines.lua:26
+Глобальные настройки,,,NDefines.NMilitary.MAX_AIR_EXPERIENCE,$значение,500,999,499,ед. опыта,,common/defines/HKS_defines.lua:14
+Глобальные настройки,,,NDefines.NMilitary.MAX_ARMY_EXPERIENCE,$значение,500,999,499,ед. опыта,,common/defines/HKS_defines.lua:12
+Глобальные настройки,,,NDefines.NMilitary.MAX_NAVY_EXPERIENCE,$значение,500,999,499,ед. опыта,,common/defines/HKS_defines.lua:13
+Глобальные настройки,,,NDefines.NMilitary.NAVAL_EQUIPMENT_BASE_COST,$значение,25,1,-24,ед. опыта,,common/defines/HKS_defines.lua:27
+Глобальные настройки,,,NDefines.NMilitary.NAVAL_EQUIPMENT_RAMP_COST,$значение,5,1,-4,ед. опыта,,common/defines/HKS_defines.lua:28
+Глобальные настройки,,,NDefines.NOperatives.AGENCY_CREATION_FACTORIES,$значение,5,0,-5,игровое значение,,common/defines/HKS_defines.lua:21
+Глобальные настройки,,,NDefines.NOperatives.INTEL_NETWORK_INTELLIGENCE_AGENCY_DEFENSE_TO_DETECTION_FACTOR,$значение,2,5,3,коэффициент или доля скрипта,2,common/defines/HKS_defines.lua:2
+Глобальные настройки,,,NDefines.NProduction.CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE,$значение,5,150,145,производственных объектов на линию,,common/defines/HKS_defines.lua:17
+Глобальные настройки,,,NDefines.NProduction.CONVOY_MAX_NAV_FACTORIES_PER_LINE,$значение,15,150,135,производственных объектов на линию,,common/defines/HKS_defines.lua:19
+Глобальные настройки,,,NDefines.NProduction.DEFAULT_MAX_NAV_FACTORIES_PER_LINE,$значение,10,150,140,производственных объектов на линию,,common/defines/HKS_defines.lua:18
+Глобальные настройки,,,NDefines.NProduction.EQUIPMENT_MODULE_ADD_XP_COST,$значение,5,1,-4,ед. опыта,,common/defines/HKS_defines.lua:8
+Глобальные настройки,,,NDefines.NProduction.EQUIPMENT_MODULE_CONVERT_XP_COST,$значение,3,1,-2,ед. опыта,,common/defines/HKS_defines.lua:10
+Глобальные настройки,,,NDefines.NProduction.EQUIPMENT_MODULE_REMOVE_XP_COST,$значение,1,0,-1,ед. опыта,,common/defines/HKS_defines.lua:11
+Глобальные настройки,,,NDefines.NProduction.EQUIPMENT_MODULE_REPLACE_XP_COST,$значение,6,1,-5,ед. опыта,,common/defines/HKS_defines.lua:9
+Глобальные настройки,,,NDefines.NProduction.RAILWAY_GUN_MAX_MIL_FACTORIES_PER_LINE,$значение,5,10,5,производственных объектов на линию,,common/defines/HKS_defines.lua:20
+Динамические модификаторы,,,dam_blown_modifier,army_speed_factor_for_controller,-0.25,-1,-0.75,игровое значение,,common/dynamic_modifiers/wuw_dynamic_modifiers.txt:50
+Динамические модификаторы,,,dam_blown_modifier,local_supply_impact_factor,0.5,1,0.5,игровое значение,,common/dynamic_modifiers/wuw_dynamic_modifiers.txt:46
+Динамические модификаторы,,,dam_blown_modifier,state_resources_factor,-0.25,-0.5,-0.25,игровое значение,,common/dynamic_modifiers/wuw_dynamic_modifiers.txt:48
+Динамические модификаторы,,,refinery_critically_damaged_modifier,state_resources_oil_factor,-0.75,-1,-0.25,игровое значение,,common/dynamic_modifiers/wuw_dynamic_modifiers.txt:78
+Динамические модификаторы,,,refinery_damaged_modifier,state_resources_oil_factor,-0.5,-0.75,-0.25,игровое значение,,common/dynamic_modifiers/wuw_dynamic_modifiers.txt:73
+Динамические модификаторы,,,refinery_lightly_damaged_modifier,state_resources_oil_factor,-0.25,-0.5,-0.25,игровое значение,,common/dynamic_modifiers/wuw_dynamic_modifiers.txt:83
+Идеи и национальные духи,,Участник Лондонского морского соглашения,MTG_naval_treaty_cheating,modifier/production_cost_max_ship_hull_carrier,11000,10250,-750,игровое значение,,common/ideas/zzz_generic.txt:1418
+Идеи и национальные духи,,Участник Лондонского морского соглашения,MTG_naval_treaty_cheating,modifier/production_cost_max_ship_hull_cruiser,6200,5700,-500,игровое значение,,common/ideas/zzz_generic.txt:1416
+Идеи и национальные духи,,Участник Лондонского морского соглашения,MTG_naval_treaty_cheating,modifier/production_cost_max_ship_hull_heavy,12500,11500,-1000,игровое значение,,common/ideas/zzz_generic.txt:1417
+Идеи и национальные духи,,Задействована особая оговорка,MTG_naval_treaty_cheating_reduced,modifier/production_cost_max_ship_hull_carrier,12000,10750,-1250,игровое значение,,common/ideas/zzz_generic.txt:1438
+Идеи и национальные духи,,Задействована особая оговорка,MTG_naval_treaty_cheating_reduced,modifier/production_cost_max_ship_hull_cruiser,7000,6500,-500,игровое значение,,common/ideas/zzz_generic.txt:1436
+Идеи и национальные духи,,Задействована особая оговорка,MTG_naval_treaty_cheating_reduced,modifier/production_cost_max_ship_hull_heavy,15000,14000,-1000,игровое значение,,common/ideas/zzz_generic.txt:1437
+Идеи и национальные духи,BRA,Навстречу федерализму,BRA_federal_republic,modifier/political_power_factor,-10,5,15,% (изменение в п.п.),,common/ideas/brazil.txt:384
+Идеи и национальные духи,GER,Железный фронт,GER_eiserne_front_idea,modifier/democratic_drift,0.05,0.04,-0.01,игровое значение,,common/ideas/GER.txt:3148
+Идеи и национальные духи,JAP,Тора! Тора! Тора!,JAP_tora_tora_tora_idea,modifier/naval_strike_agility_factor,0.15,0.12,-0.03,игровое значение,,common/ideas/japan.txt:1379
+Идеи и национальные духи,JAP,Тора! Тора! Тора!,JAP_tora_tora_tora_idea,modifier/naval_strike_attack_factor,0.15,0.12,-0.03,игровое значение,,common/ideas/japan.txt:1377
+Идеи и национальные духи,JAP,Тора! Тора! Тора!,JAP_tora_tora_tora_idea,modifier/naval_strike_targetting_factor,0.15,0.12,-0.03,игровое значение,,common/ideas/japan.txt:1378
+Идеи и национальные духи,NEP,Королевская Армия Непала,NEP_royal_army,modifier/special_forces_cap,75,100,25,% (изменение в п.п.),,common/ideas/nepal.txt:12
+Идеи и национальные духи,NOR,Эффективное производство,NOR_efficient_production_ns,modifier/consumer_goods_factor,-1,-10,-9,% (изменение в п.п.),,common/ideas/norway.txt:400
+Идеи и национальные духи,SOV,Объединить власть,SOV_consolidate_power,modifier/stability_weekly,0.005,0.01,0.005,игровое значение,,common/ideas/SOV.txt:2187
+Идеи и национальные духи,SOV,Отчаянные меры,SOV_desperate_measures_ns,modifier/minimum_training_level,-0.1,-0.05,0.05,игровое значение,,common/ideas/SOV.txt:1118
+Идеи и национальные духи,SOV,Отчаянные меры,SOV_desperate_measures_ns,modifier/mobilization_speed,50,25,-25,% (изменение в п.п.),,common/ideas/SOV.txt:1117
+Идеи и национальные духи,SOV,Возродить нацию,SOV_rebuild_the_nation,modifier/consumer_goods_factor,-10,-20,-10,% (изменение в п.п.),,common/ideas/SOV.txt:2205
+Идеи и национальные духи,SOV,Восстановить славу Родины,SOV_restore_the_glory_of_the_motherland,modifier/production_speed_buildings_factor,10,20,10,% (изменение в п.п.),,common/ideas/SOV.txt:2224
+Идеи и национальные духи,USA,Манхэттенский проект,USA_manhattan_project_ns,modifier/specialization_nuclear_speed_factor,0.1,0.05,-0.05,игровое значение,,common/ideas/usa.txt:1005
+Модернизация техники,,,tank_nsb_armor_upgrade,linear_cost/cost_by_level_for_licensed_equipment,2,1,-1,игровое значение,,common/units/equipment/upgrades/land_upgrades.txt:50
+Модернизация техники,,,tank_nsb_engine_upgrade,linear_cost/cost_by_level_for_licensed_equipment,5,1,-4,игровое значение,,common/units/equipment/upgrades/land_upgrades.txt:10
+Модификаторы,,,ROM_protector_of_the_orthodox,compliance_gain,0.15,0.25,0.1,игровое значение,,common/modifiers/00_static_modifiers.txt:764
+Модификаторы,,,diff_easy_ai,no_supply_grace,24,36,12,игровое значение,,common/modifiers/00_static_modifiers.txt:393
+Модификаторы,,,diff_easy_player,no_supply_grace,48,36,-12,игровое значение,,common/modifiers/00_static_modifiers.txt:372
+Модификаторы,,,diff_hard_ai,no_supply_grace,48,36,-12,игровое значение,,common/modifiers/00_static_modifiers.txt:401
+Модификаторы,,,diff_hard_player,no_supply_grace,24,36,12,игровое значение,,common/modifiers/00_static_modifiers.txt:380
+Модификаторы,,,diff_strong_ai_generic,air_fuel_consumption_factor,-0.4,0,0.4,игровое значение,,common/modifiers/00_static_modifiers.txt:433
+Модификаторы,,,diff_strong_ai_generic,air_mission_xp_gain_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:440
+Модификаторы,,,diff_strong_ai_generic,army_core_attack_factor,0.15,0,-0.15,игровое значение,,common/modifiers/00_static_modifiers.txt:418
+Модификаторы,,,diff_strong_ai_generic,army_core_defence_factor,0.15,0,-0.15,игровое значение,,common/modifiers/00_static_modifiers.txt:419
+Модификаторы,,,diff_strong_ai_generic,army_fuel_consumption_factor,-0.4,0,0.4,игровое значение,,common/modifiers/00_static_modifiers.txt:432
+Модификаторы,,,diff_strong_ai_generic,army_morale_factor,0.15,0,-0.15,игровое значение,,common/modifiers/00_static_modifiers.txt:414
+Модификаторы,,,diff_strong_ai_generic,attrition,-0.075,0,0.075,игровое значение,,common/modifiers/00_static_modifiers.txt:421
+Модификаторы,,,diff_strong_ai_generic,dig_in_speed_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:411
+Модификаторы,,,diff_strong_ai_generic,experience_gain_air_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:437
+Модификаторы,,,diff_strong_ai_generic,experience_gain_army_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:438
+Модификаторы,,,diff_strong_ai_generic,experience_gain_army_unit_factor,0.1,0,-0.1,игровое значение,,common/modifiers/00_static_modifiers.txt:441
+Модификаторы,,,diff_strong_ai_generic,experience_gain_navy_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:439
+Модификаторы,,,diff_strong_ai_generic,experience_gain_navy_unit_factor,0.1,0,-0.1,игровое значение,,common/modifiers/00_static_modifiers.txt:442
+Модификаторы,,,diff_strong_ai_generic,industrial_capacity_dockyard,0.2,0,-0.2,игровое значение,,common/modifiers/00_static_modifiers.txt:426
+Модификаторы,,,diff_strong_ai_generic,land_reinforce_rate,0.02,0,-0.02,игровое значение,,common/modifiers/00_static_modifiers.txt:415
+Модификаторы,,,diff_strong_ai_generic,navy_fuel_consumption_factor,-0.4,0,0.4,игровое значение,,common/modifiers/00_static_modifiers.txt:434
+Модификаторы,,,diff_strong_ai_generic,planning_speed,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:412
+Модификаторы,,,diff_strong_ai_generic,political_power_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:427
+Модификаторы,,,diff_strong_ai_generic,production_factory_efficiency_gain_factor,0.25,0,-0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:425
+Модификаторы,,,diff_strong_ai_generic,production_factory_max_efficiency_factor,0.15,0,-0.15,игровое значение,,common/modifiers/00_static_modifiers.txt:424
+Модификаторы,,,diff_strong_ai_generic,production_lack_of_resource_penalty_factor,-0.3,0,0.3,игровое значение,,common/modifiers/00_static_modifiers.txt:429
+Модификаторы,,,diff_strong_ai_generic,research_speed_factor,0.1,0,-0.1,игровое значение,,common/modifiers/00_static_modifiers.txt:428
+Модификаторы,,,diff_strong_ai_generic,supply_consumption_factor,-0.25,0,0.25,игровое значение,,common/modifiers/00_static_modifiers.txt:413
+Модификаторы,,,diff_very_easy_player,no_supply_grace,72,36,-36,игровое значение,,common/modifiers/00_static_modifiers.txt:368
+Модификаторы,,,diff_very_hard_ai,no_supply_grace,72,36,-36,игровое значение,,common/modifiers/00_static_modifiers.txt:405
+Модули техники,,Импровизированная башня,NOR_rikstanken_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:1258
+Модули техники,,Самодельная броня,NOR_tank_rikstanken_armor,xp_cost,8,1,-7,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:142
+Модули техники,,2 орудия I,aircraft_cannon_1_2x,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:889
+Модули техники,,2 орудия II,aircraft_cannon_2_2x,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:939
+Модули техники,,Сбрасываемые мины,airdropped_mines,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1462
+Модули техники,,Держатели для бронебойных бомб,armor_piercing_bomb_locks,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1101
+Модули техники,,Бомбодержатели,bomb_locks,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1017
+Модули техники,,Саперная катушка,demining_coil,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1903
+Модули техники,,Механизм сброса сейсмической бомбы,earthshaker_bomb_release,mission_type_stats#1/add_stats/naval_strike_attack,9,18,9,игровые ед. параметра,,common/units/equipment/modules/00_plane_modules.txt:1549
+Модули техники,,Механизм сброса сейсмической бомбы,earthshaker_bomb_release,mission_type_stats#2/add_stats/air_bombing,15,30,15,игровое значение,,common/units/equipment/modules/00_plane_modules.txt:1562
+Модули техники,,Механизм сброса сейсмической бомбы,earthshaker_bomb_release,mission_type_stats#2/add_stats/weight,9,10,1,игровое значение,,common/units/equipment/modules/00_plane_modules.txt:1563
+Модули техники,,Механизм сброса сейсмической бомбы,earthshaker_bomb_release,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1539
+Модули техники,,Простота в обслуживании,easy_maintenance,add_stats/reliability,0.075,0.1,0.025,игровое значение,,common/units/equipment/modules/00_tank_modules.txt:1510
+Модули техники,,Простота в обслуживании,easy_maintenance,multiply_stats/build_cost_ic,-0.05,-0.075,-0.025,ед. производственной стоимости,,common/units/equipment/modules/00_tank_modules.txt:1515
+Модули техники,,Простота в обслуживании,easy_maintenance,xp_cost,20,1,-19,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:1513
+Модули техники,,Бочка с топливом,expanded_fuel_tank,xp_cost,3,1,-2,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:1545
+Модули техники,,Прикрепленный взрывной заряд,fixed_explosive_charge,xp_cost,5,1,-4,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1511
+Модули техники,,Управляемая противокорабельная ракета,guided_anti_ship_missile,xp_cost,5,1,-4,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1477
+Модули техники,,Держатели для тяжелых бомб,heavy_bomb_locks,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1059
+Модули техники,,2 тяжелых пулемета,heavy_mg_2x,add_stats/build_cost_ic,1.8,1.5,-0.3,ед. производственной стоимости,,common/units/equipment/modules/00_plane_modules.txt:818
+Модули техники,,4 тяжелых пулемета,heavy_mg_4x,add_stats/build_cost_ic,3.9,3,-0.9,ед. производственной стоимости,,common/units/equipment/modules/00_plane_modules.txt:836
+Модули техники,,4 тяжелых пулемета,heavy_mg_4x,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:839
+Модули техники,,Тяжелые реактивные бомбы,improved_rocket_propelled_bombs,add_stats/air_defence,2,20,18,игровые ед. параметра,,common/units/equipment/modules/00_plane_modules.txt:1616
+Модули техники,,Тяжелые реактивные бомбы,improved_rocket_propelled_bombs,mission_type_stats#1/add_stats/air_bombing,16,32,16,игровое значение,,common/units/equipment/modules/00_plane_modules.txt:1628
+Модули техники,,Тяжелые реактивные бомбы,improved_rocket_propelled_bombs,mission_type_stats#2/add_stats/naval_strike_attack,18,36,18,игровые ед. параметра,,common/units/equipment/modules/00_plane_modules.txt:1637
+Модули техники,,Тяжелые реактивные бомбы,improved_rocket_propelled_bombs,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1618
+Модули техники,,2 крупные пушки,large_aircraft_cannon_2x,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:989
+Модули техники,,Большой бомбовый отсек,large_bomb_bay,mission_type_stats#1/add_stats/air_bombing,15,30,15,игровое значение,,common/units/equipment/modules/00_plane_modules.txt:1277
+Модули техники,,Большой бомбовый отсек,large_bomb_bay,mission_type_stats#2/add_stats/naval_strike_attack,2,4,2,игровые ед. параметра,,common/units/equipment/modules/00_plane_modules.txt:1286
+Модули техники,,Большой бомбовый отсек,large_bomb_bay,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1267
+Модули техники,,Внутренние баки с горючим,lc_internal_fuel_tanks,xp_cost,3,1,-2,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:2159
+Модули техники,,4 легких пулемета,light_mg_4x,add_stats/build_cost_ic,2.2,2,-0.2,ед. производственной стоимости,,common/units/equipment/modules/00_plane_modules.txt:796
+Модули техники,,4 легких пулемета,light_mg_4x,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:799
+Модули техники,,Средний бомбовый отсек,medium_bomb_bay,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1215
+Модули техники,,Камера разведки,recon_camera,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1446
+Модули техники,,Реактивные бомбы,rocket_propelled_bombs,add_stats/air_defence,2,10,8,игровые ед. параметра,,common/units/equipment/modules/00_plane_modules.txt:1579
+Модули техники,,Реактивные бомбы,rocket_propelled_bombs,mission_type_stats#1/add_stats/air_bombing,14,28,14,игровое значение,,common/units/equipment/modules/00_plane_modules.txt:1591
+Модули техники,,Реактивные бомбы,rocket_propelled_bombs,mission_type_stats#2/add_stats/naval_strike_attack,12,24,12,игровые ед. параметра,,common/units/equipment/modules/00_plane_modules.txt:1600
+Модули техники,,Реактивные бомбы,rocket_propelled_bombs,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1581
+Модули техники,,Ракетные направляющие,rocket_rails,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1143
+Модули техники,,Наклонная броня,sloped_armor,xp_cost,10,1,-9,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:1377
+Модули техники,,Маленький бомбовый отсек,small_bomb_bay,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1172
+Модули техники,,Дымовые установки,smoke_launchers,add_stats/breakthrough,2,1,-1,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:1405
+Модули техники,,Улучшенное зенитное орудие,tank_anti_air_cannon_2,add_stats/air_attack,31,32,1,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:757
+Модули техники,,Модернизированное зенитное орудие,tank_anti_air_cannon_3,add_stats/air_attack,44,46,2,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:784
+Модули техники,,Противотанковое орудие I,tank_buster_1,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1305
+Модули техники,,Противотанковое орудие II,tank_buster_2,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1325
+Модули техники,,Литая броня,tank_cast_armor,xp_cost,8,1,-7,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:103
+Модули техники,,Тяжелая фиксированная надстройка,tank_heavy_fixed_superstructure_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:518
+Модули техники,,Тяжелая гаубица,tank_heavy_howitzer,add_stats/breakthrough,-2,-4,-2,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:1208
+Модули техники,,Трехместное орудие,tank_heavy_three_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:488
+Модули техники,,Двухместное орудие,tank_heavy_two_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:461
+Модули техники,,Легкая фиксированная надстройка,tank_light_fixed_superstructure_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:321
+Модули техники,,Одноместное орудие,tank_light_one_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:261
+Модули техники,,Трехместное орудие,tank_light_three_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:297
+Модули техники,,Двухместное орудие,tank_light_two_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:278
+Модули техники,,Средняя фиксированная надстройка,tank_medium_fixed_superstructure_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:426
+Модули техники,,Одноместное орудие,tank_medium_one_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:356
+Модули техники,,Трехместное орудие,tank_medium_three_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:402
+Модули техники,,Двухместное орудие,tank_medium_two_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:380
+Модули техники,,Современное орудие,tank_modern_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:610
+Модули техники,,Клепаная броня,tank_riveted_armor,xp_cost,8,1,-7,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:85
+Модули техники,,Реактивная установка,tank_rocket_launcher,add_stats/breakthrough,4,-4,-8,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:992
+Модули техники,,Реактивная установка,tank_rocket_launcher,add_stats/hard_attack,4,1,-3,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:987
+Модули техники,,Улучшенная реактивная установка,tank_rocket_launcher_2,add_stats/breakthrough,8,-4,-12,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:1021
+Модули техники,,Улучшенная реактивная установка,tank_rocket_launcher_2,add_stats/hard_attack,6,1,-5,игровые ед. параметра,,common/units/equipment/modules/00_tank_modules.txt:1016
+Модули техники,,Четырехместное орудие,tank_super_heavy_four_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:587
+Модули техники,,Трехместное орудие,tank_super_heavy_three_man_tank_turret,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_tank_modules.txt:558
+Модули техники,,Сварная броня,tank_welded_armor,xp_cost#1,8,1,-7,игровое значение,,common/units/equipment/modules/00_tank_modules.txt:114
+Модули техники,,Сварная броня,tank_welded_armor,xp_cost#2,8,1,-7,игровое значение,,common/units/equipment/modules/00_tank_modules.txt:121
+Модули техники,,Крепления для легких торпед,torpedo_mounting,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1342
+Модули техники,,Крепления для средних торпед,torpedo_mounting_2,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1374
+Модули техники,,Крепления для тяжелых торпед,torpedo_mounting_3,xp_cost,2,1,-1,ед. опыта,,common/units/equipment/modules/00_plane_modules.txt:1406
+Налёты,,,dam_bombing_raid,days_to_prepare,45,10,-35,дн.,,common/raids/air_raids.txt:519
+Налёты,,,dam_bombing_raid,success_factors/critical/base,0.15,0.2,0.05,игровое значение,,common/raids/air_raids.txt:628
+Налёты,,,dam_bombing_raid,success_factors/success/base,0.65,0.8,0.15,игровое значение,,common/raids/air_raids.txt:582
+Налёты,,,dam_bombing_raid,success_levels/limited_success/victim_effects/var:target_state/add_dynamic_modifier/days,60,180,120,дн.,,common/raids/air_raids.txt:670
+Налёты,,,dam_bombing_raid,success_levels/success/actor_effects/raid_add_unit_experience,0.2,0.35,0.15,игровое значение,,common/raids/air_raids.txt:726
+Налёты,,,dam_bombing_raid,success_levels/success/actor_effects/raid_damage_units/plane_loss,0.15,0.05,-0.1,игровое значение,,common/raids/air_raids.txt:721
+Налёты,,,dam_bombing_raid,success_levels/success/actor_effects/var:actor_country/air_experience,10,20,10,игровое значение,,common/raids/air_raids.txt:729
+Налёты,,,dam_bombing_raid,success_levels/success/victim_effects/var:target_state/add_dynamic_modifier/days,180,360,180,дн.,,common/raids/air_raids.txt:714
+Налёты,,,dam_bombing_raid,success_levels/success/victim_effects/var:target_state/damage_building/repair_speed_modifier,-0.7,-0.8,-0.1,игровое значение,,common/raids/air_raids.txt:710
+Налёты,,,dam_bombing_raid,unit_requirements/equipment/amount/min,70,10,-60,игровое значение,,common/raids/air_raids.txt:572
+Налёты,,,mega_gun_emplacement_strike,days_to_prepare,90,10,-80,дн.,,common/raids/air_raids.txt:1117
+Налёты,,,mega_gun_emplacement_strike,success_factors/critical/base,0.15,0.3,0.15,игровое значение,,common/raids/air_raids.txt:1232
+Налёты,,,mega_gun_emplacement_strike,success_factors/success/base,0.65,0.7,0.05,игровое значение,,common/raids/air_raids.txt:1186
+Налёты,,,mega_gun_emplacement_strike,success_levels/failure/actor_effects/raid_damage_units/plane_loss,70,10,-60,игровое значение,,common/raids/air_raids.txt:1248
+Налёты,,,mega_gun_emplacement_strike,success_levels/limited_success/actor_effects/raid_damage_units/plane_loss,40,5,-35,игровое значение,,common/raids/air_raids.txt:1271
+Налёты,,,mega_gun_emplacement_strike,unit_requirements/equipment/amount/min,70,10,-60,игровое значение,,common/raids/air_raids.txt:1175
+Налёты,,,oilfield_raid,days_to_prepare,90,30,-60,дн.,,common/raids/air_raids.txt:810
+Налёты,,,oilfield_raid,success_factors/critical/base,0.15,0.2,0.05,игровое значение,,common/raids/air_raids.txt:962
+Налёты,,,oilfield_raid,success_factors/success/base,0.65,0.8,0.15,игровое значение,,common/raids/air_raids.txt:917
+Налёты,,,oilfield_raid,success_levels/limited_success/victim_effects/var:target_state/add_dynamic_modifier/days,90,180,90,дн.,,common/raids/air_raids.txt:994
+Налёты,,,oilfield_raid,success_levels/success/victim_effects/var:target_state/add_dynamic_modifier/days,180,360,180,дн.,,common/raids/air_raids.txt:1032
+Налёты,,,oilfield_raid,unit_requirements/equipment/amount/min,40,50,10,игровое значение,,common/raids/air_raids.txt:907
+Национальные фокусы,,Специальная военная промышленность,NORDIC_ad_hoc_military_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3941
+Национальные фокусы,,Летные учения,NORDIC_air_exercises,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2226
+Национальные фокусы,,Доминирование в Балтийском море,NORDIC_baltic_sea_dominance,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1751
+Национальные фокусы,,Командование бомбардировщиками,NORDIC_bomber_command,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2382
+Национальные фокусы,,Развитие авианосцев,NORDIC_carrier_effort,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2700
+Национальные фокусы,,Контроль за северными морями,NORDIC_control_the_northern_sea,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1592
+Национальные фокусы,,Защитить Датский пояс,NORDIC_defend_the_danish_belt,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1434
+Национальные фокусы,,Добывать ресурсы,NORDIC_develop_resources,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3111
+Национальные фокусы,,Фокус на конверсии снаряжения,NORDIC_equipment_conversion_focus,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3996
+Национальные фокусы,,Командование истребителями,NORDIC_fighter_command,cost,5,15,10,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2478
+Национальные фокусы,,Заполнить пробелы в инфраструктуре,NORDIC_fill_the_infrastructure_gaps,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3052
+Национальные фокусы,,[NORDIC_get_institution_1_name],NORDIC_first_joint_institution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:617
+Национальные фокусы,,Сформировать альянс [NORDIC_get_alliance_name],NORDIC_form_joint_alliance,cost,10,1,-9,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:327
+Национальные фокусы,,Наземные операции,NORDIC_ground_operations,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2569
+Национальные фокусы,,Пехота прежде всего,NORDIC_infantry_first,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1208
+Национальные фокусы,,В эпоху реактивной авиации,NORDIC_jet_engines,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3627
+Национальные фокусы,,Исследование машин,NORDIC_machine_tools_research,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:4060
+Национальные фокусы,,Проектирование материального обеспечения,NORDIC_materiel_design,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2834
+Национальные фокусы,,Механизированная армия,NORDIC_mechanized_army,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1140
+Национальные фокусы,,Центр военной промышленности,NORDIC_military_industry_hub,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3843
+Национальные фокусы,,Морское строительство,NORDIC_naval_construction,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3234
+Национальные фокусы,,Морские учения,NORDIC_naval_exercises,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1324
+Национальные фокусы,,Военно-морское офицерское училище,NORDIC_naval_officer_academy,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1402
+Национальные фокусы,,Морской исследовательский институт,NORDIC_naval_research_institute,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1909
+Национальные фокусы,,[NORDIC_get_nordic_airforce_name],NORDIC_nordic_airforce,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2171
+Национальные фокусы,,[NORDIC_get_nordic_army_name],NORDIC_nordic_army,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:968
+Национальные фокусы,,Развитие северного строительства,NORDIC_nordic_construction_developments,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2878
+Национальные фокусы,,[NORDIC_get_nordic_industry_name],NORDIC_nordic_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2935
+Национальные фокусы,,[NORDIC_get_nordic_military_industry_name],NORDIC_nordic_military_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3702
+Национальные фокусы,,[NORDIC_get_nordic_research_name],NORDIC_nordic_research,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:2799
+Национальные фокусы,,Северная ракетная техника,NORDIC_nordic_rocketry,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3581
+Национальные фокусы,,Фонд разработки,NORDIC_procurement_fund,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:762
+Национальные фокусы,,Расширение железных дорог,NORDIC_railway_expansion,cost,5,1,-4,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3302
+Национальные фокусы,,Совместные инвестиции в исследования,NORDIC_research_investments,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:3387
+Национальные фокусы,,[NORDIC_get_institution_2_name],NORDIC_second_institution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:814
+Национальные фокусы,,Общая разведка,NORDIC_shared_intelligence,cost,10,1,-9,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:544
+Национальные фокусы,,Совместная вербовка,NORDIC_unified_recruitment,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/nordic_shared.txt:1063
+Национальные фокусы,,[SMB_air_doctrine_key],SMB_air_doctrine,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3837
+Национальные фокусы,,[SMB_air_modifier_boost_1_key],SMB_air_modifier_boost_1,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3673
+Национальные фокусы,,[SMB_air_modifier_boost_2_key],SMB_air_modifier_boost_2,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3750
+Национальные фокусы,,[SMB_army_academy_key],SMB_army_academy,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:1017
+Национальные фокусы,,[SMB_army_professionalism_key],SMB_army_professionalism,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:1320
+Национальные фокусы,,[SMB_army_support_key],SMB_army_support,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3445
+Национальные фокусы,,[SMB_blue_water_fleet_key],SMB_blue_water_fleet,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4518
+Национальные фокусы,,Флот внутренних вод,SMB_brown_water_navy,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:5397
+Национальные фокусы,,Переоборудованные авианосцы,SMB_carrier_conversion,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:5021
+Национальные фокусы,,[SMB_coastal_fleet_key],SMB_coastal_fleet,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4552
+Национальные фокусы,,[SMB_conscription_key],SMB_conscription,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:1398
+Национальные фокусы,,[SMB_construct_naval_bases_key],SMB_construct_naval_bases,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4309
+Национальные фокусы,,[SMB_cruiser_subs_key],SMB_cruiser_subs,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4882
+Национальные фокусы,,[SMB_degaussing_key],SMB_degaussing,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4799
+Национальные фокусы,,[SMB_department_of_military_intelligence_key],SMB_department_of_military_intelligence,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:571
+Национальные фокусы,,[SMB_department_of_propaganda_key],SMB_department_of_propaganda,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:384
+Национальные фокусы,,[SMB_enlarge_naval_facilities_key],SMB_enlarge_naval_facilities,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:5125
+Национальные фокусы,,[SMB_escort_fleet_key],SMB_escort_fleet,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4678
+Национальные фокусы,,[SMB_establish_aircraft_industry_key],SMB_establish_aircraft_industry,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3208
+Национальные фокусы,,[SMB_experimental_weapons_department_key],SMB_experimental_weapons_department,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:1471
+Национальные фокусы,,[SMB_flying_fortress_key],SMB_flying_fortress,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3274
+Национальные фокусы,,[SMB_joint_operative_command_key],SMB_joint_operative_command,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3917
+Национальные фокусы,,$SMB_support_company_bra$,SMB_jungle_pioneers,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:5356
+Национальные фокусы,,Учредить CIGS,SMB_jungle_warfare_training,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:5300
+Национальные фокусы,,[SMB_logistics_department_key],SMB_logistics_department,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:429
+Национальные фокусы,,[SMB_mechanized_troops_key],SMB_mechanized_troops,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:974
+Национальные фокусы,,[SMB_merchant_marine_key],SMB_merchant_marine,cost,5,8,3,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:5187
+Национальные фокусы,,[SMB_motorized_key],SMB_motorized,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:649
+Национальные фокусы,,[SMB_naval_academy_key],SMB_naval_academy,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4247
+Национальные фокусы,,[SMB_naval_support_key],SMB_naval_support,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3602
+Национальные фокусы,,[SMB_nimble_air_force_key],SMB_nimble_air_force,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3340
+Национальные фокусы,,[SMB_nuclear_program_key],SMB_nuclear_program,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:1517
+Национальные фокусы,,[SMB_raiding_fleet_key],SMB_raiding_fleet,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4740
+Национальные фокусы,,[SMB_regular_infantry_key],SMB_regular_infantry,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:1102
+Национальные фокусы,,[SMB_strategic_bombing_key],SMB_strategic_bombing,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3373
+Национальные фокусы,,[SMB_tactical_air_force_key],SMB_tactical_air_force,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3307
+Национальные фокусы,,[SMB_war_planning_office_key],SMB_war_planning_office,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3988
+Национальные фокусы,,[SMB_winning_the_air_war_key],SMB_winning_the_air_war,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:3523
+Национальные фокусы,,[SMB_women_in_aviation_key],SMB_women_in_aviation,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/toa_shared_military_branch.txt:4064
+Национальные фокусы,,Развитие строительства,construction_effort,ai_will_do/factor,2,499999,499997,игровое значение,,common/national_focus/generic.txt:1078
+Национальные фокусы,,Развитие строительства II,construction_effort_2,ai_will_do/factor,2,499999,499997,игровое значение,,common/national_focus/generic.txt:1226
+Национальные фокусы,,Развитие строительства III,construction_effort_3,ai_will_do/factor,2,999999,999997,игровое значение,,common/national_focus/generic.txt:1646
+Национальные фокусы,,Развитие промышленности,industrial_effort,ai_will_do/factor,3,999999,999996,игровое значение,,common/national_focus/generic.txt:1058
+Национальные фокусы,,Развитие вооружений,production_effort,ai_will_do/factor,2,999999,999997,игровое значение,,common/national_focus/generic.txt:1152
+Национальные фокусы,,Развитие вооружений II,production_effort_2,ai_will_do/factor,2,999999,999997,игровое значение,,common/national_focus/generic.txt:1300
+Национальные фокусы,,Развитие вооружений III,production_effort_3,ai_will_do/factor,2,999999,999997,игровое значение,,common/national_focus/generic.txt:1474
+Национальные фокусы,ARG,Призыв к реформам,ARG_a_call_to_reform,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4284
+Национальные фокусы,ARG,Пересмотреть соглашение Рока — Ренсимена,ARG_a_new_trading_partner,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6209
+Национальные фокусы,ARG,Алый закат,ARG_a_red_south_america,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5319
+Национальные фокусы,ARG,Истинная демократия,ARG_a_true_democracy,cost,10,3,-7,ед. стоимости фокуса,,common/national_focus/argentina.txt:2851
+Национальные фокусы,ARG,Улучшение сельского хозяйства,ARG_agricultural_improvements,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6040
+Национальные фокусы,ARG,Принять доктрину Монро,ARG_align_with_the_monroe_doctrine,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3612
+Национальные фокусы,ARG,Принять сторону Советов,ARG_align_with_the_soviets,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4766
+Национальные фокусы,ARG,Демократия Альвеара,ARG_alvears_democracy,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3092
+Национальные фокусы,ARG,Союз с Америкой,ARG_american_allyship,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4048
+Национальные фокусы,ARG,Американские инвестиции в оборону,ARG_american_defense_investments,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3439
+Национальные фокусы,ARG,Антиамериканская пропаганда,ARG_anti_american_propaganda,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2383
+Национальные фокусы,ARG,Политика противодействия коррупции,ARG_anti_corruption_policies,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2787
+Национальные фокусы,ARG,Аргентина превыше всего,ARG_argentina_first,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1716
+Национальные фокусы,ARG,Аргентина для всех,ARG_argentina_for_all,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2923
+Национальные фокусы,ARG,Суверенитет аргентинских островов,ARG_argentine_island_sovereignty,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2636
+Национальные фокусы,ARG,Аргентинский национализм,ARG_argentine_nationalism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1659
+Национальные фокусы,ARG,Компромисс,ARG_balancing_act,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:615
+Национальные фокусы,ARG,Центральный банк Аргентинской Республики,ARG_banco_central_de_la_republica_argentina,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5523
+Национальные фокусы,ARG,Оплот мира,ARG_bastion_of_democracy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3566
+Национальные фокусы,ARG,Кампания по набору в армию,ARG_bolstering_the_army,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3719
+Национальные фокусы,ARG,Британская экономика,ARG_british_cooperation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:251
+Национальные фокусы,ARG,Сближение с Британией,ARG_british_gaurantee,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3121
+Национальные фокусы,ARG,Извлечь выгоду из производства говядины,ARG_capitalize_the_beef_industry,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6155
+Национальные фокусы,ARG,Централизовать власть,ARG_centralize_power,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4953
+Национальные фокусы,ARG,[CHL.GetAdjective]ий ультиматум,ARG_chilean_ultimatum,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2178
+Национальные фокусы,ARG,Комитет государственной безопасности,ARG_committee_of_state_security,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4871
+Национальные фокусы,ARG,Завоевать государство [PAR.GetNameDefCap],ARG_conquer_paraguay,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1936
+Национальные фокусы,ARG,Освободить континент,ARG_conquer_south_america,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5139
+Национальные фокусы,ARG,Возведение плацдарма,ARG_conquer_uruguay,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2079
+Национальные фокусы,ARG,Укрепление власти,ARG_consolidating_power,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:467
+Национальные фокусы,ARG,Корпоративизм,ARG_corporatism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:895
+Национальные фокусы,ARG,Программа контрразведки,ARG_counter_intelligence_program,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4110
+Национальные фокусы,ARG,Активная борьба с коррупцией,ARG_crack_down_on_corruption,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:226
+Национальные фокусы,ARG,Оборвать связи с Британией,ARG_cut_ties_with_britain,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:287
+Национальные фокусы,ARG,El Manifiesto Concordancia,ARG_defense_and_democracy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:115
+Национальные фокусы,ARG,Потребовать компенсации от Испании,ARG_demand_spanish_compensation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1295
+Национальные фокусы,ARG,Развить гражданскую экономику,ARG_develop_civilian_economy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5743
+Национальные фокусы,ARG,Развить электроэнергетический сектор,ARG_develop_the_electricity_sector,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6256
+Национальные фокусы,ARG,Покорить юг,ARG_dominate_the_south,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1841
+Национальные фокусы,ARG,Закон об оживлении экономики,ARG_economic_reactivation_act,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5695
+Национальные фокусы,ARG,Налоговые реформы,ARG_economic_tax_reforms,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5659
+Национальные фокусы,ARG,Упор на гражданскую инфраструктуру,ARG_emphasis_on_public_works,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:394
+Национальные фокусы,ARG,Поддержать ФКМ,ARG_empower_the_fjc,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5048
+Национальные фокусы,ARG,Привлечь немецкие инвестиции,ARG_encourage_german_investments,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1386
+Национальные фокусы,ARG,Итало-аргентинские отношения,ARG_encourage_italian_argentine_diplomacy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1448
+Национальные фокусы,ARG,Красная угроза,ARG_encourage_the_red_scare,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4183
+Национальные фокусы,ARG,Закончить операцию «Боливар»,ARG_end_operation_bolivar,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4146
+Национальные фокусы,ARG,Посол в Лондоне,ARG_envoy_to_london,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3782
+Национальные фокусы,ARG,Основать Свободную ассоциацию,ARG_establish_the_free_association,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5455
+Национальные фокусы,ARG,Расширить добычу алюминия,ARG_expand_aluminum_extraction,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5909
+Национальные фокусы,ARG,Расширить производство стали,ARG_expand_steel_extraction,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5865
+Национальные фокусы,ARG,Подавить коммунизм в Южной Америке,ARG_extinguish_south_american_communism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4227
+Национальные фокусы,ARG,Подавить фашизм в Южной Америке,ARG_extinguish_south_american_fascism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3988
+Национальные фокусы,ARG,Неизменно летим,ARG_firmes_volamos,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3966
+Национальные фокусы,ARG,Мы сами кузнецы своего счастья,ARG_forge_our_own_future,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4620
+Национальные фокусы,ARG,Guardia Nacional,ARG_guardia_nacional,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1500
+Национальные фокусы,ARG,Гуэрра Релампаго,ARG_hitler_2,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/argentina.txt:1055
+Национальные фокусы,ARG,Арма Маравиллоса,ARG_hitler_3,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/argentina.txt:1105
+Национальные фокусы,ARG,Волна иммиграции,ARG_immigration_wave,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5720
+Национальные фокусы,ARG,Импортозамещение,ARG_import_substitution,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:357
+Национальные фокусы,ARG,Улучшить жизнь в Патагонии,ARG_improve_patagonia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5385
+Национальные фокусы,ARG,Модернизация островов,ARG_improving_the_islands,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3896
+Национальные фокусы,ARG,В память об Иригойене,ARG_in_memory_of_yrigoyen,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2746
+Национальные фокусы,ARG,Развитие промышленности,ARG_industrial_expansion,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5592
+Национальные фокусы,ARG,Интегрировать программу «Операция „Боливар“»,ARG_integrate_operation_bolivar,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2316
+Национальные фокусы,ARG,Интегрировать всю Америку,ARG_integrate_the_motherland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5206
+Национальные фокусы,ARG,Внутренние дела,ARG_internal_focus,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3057
+Национальные фокусы,ARG,Федеральные интервенции,ARG_intervenciones_federales,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:583
+Национальные фокусы,ARG,Инвестировать в строительные союзы,ARG_invest_in_construction_guilds,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6283
+Национальные фокусы,ARG,Инвестировать в железные дороги,ARG_invest_in_the_railways,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5835
+Национальные фокусы,ARG,Инвестировать в дороги,ARG_invest_in_the_roads,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5810
+Национальные фокусы,ARG,Позвать Гиольди обратно в Аргентину,ARG_invite_ghioldi_back_to_argentina,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4342
+Национальные фокусы,ARG,Пригласить испанских националистов,ARG_invite_spanish_nationalists,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1335
+Национальные фокусы,ARG,Острова Южной Атлантики,ARG_islas_del_atlantico_sur,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3846
+Национальные фокусы,ARG,Примкнуть к Союзникам,ARG_join_the_allies,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3518
+Национальные фокусы,ARG,Присоединиться к странам Оси,ARG_join_the_axis,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1768
+Национальные фокусы,ARG,Совместные военные учения,ARG_joint_military_exercises,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3484
+Национальные фокусы,ARG,Хуан Перон,ARG_juan_peron_elected,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:729
+Национальные фокусы,ARG,Узаконить КПА,ARG_legitimize_the_PCA,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4417
+Национальные фокусы,ARG,Теология освобождения,ARG_liberation_theology,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5094
+Национальные фокусы,ARG,Отвергнуть Союзников,ARG_maintain_neutrality,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:823
+Национальные фокусы,ARG,Поддержать сложившийся порядок,ARG_maintain_the_status_quo,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:514
+Национальные фокусы,ARG,Марш на Каса-Росаду,ARG_march_to_la_casa_rosada,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:537
+Национальные фокусы,ARG,Военные производственные линии,ARG_military_production_lines,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6111
+Национальные фокусы,ARG,"Ни богов, ни господ",ARG_no_gods_no_masters,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5477
+Национальные фокусы,ARG,Собственный путь,ARG_our_own_path,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1813
+Национальные фокусы,ARG,[PAR.GetAdjective]ий ультиматум,ARG_paraguayan_ultimatum,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1978
+Национальные фокусы,ARG,Перонизм,ARG_peronism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:776
+Национальные фокусы,ARG,Подготовка к войне,ARG_preparations_for_war,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1883
+Национальные фокусы,ARG,Производственная программа,ARG_production_initiative,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5632
+Национальные фокусы,ARG,Пропагандировать урбанизацию,ARG_promote_urbanization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2812
+Национальные фокусы,ARG,Быстрая милитаризация,ARG_rapid_militirization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1624
+Национальные фокусы,ARG,Быстрая урбанизация,ARG_rapid_urbanization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5982
+Национальные фокусы,ARG,Обратиться к государству [CHL.GetNameDefCap],ARG_reach_out_to_chile,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2119
+Национальные фокусы,ARG,Обратиться к мировым державам,ARG_reach_out_to_the_great_powers,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5570
+Национальные фокусы,ARG,Обратиться к государству [SOV.GetNameDef],ARG_reach_out_to_the_soviet_union,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4453
+Национальные фокусы,ARG,Восстановить Ligas Patrióticas,ARG_reestablish_ligas_patrioticas,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:929
+Национальные фокусы,ARG,Реформировать промышленность,ARG_reform_our_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5016
+Национальные фокусы,ARG,Государственная регуляция зарплат,ARG_regulated_national_salaries,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3008
+Национальные фокусы,ARG,Улучшить систему образования,ARG_reinforce_the_education_system,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2945
+Национальные фокусы,ARG,Укрепление сотрудничества,ARG_reinforced_alliance,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3361
+Национальные фокусы,ARG,Отпустить Хельмута,ARG_release_hellmuth,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2352
+Национальные фокусы,ARG,Переработать соглашение Рока — Ренсимена,ARG_revisit_the_roca_runciman_treaty,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6177
+Национальные фокусы,ARG,Возродить колониальный план,ARG_revive_the_colonial_plan,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2024
+Национальные фокусы,ARG,Роберто Мария Ортис,ARG_roberto_maria_ortiz,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:51
+Национальные фокусы,ARG,Влияние Королевских ВВС,ARG_royal_airforce_influence,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3207
+Национальные фокусы,ARG,Влияние Королевского ВМФ,ARG_royal_navy_influence,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3303
+Национальные фокусы,ARG,[SOU.GetAdjective]ие производители,ARG_russian_manufacturers,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4907
+Национальные фокусы,ARG,Защитить границы,ARG_secure_the_borders,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2474
+Национальные фокусы,ARG,Сковать оппозицию,ARG_secure_the_opposition,cost,5,3,-2,ед. стоимости фокуса,,common/national_focus/argentina.txt:2888
+Национальные фокусы,ARG,Обратиться за помощью к Америке,ARG_seek_american_support,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3165
+Национальные фокусы,ARG,Фонд общественного благосостояния,ARG_social_welfare_fund,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3030
+Национальные фокусы,ARG,Исследователи-социалисты,ARG_socialist_researchers,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5116
+Национальные фокусы,ARG,Панамериканское сотрудничество,ARG_south_american_alliance,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3637
+Национальные фокусы,ARG,Южноамериканское единство,ARG_south_american_unity,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2277
+Национальные фокусы,ARG,Советская промышленная модель,ARG_soviet_industrial_model,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4833
+Национальные фокусы,ARG,Государственный атеизм,ARG_state_atheism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5071
+Национальные фокусы,ARG,Изучить битву у Ла-Платы,ARG_study_the_battle_of_the_river_plate,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3816
+Национальные фокусы,ARG,Подавить несогласных,ARG_subdue_dissension,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:645
+Национальные фокусы,ARG,Поддержать радикальный национализм,ARG_support_radical_nationalism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:869
+Национальные фокусы,ARG,Поддержать переворот в Испании,ARG_support_the_spanish_coup,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1261
+Национальные фокусы,ARG,Поддержать республиканцев в Испании,ARG_support_the_spanish_republicans,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4374
+Национальные фокусы,ARG,Технические училища,ARG_technical_schools,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:6314
+Национальные фокусы,ARG,Давление со стороны американцев,ARG_the_american_push,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:704
+Национальные фокусы,ARG,Главный город Аргентины,ARG_the_argentinian_metropole,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5785
+Национальные фокусы,ARG,Кабинет Кастильо,ARG_the_castillo_cabinet,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:319
+Национальные фокусы,ARG,Справедливые выборы,ARG_the_clean_election,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2697
+Национальные фокусы,ARG,Старый враг,ARG_the_old_enemy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2230
+Национальные фокусы,ARG,Вторая Аргентинская Республика,ARG_the_second_argentine_republic,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3743
+Национальные фокусы,ARG,Машина войны,ARG_the_war_machine,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2427
+Национальные фокусы,ARG,[ARG.GetName] вновь будет великой страной,ARG_towards_a_greater_argentina,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:419
+Национальные фокусы,ARG,Объединить континент,ARG_unify_south_america,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5230
+Национальные фокусы,ARG,Unión Nacional Fascista,ARG_union_nacional_fascista,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1577
+Национальные фокусы,ARG,Объединить рабочих Аргентины,ARG_unite_the_workers_of_argentina,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4482
+Национальные фокусы,ARG,Университет Буэнос-Айреса,ARG_universidad_de_buenos_aires,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:444
+Национальные фокусы,ARG,Университетские реформы,ARG_university_reforms,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:2986
+Национальные фокусы,ARG,Подготовка по стандартам ВС США,ARG_us_army_training,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:3410
+Национальные фокусы,ARG,Программа подготовки морпехов США,ARG_us_marine_program,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4083
+Национальные фокусы,ARG,Да здравствует революция,ARG_viva_la_revolucion,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4507
+Национальные фокусы,ARG,Военное управление,ARG_war_division,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:1690
+Национальные фокусы,ARG,Женщины в промышленности,ARG_women_in_industry,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4663
+Национальные фокусы,ARG,Сотрудничество с националистами,ARG_work_with_the_nationalists,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:183
+Национальные фокусы,ARG,Права рабочих,ARG_workers_rights,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:4993
+Национальные фокусы,ARG,Yacimientos Petrolíferos Fiscales,ARG_yacimientos_petroliferos_fiscales,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/argentina.txt:5953
+Национальные фокусы,BRA,Уладить трудовые конфликты,BRA_address_labor_disputes,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5186
+Национальные фокусы,BRA,Сблизиться с [SOU.Capital.GetCapitalVictoryPointName],BRA_align_with_moscow,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5812
+Национальные фокусы,BRA,Сблизиться с богословами-социалистами,BRA_allow_the_church_to_operate,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6110
+Национальные фокусы,BRA,Снова приступить к колонизации Амазонии,BRA_amazonian_settlement,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7390
+Национальные фокусы,BRA,Анауэ!,BRA_anaue,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:350
+Национальные фокусы,BRA,Изгнать империи,BRA_anti_imperialism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6683
+Национальные фокусы,BRA,Захват Амазонии,BRA_attack_bolivia,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4291
+Национальные фокусы,BRA,Упреждающий удар,BRA_attack_chile,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4417
+Национальные фокусы,BRA,Бразильская автаркия,BRA_autarky,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:404
+Национальные фокусы,BRA,Запретить политические партии,BRA_ban_political_parties,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:581
+Национальные фокусы,BRA,Запретить коммунистическую партию,BRA_ban_the_communist_party,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4967
+Национальные фокусы,BRA,Banco do Brasil,BRA_banco_do_brasil,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1879
+Национальные фокусы,BRA,Batalha da Borracha,BRA_batalha_do_borracha,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1586
+Национальные фокусы,BRA,Принять Берлинские соглашения,BRA_berlin_accords,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3104
+Национальные фокусы,BRA,Фонд национальных технологий,BRA_bonus_tech_slot,completion_reward/add_research_slot,1,2,1,игровое значение,,common/national_focus/brazil.txt:1867
+Национальные фокусы,BRA,Фонд национальных технологий,BRA_bonus_tech_slot,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1858
+Национальные фокусы,BRA,Бразилия интегралистская,BRA_brazil_integral,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:965
+Национальные фокусы,BRA,Переворот Кангасу,BRA_cangaco_coup,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5894
+Национальные фокусы,BRA,Построить новую столицу,BRA_centralize_development,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1976
+Национальные фокусы,BRA,Сотрудничать с церковью,BRA_church,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4901
+Национальные фокусы,BRA,Последствия кофейного кризиса,BRA_coffee_crisis_aftermath,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1067
+Национальные фокусы,BRA,План Коэна,BRA_cohen_plan,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:305
+Национальные фокусы,BRA,Коллективизация сельского хозяйства,BRA_collectivization_of_agriculture,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5964
+Национальные фокусы,BRA,Коллективизация транспорта,BRA_collectivization_of_transport,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5985
+Национальные фокусы,BRA,Подавить сепаратизм,BRA_combat_separatism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5222
+Национальные фокусы,BRA,Companhia Siderúrgica Nacional,BRA_companhia_siderurgica_nacional,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1224
+Национальные фокусы,BRA,Реформировать трудовое законодательство,BRA_consolidation_of_labor_laws,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7817
+Национальные фокусы,BRA,Конституционная монархия как компромисс,BRA_constitutional_monarchy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6972
+Национальные фокусы,BRA,Призвать к централизации,BRA_continue_centralization,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4730
+Национальные фокусы,BRA,Политика добрососедства,BRA_cooperation_in_the_americas,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2057
+Национальные фокусы,BRA,Перейти к корпоративизму,BRA_corporatism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:455
+Национальные фокусы,BRA,Обратиться к военной верхушке,BRA_court_the_military,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4751
+Национальные фокусы,BRA,Латиноамериканский социалистический кооператив,BRA_create_faction,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6649
+Национальные фокусы,BRA,Разобраться с кангасу,BRA_deal_with_the_cangaceiro,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1429
+Национальные фокусы,BRA,Декрет номер 37,BRA_decree_no_37,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:685
+Национальные фокусы,BRA,Защита отечества,BRA_defense_of_the_fatherland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3793
+Национальные фокусы,BRA,Повысить расходы на оборону,BRA_defense_spending,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2104
+Национальные фокусы,BRA,Потребовать от Португалии полного подчинения,BRA_demand_portugese_submission,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7560
+Национальные фокусы,BRA,Потребовать португальские колонии,BRA_demand_portugese_territory,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7513
+Национальные фокусы,BRA,Departamento de Propaganda,BRA_departamendo_de_propaganda,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:507
+Национальные фокусы,BRA,Departamento de Ordem Política e Social,BRA_departamento_de_ordem_politica_e_social,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:525
+Национальные фокусы,BRA,Departamento Feminino,BRA_departamento_feminino,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:876
+Национальные фокусы,BRA,Свергнуть правителя ([ROOT.GetLeader]),BRA_depose_vargas,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:782
+Национальные фокусы,BRA,Desenvolvimento,BRA_desenvolvimentismo,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1151
+Национальные фокусы,BRA,Сорвать операцию «Боливар»,BRA_disrupt_operation_bolivar,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2535
+Национальные фокусы,BRA,Национальная военная промышленность,BRA_domestic_arms_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1309
+Национальные фокусы,BRA,Гегемония в Новом Свете,BRA_domination_of_the_americas,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3046
+Национальные фокусы,BRA,Восстановить Бразильскую империю,BRA_empire_of_brazil,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7412
+Национальные фокусы,BRA,Покончить с вмешательством военных,BRA_end_military_interference,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5059
+Национальные фокусы,BRA,Отменить чрезвычайное положение,BRA_end_the_state_of_emergency,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4597
+Национальные фокусы,BRA,Обеспечить военную поддержку,BRA_ensure_continued_military_support,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:105
+Национальные фокусы,BRA,Пролетарское равенство,BRA_equality_for_women,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6131
+Национальные фокусы,BRA,Построить завод Caloi,BRA_establish_caloi,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7897
+Национальные фокусы,BRA,Companhia Vale do Rio Doce,BRA_establish_companhia_vale_do_rio_doce,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1625
+Национальные фокусы,BRA,Учредить DASP,BRA_establish_psad,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:663
+Национальные фокусы,BRA,Лояльное к бизнесу налогообложение,BRA_establish_the_brazilian_investment_bank,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4880
+Национальные фокусы,BRA,Estado Moderno,BRA_estado_moderno,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:172
+Национальные фокусы,BRA,Estado Novo,BRA_estado_novo,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:240
+Национальные фокусы,BRA,Этичный интернационализм,BRA_ethical_internationalism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1039
+Национальные фокусы,BRA,Расширить колониальную империю,BRA_expand_colonial_empire,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7632
+Национальные фокусы,BRA,Расширить Фордландию,BRA_expand_fordlandia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1792
+Национальные фокусы,BRA,Расширить операцию «Боливар»,BRA_expand_operation_bolivar,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3168
+Национальные фокусы,BRA,Fábrica Nacional de Motores,BRA_fabrica_nacional_de_motores,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1747
+Национальные фокусы,BRA,[BRA_federal_development_key],BRA_federal_development,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1917
+Национальные фокусы,BRA,Федеральный план по борьбе с безработицей,BRA_federal_employment_plan,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:708
+Национальные фокусы,BRA,Финансовое стимулирование,BRA_financial_stimulation,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2030
+Национальные фокусы,BRA,Legião Estrangeira,BRA_foreign_legion,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2381
+Национальные фокусы,BRA,Сформировать МЕРКОСУР,BRA_form_mercosul,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4560
+Национальные фокусы,BRA,Освободить Престеса из тюрьмы,BRA_free_prestes,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5489
+Национальные фокусы,BRA,Либерализовать политический дискурс,BRA_free_speech,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5102
+Национальные фокусы,BRA,Доминирование в Южной Атлантике,BRA_german_cooperation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3410
+Национальные фокусы,BRA,Германская программа развития подводного флота,BRA_german_subs,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3329
+Национальные фокусы,BRA,Приобрести немецкие танки,BRA_german_tanks,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3206
+Национальные фокусы,BRA,Укрепить федерализм,BRA_greater_federalism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4686
+Национальные фокусы,BRA,Гайанский кризис,BRA_guyana_crisis,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3737
+Национальные фокусы,BRA,Сформировать национальную гвардию,BRA_implement_a_national_guard,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4773
+Национальные фокусы,BRA,Действовать согласно статье 138,BRA_implement_article_138,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4922
+Национальные фокусы,BRA,Мы верим в Варгаса,BRA_in_vargas_we_trust,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:900
+Национальные фокусы,BRA,Внедрить агентов в ряды военных,BRA_infilitrate_the_military,cost,10,3,-7,ед. стоимости фокуса,,common/national_focus/brazil.txt:5440
+Национальные фокусы,BRA,За отечество,BRA_integrity_of_the_fatherland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:928
+Национальные фокусы,BRA,Интернациональные бригады,BRA_international_brigades,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6201
+Национальные фокусы,BRA,Инвестировать в порты,BRA_invest_in_ports,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1702
+Национальные фокусы,BRA,Инвестировать в железные дороги,BRA_invest_in_railways,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1472
+Национальные фокусы,BRA,Инвестировать в дорожную инфраструктуру,BRA_invest_in_road_infrastructure,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1659
+Национальные фокусы,BRA,Подкупить военных,BRA_invest_in_the_armed_forces,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7045
+Национальные фокусы,BRA,Пригласить иностранные корпорации,BRA_invite_foreign_companies,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5281
+Национальные фокусы,BRA,Раздать королевские титулы,BRA_issue_lordships,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7156
+Национальные фокусы,BRA,Итальянская программа развития авиации,BRA_italian_aircraft,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3999
+Национальные фокусы,BRA,Кооперация с итальянской автоиндустрией,BRA_italian_car_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3957
+Национальные фокусы,BRA,[ITA.GetAdjective]о-[ROOT.GetAdjective]ий раздел Африки,BRA_italian_cooperation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4202
+Национальные фокусы,BRA,Совместная разработка двигателей с Италией,BRA_italian_trucks,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4102
+Национальные фокусы,BRA,Дипломатия ягуаров,BRA_jaguar_diplomacy,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6705
+Национальные фокусы,BRA,Вступить в Коминтерн,BRA_join_the_comintern,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6549
+Национальные фокусы,BRA,[BRA_kgbrazil_key],BRA_kgbrazil,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6431
+Национальные фокусы,BRA,Начать революцию,BRA_launch_the_revolution,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5613
+Национальные фокусы,BRA,[SOV.GetNameDef] и лицензионные соглашения,BRA_license_soviet_designs,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6310
+Национальные фокусы,BRA,Построить аэропорт в Парнамирине,BRA_natal_naval_base,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2639
+Национальные фокусы,BRA,Национальный совет по нефти,BRA_national_petroleum_council,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1541
+Национальные фокусы,BRA,Национализация промышленности,BRA_nationalization_of_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5943
+Национальные фокусы,BRA,Национализировать банки,BRA_nationalize_the_banks,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4855
+Национальные фокусы,BRA,Нет коммунизму в Южной Америке,BRA_no_communism_in_south_america,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2953
+Национальные фокусы,BRA,Нет фашизму в Южной Америке,BRA_no_fascism_in_south_america,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2827
+Национальные фокусы,BRA,Предотвратить культ личности,BRA_oust_prestes,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5858
+Национальные фокусы,BRA,Бросок к Панаме,BRA_panama_push,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4454
+Национальные фокусы,BRA,Интервенция в Парагвай,BRA_paraguay_intervention,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4333
+Национальные фокусы,BRA,Batalhões de Presos,BRA_penal_battalions,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7320
+Национальные фокусы,BRA,Поддержать претензии Педру де Алькантара,BRA_petropolis_line,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6917
+Национальные фокусы,BRA,Министерские посты для генералов,BRA_posts_for_generals,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5010
+Национальные фокусы,BRA,Конференция на реке Потенжи,BRA_potenji_river_conference,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2579
+Национальные фокусы,BRA,Второе коммунистическое восстание,BRA_prepare_for_second_intentona,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5373
+Национальные фокусы,BRA,Вернуть кофейных баронов,BRA_promote_agriculture,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7187
+Национальные фокусы,BRA,Стимулировать иммиграцию,BRA_promote_immigration_to_brazil,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1450
+Национальные фокусы,BRA,Развивать добычу ресурсов,BRA_promote_resource_extraction,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1186
+Национальные фокусы,BRA,Спровоцировать Аргентину,BRA_provoke_argentina,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4375
+Национальные фокусы,BRA,Приобрести советское снаряжение,BRA_purchase_soviet_equipment,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6247
+Национальные фокусы,BRA,Радикализовать пролетариат,BRA_radicalize_the_proletariat,cost,5,3,-2,ед. стоимости фокуса,,common/national_focus/brazil.txt:5464
+Национальные фокусы,BRA,Radio Nacional,BRA_radio_nacional,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1126
+Национальные фокусы,BRA,Быстрая индустриализация,BRA_rapid_industrialization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6017
+Национальные фокусы,BRA,Обратиться к соседям,BRA_reach_out_to_our_neighbors,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2257
+Национальные фокусы,BRA,$ARG_reach_out_to_the_great_powers$,BRA_reach_out_to_the_great_powers,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1407
+Национальные фокусы,BRA,Цисплатинский реваншизм,BRA_reclaim_territory_in_south_america,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7445
+Национальные фокусы,BRA,Обновить флот,BRA_reinvigorate_the_navy,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:989
+Национальные фокусы,BRA,Отказаться от космополитизма,BRA_reject_cosmopolitanism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:843
+Национальные фокусы,BRA,Отменить закон о национальной безопасности,BRA_repeal_the_national_security_law,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4641
+Национальные фокусы,BRA,Восстановление бразильской чести,BRA_restoration_of_honor,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7610
+Национальные фокусы,BRA,Политика кофе с молоком,BRA_restore_the_coffee_barons,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6940
+Национальные фокусы,BRA,Возродить Aliança Nacional Libertadora,BRA_revive_the_anl,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5526
+Национальные фокусы,BRA,Вознаградить армию за лояльность,BRA_reward_army_loyalty,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:761
+Национальные фокусы,BRA,Романтизировать историю Империи,BRA_romanticize_the_old_empire,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6863
+Национальные фокусы,BRA,Принять Римские соглашения,BRA_rome_accords,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3880
+Национальные фокусы,BRA,Основать Королевский колледж в городе [ROOT.Capital.GetCapitalVictoryPointName],BRA_royal_colleges,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7133
+Национальные фокусы,BRA,Обеспечить безопасность границ,BRA_secure_our_borders,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:815
+Национальные фокусы,BRA,Обратиться за [SOV.GetAdjective]ой помощью,BRA_seek_soviet_support,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5579
+Национальные фокусы,BRA,Senta a Púa!,BRA_senta_a_pua,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2895
+Национальные фокусы,BRA,Положить конец южноамериканскому капитализму,BRA_smash_democracy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6793
+Национальные фокусы,BRA,Разгромить фашизм в Южной Америке,BRA_smash_fascism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6585
+Национальные фокусы,BRA,Cobras Fumantes,BRA_smoking_cobras,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2782
+Национальные фокусы,BRA,Совместные военные учения в Южной Америке,BRA_south_american_defense_cooperation,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2295
+Национальные фокусы,BRA,Латиноамериканский научно-исследовательский совет,BRA_south_american_research_cooperation,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2440
+Национальные фокусы,BRA,Наладить сотрудничество с советской военной промышленностью,BRA_soviet_arms_industry,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6349
+Национальные фокусы,BRA,Советская экономическая помощь,BRA_soviet_economic_aid,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6153
+Национальные фокусы,BRA,Снова разжечь войну за Акри,BRA_spirit_of_acre_war,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7477
+Национальные фокусы,BRA,Расширить революцию,BRA_spread_the_revolution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6521
+Национальные фокусы,BRA,Атеистическое государство,BRA_state_atheism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6089
+Национальные фокусы,BRA,Стимулировать экономику,BRA_stimulate_the_civilian_economy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1257
+Национальные фокусы,BRA,Поддержать промышленников,BRA_support_industrialists,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7755
+Национальные фокусы,BRA,Отец бедняков,BRA_support_rural_folk,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7706
+Национальные фокусы,BRA,Поддержать сахарных баронов,BRA_support_the_landowners,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7679
+Национальные фокусы,BRA,Склонить кангасу на нашу сторону,BRA_sway_the_cangaco,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5555
+Национальные фокусы,BRA,Повлиять на соседей,BRA_sway_the_neighbors,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6723
+Национальные фокусы,BRA,Университет Сан-Паулу,BRA_tech_slot_1,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:560
+Национальные фокусы,BRA,Федеральный университет в городе [ROOT.Capital.GetCapitalVictoryPointName],BRA_tech_slot_2,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:4943
+Национальные фокусы,BRA,[BRA.GetADjectiveCap]ий народный университет,BRA_tech_slot_3,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6225
+Национальные фокусы,BRA,Международный кризис,BRA_the_international_crisis,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5338
+Национальные фокусы,BRA,Польская конституция,BRA_the_polaca,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:330
+Национальные фокусы,BRA,Порядок и прогресс,BRA_third_republic,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5034
+Национальные фокусы,BRA,Tribunal de Segurança Nacional,BRA_tribunal_de_seguranca_nacional,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:48
+Национальные фокусы,BRA,Подорвать власть Национального конгресса,BRA_undermine_democracy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7018
+Национальные фокусы,BRA,América do Sul,BRA_unify_south_america,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7951
+Национальные фокусы,BRA,Основать СЛАСР,BRA_union_of_latin_american_socialist_republics,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6766
+Национальные фокусы,BRA,Соединенные королевства Бразилии и Португалии,BRA_united_kingdom_of_brazil_and_portugal,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7280
+Национальные фокусы,BRA,Соединенные Штаты Бразилии,BRA_united_states_of_brazil,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5126
+Национальные фокусы,BRA,Соединенные Штаты Южной Америки,BRA_united_states_of_south_america,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5151
+Национальные фокусы,BRA,Ультиматум Уругваю,BRA_uruguay_ultimatum,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3845
+Национальные фокусы,BRA,[USA.GetAdjective]о-[ROOT.GetAdjective]ий обмен технологиями,BRA_us_brazil_technology_exchange,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:3004
+Национальные фокусы,BRA,Воспользоваться законом о национальной безопасности,BRA_use_the_national_security_law,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:7212
+Национальные фокусы,BRA,Поддержать претензии Педру Энрике,BRA_vassouras_line,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:6893
+Национальные фокусы,BRA,Облигации военного займа,BRA_war_bonds,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:5246
+Национальные фокусы,BRA,Военное производство,BRA_war_production,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:1355
+Национальные фокусы,BRA,[USA.Capital.GetCapitalVictoryPointName] предлагает сотрудничать,BRA_washington_accords,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:2483
+Национальные фокусы,BRA,Сотрудничество с интегралистами,BRA_work_with_the_integralists,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/brazil.txt:138
+Национальные фокусы,FIN,Крик о помощи,FIN_a_cry_for_help,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/finland.txt:7038
+Национальные фокусы,FIN,Амбиции на юге,FIN_ambitions_in_the_south,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:6793
+Национальные фокусы,FIN,Вооружить «Лотта свярд»,FIN_arm_the_lotta_svard,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:6874
+Национальные фокусы,FIN,Услуги зарубежных экспертов по вооружению,FIN_bring_foreign_armor_experts,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:7910
+Национальные фокусы,FIN,Промышленное сотрудничество,FIN_industrial_cooperation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:7810
+Национальные фокусы,FIN,Вступить в альянс «[GetFascistFactionForFinland]»,FIN_join_axis,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/finland.txt:7668
+Национальные фокусы,FIN,Вступить в альянс «[GetAlliesFactionForFinland]»,FIN_join_the_allies,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/finland.txt:5364
+Национальные фокусы,FIN,Военные исследования,FIN_military_research,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:7860
+Национальные фокусы,FIN,Национальное единство,FIN_national_unity,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:6711
+Национальные фокусы,FIN,Дьяволы Пярми,FIN_parmis_devils,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/finland.txt:6926
+Национальные фокусы,FIN,Железные дороги и инфраструктура,FIN_railways_and_infrastructure,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:4866
+Национальные фокусы,FIN,Обратиться к Скандинавии,FIN_reach_out_to_scandinavia,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/finland.txt:5288
+Национальные фокусы,FIN,Искать немецкой защиты,FIN_seek_german_protection,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/finland.txt:7614
+Национальные фокусы,FIN,Союз финских братьев по оружию,FIN_union_of_finnish_brothers_in_arms,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/finland.txt:6905
+Национальные фокусы,FIN,Схроны с оружием,FIN_weapon_caches,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/finland.txt:6690
+Национальные фокусы,FRA,Французский Алжир,FRA_algerie_france,cost,10,5,-5,ед. стоимости фокуса,10,common/national_focus/france.txt:366
+Национальные фокусы,FRA,Инвестировать в Индокитай,FRA_invest_in_indochina,cost,10,5,-5,ед. стоимости фокуса,10,common/national_focus/france.txt:548
+Национальные фокусы,FRA,Инвестировать в Сирию,FRA_invest_in_syria,cost,10,5,-5,ед. стоимости фокуса,10,common/national_focus/france.txt:646
+Национальные фокусы,FRA,Инвестировать в Западную Африку,FRA_invest_in_west_africa,cost,10,5,-5,ед. стоимости фокуса,10,common/national_focus/france.txt:485
+Национальные фокусы,FRA,Урбанизация,FRA_metropolitan_france,cost,10,5,-5,ед. стоимости фокуса,10,common/national_focus/france.txt:184
+Национальные фокусы,GER,Сельскохозяйственные реформы,GER_agricultural_reforms,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:667
+Национальные фокусы,GER,Построить оборонную промышленность,GER_build_defense_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:910
+Национальные фокусы,GER,Построить Рурскую плотину,GER_build_the_rur_dam,cost,10,3,-7,ед. стоимости фокуса,,common/national_focus/germany.txt:1111
+Национальные фокусы,GER,Разработать исследовательские комплексы Heraeus,GER_develop_heraeus_facilities,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:1542
+Национальные фокусы,GER,Пикирующие бомбардировщики,GER_dive_bombers,completion_reward/add_tech_bonus[GER_dive_bombers]/bonus,0.5,1,0.5,игровое значение,,common/national_focus/germany.txt:5019
+Национальные фокусы,GER,Развитие промышленности,GER_industrial_expansion,completion_reward/modify_building_resources/amount,1,3,2,игровое значение,,common/national_focus/germany.txt:533
+Национальные фокусы,GER,Развитие промышленности,GER_industrial_expansion,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:478
+Национальные фокусы,GER,Инвестировать в Vereinigte Stahlwerke,GER_invest_in_vereinigte_stahlwerke,completion_reward/42/add_resource#2/amount,2,10,8,игровое значение,,common/national_focus/germany.txt:630
+Национальные фокусы,GER,Инвестировать в Vereinigte Stahlwerke,GER_invest_in_vereinigte_stahlwerke,completion_reward/add_to_variable/GER_recovering_economy_modifier_local_resources_factor,0.05,0.1,0.05,игровое значение,,common/national_focus/germany.txt:651
+Национальные фокусы,GER,Инвестировать в Vereinigte Stahlwerke,GER_invest_in_vereinigte_stahlwerke,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:584
+Национальные фокусы,GER,Имперская научная программа,GER_invite_scientists_back,completion_reward/add_to_variable/GER_industrial_research_speed_factor,0.05,0.1,0.05,игровое значение,,common/national_focus/germany.txt:27053
+Национальные фокусы,GER,Массовое производство,GER_mass_production,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:854
+Национальные фокусы,GER,Объединить народ,GER_rally_the_nation,completion_reward/add_war_support,0.05,0.4,0.35,игровое значение,,common/national_focus/germany.txt:21776
+Национальные фокусы,GER,Австрийский вопрос,GER_the_austrian_question,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:27815
+Национальные фокусы,GER,Урбанизация,GER_urbanization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:735
+Национальные фокусы,GER,Военное производство,GER_war_production,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:967
+Национальные фокусы,GER,Немецкое экономическое чудо,GER_wirtschaftswunder,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/germany.txt:791
+Национальные фокусы,GER,Права рабочих,GER_workers_rights,completion_reward/add_to_variable#2/GER_industrial_production_factory_efficiency_gain_factor,0.05,0.08,0.03,игровое значение,,common/national_focus/germany.txt:455
+Национальные фокусы,GER,Права рабочих,GER_workers_rights,completion_reward/add_to_variable#3/GER_industrial_production_factory_start_efficiency_factor,0.05,0.08,0.03,игровое значение,,common/national_focus/germany.txt:459
+Национальные фокусы,ITA,Расширить национальные университеты,ITA_expand_national_universities,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/italy.txt:3421
+Национальные фокусы,ITA,Инвестиции в «Эдисон»,ITA_investments_in_edison,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/italy.txt:3361
+Национальные фокусы,ITA,Модернизировать южную Италию,ITA_modernize_the_mezzogiorno,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/italy.txt:3048
+Национальные фокусы,ITA,Развитие железных дорог,ITA_railway_innovations,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/italy.txt:3281
+Национальные фокусы,ITA,Сталелитейный завод в Терни,ITA_steel_industry_in_terni,completion_reward/2/add_resource/amount,8,16,8,игровое значение,,common/national_focus/italy.txt:2762
+Национальные фокусы,ITA,Сталелитейный завод в Терни,ITA_steel_industry_in_terni,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/italy.txt:2743
+Национальные фокусы,ITA,Усилить промышленность на севере,ITA_strengthen_northern_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/italy.txt:2871
+Национальные фокусы,JAP,Принять новую штурмовую доктрину,JAP_adopt_new_assault_doctrine,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:28920
+Национальные фокусы,JAP,Разработать смертоносное пехотное вооружение,JAP_develop_lethal_infantry_equipment,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:29006
+Национальные фокусы,JAP,Разработать совершенную артиллерию,JAP_develop_sophisticated_artillery_equipment,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:29094
+Национальные фокусы,JAP,Разработка китайских ресурсов,JAP_develop_the_chinese_resources,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/japan.txt:12107
+Национальные фокусы,JAP,Усилить йеновый блок,JAP_develop_the_yen_bloc,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:9474
+Национальные фокусы,JAP,Расширить технический отдел флота,JAP_expand_navy_technical_department,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/japan.txt:31222
+Национальные фокусы,JAP,Расширить полигон Ираго,JAP_expand_the_irago_proving_ground,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:29183
+Национальные фокусы,JAP,Расширить Общество изучения Сёва,JAP_expand_the_showa_research_association,cost,10,3,-7,ед. стоимости фокуса,,common/national_focus/japan.txt:8233
+Национальные фокусы,JAP,Финансировать институт RIKEN,JAP_fund_the_riken_institute,cost,10,3,-7,ед. стоимости фокуса,,common/national_focus/japan.txt:25786
+Национальные фокусы,JAP,Великая Восточноазиатская железная дорога,JAP_greater_east_asia_railroad,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:9595
+Национальные фокусы,JAP,Воспитывать дух бусидо,JAP_instill_the_spirit_of_bushido,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:29376
+Национальные фокусы,JAP,Современные бомбардировщики,JAP_modern_bombers,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/japan.txt:30226
+Национальные фокусы,JAP,Национализировать верфи «Фудзинагата»,JAP_nationalize_fujinagata_shipyards,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/japan.txt:32654
+Национальные фокусы,JAP,Движение за новый порядок,JAP_new_order_movement,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/japan.txt:8564
+Национальные фокусы,JAP,Продвигать объединение Азии,JAP_promote_pan_asianism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:9760
+Национальные фокусы,JAP,Программа линкоров,JAP_sea_battleship_initiative,cost,10,3,-7,ед. стоимости фокуса,,common/national_focus/japan.txt:31724
+Национальные фокусы,JAP,Великая восточноазиатская сфера совместного процветания,JAP_sea_greater_east_asian_co_properity_sphere,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/japan.txt:9296
+Национальные фокусы,JAP,Увеличенная дальность полета,JAP_sea_long_operational_range,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/japan.txt:30481
+Национальные фокусы,JAP,Прочные самолеты,JAP_sea_sturdy_aircraft,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/japan.txt:30419
+Национальные фокусы,JAP,Летящие гуси,JAP_the_flying_geese,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/japan.txt:9543
+Национальные фокусы,NOR,Культивировать консервативные партии,NOR_cultivate_the_conservative_parties,completion_reward/add_political_power,50,80,30,игровые ед. параметра,,common/national_focus/norway.txt:4377
+Национальные фокусы,NOR,Семена революции,NOR_the_seeds_of_the_revolution,completion_reward/add_political_power,50,75,25,игровые ед. параметра,,common/national_focus/norway.txt:544
+Национальные фокусы,NOR,Семена революции,NOR_the_seeds_of_the_revolution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/norway.txt:536
+Национальные фокусы,NOR,Восстание рабочих и крестьян,NOR_workers_and_farmers_rise,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/norway.txt:885
+Национальные фокусы,POL,Собрать кабинет левых политиков,POL_KPP_focus,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5695
+Национальные фокусы,POL,Восстановить Унию,POL_LIT_union,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10188
+Национальные фокусы,POL,Примкнуть к Союзникам,POL_ROM_join_allies,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11140
+Национальные фокусы,POL,Крейсеры во флоте,POL_a_cruiser_navy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15796
+Национальные фокусы,POL,Сейм левого толка,POL_a_leftist_sejm,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5474
+Национальные фокусы,POL,Отменить сегрегацию,POL_abolish_segregated_seating,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:559
+Национальные фокусы,POL,Асы в изгнании,POL_aces_in_exile,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14717
+Национальные фокусы,POL,Адаптивное проектирование,POL_adaptive_designs,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1551
+Национальные фокусы,POL,Польская математическая школа,POL_additional_research_slot1,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:59
+Национальные фокусы,POL,Аграрная реформа,POL_agrarian_reform,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:780
+Национальные фокусы,POL,Расширение авиабаз,POL_air_base_expansion,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:1650
+Национальные фокусы,POL,Инновации в авиации,POL_air_innovations,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1743
+Национальные фокусы,POL,Программа модернизации ВВС,POL_air_modernisations_programme,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1949
+Национальные фокусы,POL,Габсбургский альянс,POL_align_with_habsburgs,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8520
+Национальные фокусы,POL,Пойти западным курсом,POL_align_with_the_west,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:4616
+Национальные фокусы,POL,Аннексировать Чехословакию,POL_annex_czech,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2927
+Национальные фокусы,POL,Техника для защиты от блица,POL_anti_blitz_vehicles,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1529
+Национальные фокусы,POL,Антикапиталистическая революция,POL_anti_capitalist_revolution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6278
+Национальные фокусы,POL,Военные против фашизма,POL_anti_fascist_military,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6743
+Национальные фокусы,POL,Антиимпериалистическая политика,POL_anti_imperialism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6254
+Национальные фокусы,POL,Противотанковые орудия,POL_anti_tank_guns,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1501
+Национальные фокусы,POL,Вооружить бойцов-монархистов,POL_arm_monarchist_militants,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:10063
+Национальные фокусы,POL,Вооружить крестьянское ополчение,POL_arm_peasant_militia,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5319
+Национальные фокусы,POL,Армия Людова,POL_armia_ludowa,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7418
+Национальные фокусы,POL,Модернизация армии,POL_army_modernisation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1333
+Национальные фокусы,POL,Модернизация артиллерии,POL_artillery_modernisation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1474
+Национальные фокусы,POL,Заявить о правах на восточные территории,POL_assert_eastern_claims,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:13254
+Национальные фокусы,POL,Заявить о правах на восточные территории,POL_assert_eastern_claims_pavel,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9460
+Национальные фокусы,POL,Заявить о правах на западные территории,POL_assert_western_claims,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9485
+Национальные фокусы,POL,Провести послевоенные границы,POL_assurance_of_loyalty,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12211
+Национальные фокусы,POL,Привлечь иностранных производителей машин,POL_attract_foreign_motors,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1393
+Национальные фокусы,POL,Привлечь поляков в Гдыню,POL_attract_poles_to_gdynia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15390
+Национальные фокусы,POL,Австро-венгерский союз,POL_austro_hungarian_alliance,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14224
+Национальные фокусы,POL,Балтийский альянс,POL_baltic_alliance_focus,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3226
+Национальные фокусы,POL,Страж Балтики,POL_baltic_navy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15956
+Национальные фокусы,POL,Безопасность на Прибалтике,POL_baltic_security,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3000
+Национальные фокусы,POL,Утвердить балтийский социализм силой,POL_baltic_socialism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6568
+Национальные фокусы,POL,Ультиматум балтийским государствам,POL_baltic_ultimatums,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2793
+Национальные фокусы,POL,Запретить нацистскую партию,POL_ban_the_nazi_party,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:15474
+Национальные фокусы,POL,Пакт Молотова-Риббентропа,POL_beck_ribbentrop,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11787
+Национальные фокусы,POL,Белорусская армия,POL_belorussian_army,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4108
+Национальные фокусы,POL,Поддержать диктатуру,POL_camp_of_national_unity,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2283
+Национальные фокусы,POL,Центральная оборона Польши,POL_central_defence_of_poland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:691
+Национальные фокусы,POL,Стратегия центрального региона,POL_central_region_strategy,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:89
+Национальные фокусы,POL,Заявить претензии на Большую Литву,POL_claim_greater_lithuania,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10731
+Национальные фокусы,POL,Заявить претензии на Ливонию,POL_claim_livonia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10642
+Национальные фокусы,POL,Захватить Восточную Пруссию,POL_claim_prussia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10696
+Национальные фокусы,POL,Заявить претензии на Россию,POL_claim_russia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9761
+Национальные фокусы,POL,Претензии на Унию,POL_claiming_lithuania,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9901
+Национальные фокусы,POL,Взять Данциг в оборот,POL_clamp_down_on_danzig,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:15305
+Национальные фокусы,POL,Скромная модернизация,POL_coastal_defense,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15876
+Национальные фокусы,POL,Законодательно закрепить Лагерь национального объединения,POL_codify_national_unity,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2659
+Национальные фокусы,POL,Защитить Чехословакию,POL_coerce_czechoslovakia,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14169
+Национальные фокусы,POL,Независимость,POL_com_independence,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6050
+Национальные фокусы,POL,Тактика атак на торговые конвои,POL_commerce_attack,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15848
+Национальные фокусы,POL,Комитет национального освобождения,POL_committee_of_national_liberation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7372
+Национальные фокусы,POL,Общая организация общества,POL_common_organization_of_society,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2484
+Национальные фокусы,POL,Общественное управление,POL_communal_governance,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5435
+Национальные фокусы,POL,Завершить Апрельскую конституцию,POL_complete_april_constitution,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2013
+Национальные фокусы,POL,Завершить миссию Бермондта,POL_complete_the_bermontian_mission,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9576
+Национальные фокусы,POL,Консолидировать санационистское правительство,POL_consolidate_sanation_government,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2096
+Национальные фокусы,POL,Король-казак,POL_cossack_king,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8944
+Национальные фокусы,POL,Крейсерские танки,POL_cruiser_tank_experiments,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1447
+Национальные фокусы,POL,Интербригада имени Домбровского,POL_dabrowszczacy,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:7321
+Национальные фокусы,POL,Объявить о независимости,POL_declare_independence,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12257
+Национальные фокусы,POL,Потребовать Литву,POL_demand_LIT,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12746
+Национальные фокусы,POL,Потребовать Литву,POL_demand_LIT_pavel,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9100
+Национальные фокусы,POL,Потребовать Померанию,POL_demand_pomerania,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9546
+Национальные фокусы,POL,Потребовать Словакию,POL_demand_slovakia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11227
+Национальные фокусы,POL,Потребовать Словакию,POL_demand_slovakia_pavel,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9209
+Национальные фокусы,POL,Потребовать подчинения Югославии,POL_demand_yugoslav_subjugation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9705
+Национальные фокусы,POL,Министерство обороны,POL_department_for_home_defence,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2591
+Национальные фокусы,POL,Развить гданьское кораблестроение,POL_develop_gdansk_ship_building,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15549
+Национальные фокусы,POL,Развитие польского судостроения,POL_develop_polish_ship_building,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15248
+Национальные фокусы,POL,Развитие Верхней Силезии,POL_develop_upper_silesia,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:723
+Национальные фокусы,POL,Ликвидировать капиталистические империи,POL_dismantle_capitalist_empires,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6703
+Национальные фокусы,POL,Ликвидировать фашистские империи,POL_dismantle_fascist_empires,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6946
+Национальные фокусы,POL,Ликвидировать [SOV.GetAdjective]ую империю,POL_dismantle_soviet_empire,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6987
+Национальные фокусы,POL,Новый царь в Замке,POL_dissolve_the_bbwr,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2513
+Национальные фокусы,POL,Распустить сейм,POL_dissolve_the_sejm,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2202
+Национальные фокусы,POL,Разделить Литву,POL_divide_lit,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11829
+Национальные фокусы,POL,Составить проект новой конституции,POL_draft_a_new_constitution,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2392
+Национальные фокусы,POL,Ослабить санационистскую напряженность,POL_ease_sanationist_tensions,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5262
+Национальные фокусы,POL,Восточные призывники,POL_eastern_conscripts,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4081
+Национальные фокусы,POL,Выбрать лидера ПКП,POL_elect_a_PSL_leader,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7249
+Национальные фокусы,POL,Устранить социалистические партии,POL_eliminate_socialist_parties,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2163
+Национальные фокусы,POL,Усилить бойцов-фалангистов,POL_empower_falangist_militants,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:11573
+Национальные фокусы,POL,Усилить Фронт Моржес,POL_empower_the_morges,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5617
+Национальные фокусы,POL,Индустрия в ссылке,POL_exile_industries,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14837
+Национальные фокусы,POL,Модернизировать галицийскую промышленность,POL_expand_central_industrial_region,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:357
+Национальные фокусы,POL,Расширить гдыньский морской порт,POL_expand_gdynia_seaport,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15595
+Национальные фокусы,POL,Расширить ресурсы Катовице,POL_expand_katowice_mines,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:441
+Национальные фокусы,POL,Расширить верфи в Литве,POL_expand_lithuanian_shipyards,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10288
+Национальные фокусы,POL,Расширить северную железнодорожную сеть,POL_expand_northern_rail,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15712
+Национальные фокусы,POL,Расширить польскую разведку,POL_expand_polish_intelligence,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14866
+Национальные фокусы,POL,Расширить познаньские укрепления,POL_expand_poznan_forts,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3673
+Национальные фокусы,POL,Новая польская промышленность,POL_expansion_of_new_towns,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:196
+Национальные фокусы,POL,Международная Фаланга,POL_falangist_international,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12429
+Национальные фокусы,POL,Модернизация истребителей,POL_fighter_modernisation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1698
+Национальные фокусы,POL,Улучшение сети железных дорог,POL_fill_the_railways_gaps,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:581
+Национальные фокусы,POL,Финно-польский пакт,POL_finno_polish_pact,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:13987
+Национальные фокусы,POL,Продвигать польский высший класс,POL_force_polish_upper_class,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:12331
+Национальные фокусы,POL,Иностранная авиационная поддержка,POL_foreign_air_support,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14616
+Национальные фокусы,POL,Иностранная армейская поддержка,POL_foreign_army_support,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14682
+Национальные фокусы,POL,Иностранная флотская поддержка,POL_foreign_naval_support,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14771
+Национальные фокусы,POL,Укрепление севера,POL_fortification_of_belarus,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4204
+Национальные фокусы,POL,Укрепление Украины,POL_fortification_of_ukraine,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4346
+Национальные фокусы,POL,Народная немецкая самозащита,POL_german_staff,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12037
+Национальные фокусы,POL,Немецкое военное руководство,POL_german_training,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11898
+Национальные фокусы,POL,Губерния Ливония,POL_governorate_livonia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9320
+Национальные фокусы,POL,Великая уния,POL_greater_commonwealth,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10762
+Национальные фокусы,POL,Великая Польская ССР,POL_greater_polish_SSR,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6082
+Национальные фокусы,POL,Габсбург,POL_habsburg,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7729
+Национальные фокусы,POL,Концепция тяжелого истребителя,POL_heavy_fighter_concept,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1769
+Национальные фокусы,POL,Укрепленный район в Хеле,POL_hel_fortified_area,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3727
+Национальные фокусы,POL,Гогенцоллерны,POL_hohenzollern,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8900
+Национальные фокусы,POL,Националистическое образование,POL_ideological_fanaticism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:527
+Национальные фокусы,POL,Подлодка «Орел»,POL_import_submarine_technology,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15822
+Национальные фокусы,POL,Учредить королевскую гвардию,POL_institute_royal_guards,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9956
+Национальные фокусы,POL,Интегрировать гданьскую промышленность,POL_integrate_gdansk_industries,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15667
+Национальные фокусы,POL,Интегрировать Померанию,POL_integrate_greater_kashubia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:13108
+Национальные фокусы,POL,Интегрировать национал-демократов,POL_integrate_the_endecja,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:11604
+Национальные фокусы,POL,Интегрировать фалангистов,POL_integrate_the_falanga,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:11543
+Национальные фокусы,POL,Запросить внутреннюю поддержку Румынии,POL_internal_romanian_support,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10870
+Национальные фокусы,POL,Инвестировать в ПВО,POL_invest_anti_air,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3588
+Национальные фокусы,POL,Инвестировать в Восточную Польшу,POL_invest_in_eastern_poland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:842
+Национальные фокусы,POL,Инвестировать в крестьянские сообщества,POL_invest_in_the_peasantry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7278
+Национальные фокусы,POL,Пригласить Данию,POL_invite_denmark,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14028
+Национальные фокусы,POL,Пригласить ссыльную аристократию,POL_invite_exiled_nobility,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9656
+Национальные фокусы,POL,Пригласить Грецию,POL_invite_greece,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14338
+Национальные фокусы,POL,Пригласить Норвегию,POL_invite_norway,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14086
+Национальные фокусы,POL,Пригласить Румынию в состав пакта,POL_invite_romania_to_morges,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6433
+Национальные фокусы,POL,Пригласить Швецию,POL_invite_sweden,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14057
+Национальные фокусы,POL,Пригласить балтийские государства,POL_invite_the_baltics,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12578
+Национальные фокусы,POL,Итальянский альянс,POL_italian_alliance,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14428
+Национальные фокусы,POL,Присоединиться к чешской промышленности,POL_join_CZE_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8727
+Национальные фокусы,POL,Присоединиться к чешской армии,POL_join_CZE_military,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8810
+Национальные фокусы,POL,Объединить железные дороги,POL_join_CZE_rails,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8641
+Национальные фокусы,POL,Примкнуть к Союзникам,POL_join_allies,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4666
+Национальные фокусы,POL,Переворот короля Михая,POL_king_michaels_coup,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10903
+Национальные фокусы,POL,Король Богемии,POL_king_of_bohemia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8014
+Национальные фокусы,POL,Королевство Литва,POL_king_of_lithuania,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:10115
+Национальные фокусы,POL,Королевская гвардия,POL_kings_guard,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8231
+Национальные фокусы,POL,Конфедерация народа,POL_konfederacja_narodu,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11974
+Национальные фокусы,POL,Создать социалистическую экономику,POL_leftist_economics,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7345
+Национальные фокусы,POL,«Почетный легион»,POL_legion_of_merit,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2426
+Национальные фокусы,POL,Ставка на легкие бомбардировщики,POL_light_bomber_focus,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1906
+Национальные фокусы,POL,Литовский альянс,POL_lithuanian_alliance,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4887
+Национальные фокусы,POL,Потребовать литовской аннексии,POL_lithuanian_annexation,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:4980
+Национальные фокусы,POL,Польско-литовская железная дорога,POL_lithuanian_rail,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10335
+Национальные фокусы,POL,Литовский ультиматум,POL_lithuanian_ultimatum,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:4829
+Национальные фокусы,POL,Местные восточные планы,POL_local_eastern_plans,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4518
+Национальные фокусы,POL,Местные западные планы,POL_local_western_plans,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3815
+Национальные фокусы,POL,Образование низшего класса,POL_lower_class_education,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7478
+Национальные фокусы,POL,Ставка на средние бомбардировщики,POL_medium_bomber_focus,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1862
+Национальные фокусы,POL,Устроить слияние гражданской промышленности,POL_merge_civilian_industries,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10471
+Национальные фокусы,POL,Устроить слияние внутренних правительств,POL_merge_internal_governments,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10974
+Национальные фокусы,POL,Устроить слияние военной промышленности,POL_merge_the_arms_industries,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10416
+Национальные фокусы,POL,Модернизация кавалерии,POL_modernising_the_cavalry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1366
+Национальные фокусы,POL,Модернизация заводов Царства Польского,POL_modernize_congressional_factories,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1035
+Национальные фокусы,POL,Modus Vivendi,POL_modus_vivendi,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2352
+Национальные фокусы,POL,Франко-польский экономический пакт,POL_morges_economic_union,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6372
+Национальные фокусы,POL,Пакт Моржес,POL_morges_pact,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6303
+Национальные фокусы,POL,Фонд национальной обороны,POL_national_defence_fund,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:659
+Национальные фокусы,POL,Националистическая Конституция,POL_nationalist_constitution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11508
+Национальные фокусы,POL,Морские бомбардировщики,POL_naval_bomber_experiments,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1812
+Национальные фокусы,POL,Новая военная академия,POL_new_military_academy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1283
+Национальные фокусы,POL,W imieniu Polski Podziemnej,POL_niech_zyje_opor,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14940
+Национальные фокусы,POL,Отменить дискриминацию при вербовке,POL_non_discriminatory_recruitment,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7394
+Национальные фокусы,POL,Организовать забастовку крестьян,POL_organize_the_peasants_strike,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5093
+Национальные фокусы,POL,Триумф ЛНО,POL_ozon,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2720
+Национальные фокусы,POL,Панславянский реваншизм,POL_pan_slavic_revanchism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2870
+Национальные фокусы,POL,Панславянский реваншизм,POL_pan_slavism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9682
+Национальные фокусы,POL,План «Восток»,POL_plan_east,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4038
+Национальные фокусы,POL,План «Запад»,POL_plan_west,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3469
+Национальные фокусы,POL,Польский милитаризм,POL_polish_militarism,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2073
+Национальные фокусы,POL,Польский путь к социализму,POL_polish_path_to_socialism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6191
+Национальные фокусы,POL,Польская Советская Социалистическая Республика,POL_polish_peoples_republic,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5811
+Национальные фокусы,POL,Польский реваншизм,POL_polish_revanchism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2765
+Национальные фокусы,POL,Uderzeniowe Bataliony Kadrowe,POL_polish_shock_battallions,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12064
+Национальные фокусы,POL,Подготовка к неизбежному,POL_prepare_for_the_inevitable,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14526
+Национальные фокусы,POL,Подготовка к следующей войне,POL_prepare_for_the_next_war,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:1254
+Национальные фокусы,POL,Подготовить Немецкую линию,POL_prepare_german_line,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:13060
+Национальные фокусы,POL,Сохранить балтийскую независимость,POL_preserve_baltic_independence,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6767
+Национальные фокусы,POL,Сохранить буржуазную демократию,POL_preserve_bougoise_democracy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6490
+Национальные фокусы,POL,Потребовать Либерию,POL_press_for_liberia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7505
+Национальные фокусы,POL,Усилить габсбургские претензии,POL_press_the_habsburg_claim,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8333
+Национальные фокусы,POL,Давление на Запад,POL_pressure_for_the_west,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5920
+Национальные фокусы,POL,Захватить иностранные предприятия,POL_privatize_education,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:12353
+Национальные фокусы,POL,Назначить просоюзническое правительство,POL_pro_allied_government,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11057
+Национальные фокусы,POL,Провозгласить славянское единство,POL_proclaim_slavic_unity,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9819
+Национальные фокусы,POL,Поддержать химическую промышленность,POL_promote_chemical_industry,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2236
+Национальные фокусы,POL,Защита Чехословакии,POL_protect_czechozlovakia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3152
+Национальные фокусы,POL,Защитить Югославию,POL_protect_yugoslavia,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14287
+Национальные фокусы,POL,[543.GetName] — приобрести,POL_purchase_madagascar,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:6398
+Национальные фокусы,POL,Поднять Черную Мадонну,POL_raise_the_black_madonna,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5515
+Национальные фокусы,POL,Обратиться к Подпольному государству,POL_reach_out_to_underground_state,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12176
+Национальные фокусы,POL,Заново собрать сейм,POL_reassemble_the_sejm,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5573
+Национальные фокусы,POL,Вновь заявить права на Силезию,POL_reassert_silesian_claims,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12303
+Национальные фокусы,POL,Заявить претензии на Западную Славию,POL_reclaim_west_slavia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8583
+Национальные фокусы,POL,Заново открыть национальные выборы,POL_reopen_national_elections,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11738
+Национальные фокусы,POL,Открыть заново Польскую колониальную лигу,POL_reopen_the_maritime_and_colonial_league,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7568
+Национальные фокусы,POL,Запросить автономный статус,POL_request_autonomous_status,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12140
+Национальные фокусы,POL,Индустрия Сопротивления,POL_resistance_industries,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:14804
+Национальные фокусы,POL,Восстановление королевского сейма,POL_restoration_of_the_royal_sejm,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9932
+Национальные фокусы,POL,Восстановить бермондтцев,POL_restore_bermontians,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8993
+Национальные фокусы,POL,Восстановить Польско-венгерское государство,POL_restore_poland_hungary,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11330
+Национальные фокусы,POL,Восстановить Галицкий сейм,POL_restore_the_diet_of_galicia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7764
+Национальные фокусы,POL,Варшавское восстание,POL_riot_of_37,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11696
+Национальные фокусы,POL,Румынский союз,POL_romanian_alliance,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3419
+Национальные фокусы,POL,Румынская стратегия плацдарма,POL_romanian_bridgehead_strategy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4736
+Национальные фокусы,POL,Установить диктатуру короля,POL_royal_dictatorship,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11200
+Национальные фокусы,POL,Возродить крылатых гусар,POL_royal_hussars,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7891
+Национальные фокусы,POL,Королевский офицерский корпус,POL_royal_officer_corps,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8422
+Национальные фокусы,POL,Рутенская армия,POL_ruthenian_army,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4156
+Национальные фокусы,POL,Подорвать польскую промышленность,POL_sabotage_polish_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4592
+Национальные фокусы,POL,От моря до моря,POL_sea_to_sea,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2955
+Национальные фокусы,POL,Второй человек в государстве,POL_second_man_of_the_state,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2692
+Национальные фокусы,POL,Искать союза с кайзером,POL_seek_an_alliance_with_kaiser,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11398
+Национальные фокусы,POL,Искать немецкого расположения,POL_seek_german_alignment,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:9413
+Национальные фокусы,POL,Оттенить санационистов,POL_sideline_the_sanacja,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:11663
+Национальные фокусы,POL,Укрепленный район Силезии,POL_silesia_fortified_area,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3909
+Национальные фокусы,POL,Консолидировать Конституции,POL_siodemki,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:11633
+Национальные фокусы,POL,Содружество социалистических республик,POL_social_commonwealth,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7041
+Национальные фокусы,POL,Король-солдат,POL_soldier_king,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8187
+Национальные фокусы,POL,[GetSovietIndustrialInvestmentTitle],POL_soviet_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5843
+Национальные фокусы,POL,Советское военное руководство,POL_soviet_military_staff,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5957
+Национальные фокусы,POL,Расширить краковскую промышленность,POL_start_central_industrial_region,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:287
+Национальные фокусы,POL,Государственное католичество,POL_state_catholicism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12401
+Национальные фокусы,POL,Крайова Рада Народова,POL_state_national_council,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:5377
+Национальные фокусы,POL,Драконовы амбиции,POL_strike_force,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15910
+Национальные фокусы,POL,Изучить британские корабли,POL_study_foreign_built_ships,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15448
+Национальные фокусы,POL,Изучение зарубежных танков,POL_study_foreign_tanks,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1420
+Национальные фокусы,POL,Судетские горные стрелки,POL_sudeten_mountaineers,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3845
+Национальные фокусы,POL,Организовать снабжение железнодорожного узла,POL_supply_the_rail_nexus,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:4450
+Национальные фокусы,POL,Поддержать забастовки колониальных рабочих,POL_support_colonial_workers_strikes,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7542
+Национальные фокусы,POL,Поддержать американских фалангистов,POL_support_falangists_in_the_americas,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12693
+Национальные фокусы,POL,Поддержать глобальный фалангизм,POL_support_global_falangism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12375
+Национальные фокусы,POL,Поддержать монархистов в Литве,POL_support_monarchism_in_LIT,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:10011
+Национальные фокусы,POL,Поддержать монархистов в Чехословакии,POL_support_monarchy_in_CZE,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:7804
+Национальные фокусы,POL,Поддержать правые вооруженные формирования,POL_support_right_paramilitaries,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2624
+Национальные фокусы,POL,Сдать восток,POL_surrender_the_east,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5757
+Национальные фокусы,POL,Вступить в союз с балтийскими государствами,POL_the_baltic_alliance,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:13813
+Национальные фокусы,POL,Концепция «Между морями»,POL_the_between_the_seas_concept,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:13707
+Национальные фокусы,POL,Бомба,POL_the_bombe,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15080
+Национальные фокусы,POL,Замок,POL_the_castle,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2118
+Национальные фокусы,POL,Циклометр,POL_the_cyclometer,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15136
+Национальные фокусы,POL,Четырехлетний план,POL_the_four_year_plan,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:28
+Национальные фокусы,POL,Председатель из числа левых,POL_the_left_chairman,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2456
+Национальные фокусы,POL,Долгий бросок домой,POL_the_long_push_home,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15021
+Национальные фокусы,POL,Средиземноморье,POL_the_mediterranean,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:14132
+Национальные фокусы,POL,Национальное содружество,POL_the_national_commonwealth,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:12815
+Национальные фокусы,POL,Северное море,POL_the_north_sea,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:13950
+Национальные фокусы,POL,Старые границы,POL_the_old_borders,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:2897
+Национальные фокусы,POL,Прусская гвардия,POL_the_prusya_army,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3617
+Национальные фокусы,POL,Прусская линия,POL_the_prusya_line,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:3514
+Национальные фокусы,POL,Левые санационисты,POL_the_sanation_left,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2319
+Национальные фокусы,POL,Правые санационисты,POL_the_sanation_right,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:2557
+Национальные фокусы,POL,Возобновить модернизацию флота,POL_the_twin_threats,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:15769
+Национальные фокусы,POL,Договор с Литвой,POL_treaty_with_lithuania,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/poland.txt:13903
+Национальные фокусы,POL,Доверие Западу,POL_trust_in_the_west,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8457
+Национальные фокусы,POL,Объединиться с Богемией,POL_unite_west_slavia,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:8093
+Национальные фокусы,POL,Центральный вокзал Варшавы,POL_warsaw_main_railway_station,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:1155
+Национальные фокусы,POL,Пригласить Фронт Моржес,POL_woo_morges_staff,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/poland.txt:5176
+Национальные фокусы,ROM,Арсенал короны,ROM_arsenal_of_the_crown,completion_reward/every_other_country/add_offsite_building/level,2,1,-1,игровое значение,,common/national_focus/romania_ttbe.txt:7197
+Национальные фокусы,ROM,Мобилизовать Королевскую гвардию,ROM_mobilize_the_royal_guard,completion_reward/hidden_effect#2/division_template[Garda Regala]/priority,2,1,-1,игровое значение,,common/national_focus/romania_ttbe.txt:8679
+Национальные фокусы,SOV,Всемирная классовая борьба,SOV_a_global_class_struggle,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9633
+Национальные фокусы,SOV,Новая теория революции,SOV_a_new_theory_of_revolution,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10588
+Национальные фокусы,SOV,Административные реформы,SOV_administrative_reforms,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10564
+Национальные фокусы,SOV,Привлечь на свою сторону зиновьевцев,SOV_align_the_zinovyevites,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:11446
+Национальные фокусы,SOV,Обратиться к Примакову,SOV_approach_primakov,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/soviet.txt:9074
+Национальные фокусы,SOV,Обратиться к Семенову,SOV_approach_semyonov,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16291
+Национальные фокусы,SOV,Обратиться к Тухачевскому,SOV_approach_tukhachevsky,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/soviet.txt:8980
+Национальные фокусы,SOV,Аристократические инвестиции,SOV_aristocratic_investments,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16707
+Национальные фокусы,SOV,Обезглавить змею,SOV_behead_the_snake,cost,2,5,3,ед. стоимости фокуса,,common/national_focus/soviet.txt:8079
+Национальные фокусы,SOV,Вернуть старых троцкистов,SOV_bring_old_trotskyists_back,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/soviet.txt:8768
+Национальные фокусы,SOV,Вернуть отколовшихся обратно,SOV_bringing_breakaways_back_to_the_fold,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16806
+Национальные фокусы,SOV,Нести революцию на восток,SOV_carry_revolution_east,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9876
+Национальные фокусы,SOV,Тайные ячейки,SOV_clandestine_cells,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10255
+Национальные фокусы,SOV,Комитет в изгнании,SOV_committee_in_exile,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/soviet.txt:8954
+Национальные фокусы,SOV,Сотрудничество против Сталина,SOV_cooperation_against_stalin,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:11391
+Национальные фокусы,SOV,Государственный переворот,SOV_coup_detat,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10386
+Национальные фокусы,SOV,Деполитизировать армию,SOV_depoliticize_the_military,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9489
+Национальные фокусы,SOV,Раскол в партии,SOV_dissent_in_the_party,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10081
+Национальные фокусы,SOV,Расширить институт авиации,SOV_expand_aviation_institutes,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2562
+Национальные фокусы,SOV,Расширить авиационную индустрию,SOV_expand_the_aircraft_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2145
+Национальные фокусы,SOV,Укрепление Дальнего Востока,SOV_far_east_fortification,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:6142
+Национальные фокусы,SOV,Фашистский союз молодежи,SOV_fascist_youth_union,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16322
+Национальные фокусы,SOV,[GetFinishTheFiveYearPlanName],SOV_finish_the_five_year_plan,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:327
+Национальные фокусы,SOV,Ради общего блага,SOV_for_the_common_good,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10802
+Национальные фокусы,SOV,Опекать летные клубы,SOV_foster_flying_clubs,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2384
+Национальные фокусы,SOV,Деньги на правое дело,SOV_funds_for_the_cause,cost,5,3,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:9153
+Национальные фокусы,SOV,Получить поддержку членов партии,SOV_gain_support_from_party_members,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:11302
+Национальные фокусы,SOV,Огневая поддержка,SOV_ground_support,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2587
+Национальные фокусы,SOV,Неприступные укрепления,SOV_impregnable_forts,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:5922
+Национальные фокусы,SOV,[GetImproveTheStalinLineName],SOV_improve_the_stalin_line,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:5645
+Национальные фокусы,SOV,Задействовать местные организации,SOV_incorporate_local_organizations,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10782
+Национальные фокусы,SOV,Увеличить производство самолетов,SOV_increase_aircraft_production,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2332
+Национальные фокусы,SOV,Модернизация промышленности,SOV_industrial_modernization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:593
+Национальные фокусы,SOV,Внедриться в НКВД,SOV_infiltrate_the_nkvd,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/soviet.txt:11365
+Национальные фокусы,SOV,Интегрировать смирновский блок,SOV_integrate_smirnovs_bloc,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:8819
+Национальные фокусы,SOV,Усилить программу подготовки летчиков,SOV_intensify_pilot_training_program,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2531
+Национальные фокусы,SOV,Интернациональный революционный марксизм,SOV_international_revolutionary_marxist_centre,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10935
+Национальные фокусы,SOV,Убрать контрреволюционеров,SOV_left_purges,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9328
+Национальные фокусы,SOV,Освободить Рютина,SOV_liberate_ryutin,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:11522
+Национальные фокусы,SOV,Авиация дальнего действия,SOV_long_range_aircraft,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2619
+Национальные фокусы,SOV,Военная поддержка,SOV_military_support,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:11169
+Национальные фокусы,SOV,Модернизировать аэродромы,SOV_modernize_aircraft_facilities,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2214
+Национальные фокусы,SOV,Эвакуировать промышленность на Урал,SOV_move_industry_to_the_urals,cost,5,2,-3,ед. стоимости фокуса,,common/national_focus/soviet.txt:5135
+Национальные фокусы,SOV,Собрать старую гвардию,SOV_muster_the_old_guard,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16254
+Национальные фокусы,SOV,Национальное объединение,SOV_national_unification,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16144
+Национальные фокусы,SOV,Оптимизировать производственные линии,SOV_optimize_production_lines,completion_reward/add_to_variable#3/SOV_fyp_industrial_capacity_factory,0.1,0.02,-0.08,игровое значение,,common/national_focus/soviet.txt:798
+Национальные фокусы,SOV,Организовать вредительство,SOV_organize_the_wreckers,cost,10,2,-8,ед. стоимости фокуса,,common/national_focus/soviet.txt:8797
+Национальные фокусы,SOV,Организовать восстания в стране,SOV_organize_uprisings_in_the_country,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10052
+Национальные фокусы,SOV,Размеренная индустриализация,SOV_paced_industrialization,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10705
+Национальные фокусы,SOV,[GetPcOfMechanicalEngineeringName],SOV_pc_of_mechanical_engineering,completion_reward/219/if/add_building_construction/level,2,1,-1,игровое значение,,common/national_focus/soviet.txt:4329
+Национальные фокусы,SOV,[GetPcOfMechanicalEngineeringName],SOV_pc_of_mechanical_engineering,completion_reward/219/if/add_extra_state_shared_building_slots,2,1,-1,игровое значение,,common/national_focus/soviet.txt:4326
+Национальные фокусы,SOV,[GetPcOfMechanicalEngineeringName],SOV_pc_of_mechanical_engineering,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:4282
+Национальные фокусы,SOV,Плановая экономика,SOV_planned_economy,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10653
+Национальные фокусы,SOV,[GetRaskovasAviationGroupName],SOV_raskovas_aviation_group,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2444
+Национальные фокусы,SOV,Возродить нацию,SOV_rebuild_the_nation,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16780
+Национальные фокусы,SOV,Восстановить храм Христа Спасителя,SOV_rebuild_the_savior_cathedral,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16958
+Национальные фокусы,SOV,Заново созвать Земский собор,SOV_reconvene_the_zemsky_sobor,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:17083
+Национальные фокусы,SOV,Пробуждение революционного духа,SOV_reigniting_the_revolutionary_spirit,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9415
+Национальные фокусы,SOV,Возродить институт местничества,SOV_reinstitute_the_mestnichestvo,cost,10,2.5,-7.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:17492
+Национальные фокусы,SOV,Восстановить славу Родины,SOV_restore_the_glory_of_the_motherland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16880
+Национальные фокусы,SOV,Вернуть в партию демократию,SOV_return_democracy_to_the_party,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:11575
+Национальные фокусы,SOV,Враги государства,SOV_right_purges,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10487
+Национальные фокусы,SOV,Возрождение Романовых,SOV_romanov_reconstruction,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:17308
+Национальные фокусы,SOV,Захватить Финляндию,SOV_secure_finland,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:18196
+Национальные фокусы,SOV,Проверить администрацию,SOV_secure_the_administration,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:7430
+Национальные фокусы,SOV,Захватить Балтику,SOV_secure_the_baltics,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:18233
+Национальные фокусы,SOV,Перейти к производству оружия,SOV_shift_to_armaments_production,cost,5,10,5,ед. стоимости фокуса,,common/national_focus/soviet.txt:727
+Национальные фокусы,SOV,Сталелитейная индустрия,SOV_steel_casting_industry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:818
+Национальные фокусы,SOV,Децентрализация системы,SOV_system_decentralization,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9532
+Национальные фокусы,SOV,Строитель Красной армии,SOV_the_builder_of_the_red_army,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9362
+Национальные фокусы,SOV,Процесс коллективизации,SOV_the_collectivization_process,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:7458
+Национальные фокусы,SOV,Конец эры империализма,SOV_the_end_of_the_imperialist_era,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9897
+Национальные фокусы,SOV,Враги народа,SOV_the_enemies_of_the_people,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:11082
+Национальные фокусы,SOV,Глаза боятся…,SOV_the_eyes_fear,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16464
+Национальные фокусы,SOV,Четвертый интернационал,SOV_the_fourth_international,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:8739
+Национальные фокусы,SOV,…А руки делают,SOV_the_hands_do,completion_reward/country_event[NSB_Soviet_fascist_civil_war.001]/hours,2,6,4,ч.,,common/national_focus/soviet.txt:16527
+Национальные фокусы,SOV,…А руки делают,SOV_the_hands_do,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16506
+Национальные фокусы,SOV,Современная война в небе,SOV_the_modern_war_in_the_skies,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2652
+Национальные фокусы,SOV,[GetTheMolotovLineName],SOV_the_molotov_line,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:5404
+Национальные фокусы,SOV,Старый враг,SOV_the_old_enemy,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:18160
+Национальные фокусы,SOV,Расправа с колониализмом,SOV_the_onslaught_on_colonialism,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9855
+Национальные фокусы,SOV,Вечная революция,SOV_the_permanent_revolution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9440
+Национальные фокусы,SOV,Планы на переворот,SOV_the_plan_for_the_coup,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10277
+Национальные фокусы,SOV,Сила крестьянства,SOV_the_power_of_the_peasantry,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10518
+Национальные фокусы,SOV,Профсоюз как организатор труда,SOV_the_trade_union_as_labor_organizer,cost,10,8,-2,ед. стоимости фокуса,,common/national_focus/soviet.txt:10754
+Национальные фокусы,SOV,Истинные цари,SOV_the_true_tsars,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16103
+Национальные фокусы,SOV,[GetTheUssrAcademyOfSciencesName],SOV_the_ussr_academy_of_sciences,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:1861
+Национальные фокусы,SOV,Авангард истинной революции,SOV_the_vanguard_of_the_true_revolution,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:9260
+Национальные фокусы,SOV,[GetThirdFiveYearPlanName],SOV_third_five_year_plan,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:467
+Национальные фокусы,SOV,Подорвать власть Сталина,SOV_undermine_stalins_authority,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:10230
+Национальные фокусы,SOV,Объединение изгнанников,SOV_unification_of_the_exiles,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16042
+Национальные фокусы,SOV,Расширение на запад,SOV_westward_bound,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:17833
+Национальные фокусы,SOV,Женщины в авиации,SOV_women_in_aviation,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/soviet.txt:2411
+Национальные фокусы,SOV,Женское фашистское движение,SOV_womens_fascist_movement,cost,5,2.5,-2.5,ед. стоимости фокуса,,common/national_focus/soviet.txt:16065
+Национальные фокусы,SWE,Путь к шведскому королевству,SWE_betray_germany_plan,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8735
+Национальные фокусы,SWE,Делегация в Берлин,SWE_delegation_to_berlin,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8171
+Национальные фокусы,SWE,Сохранить экономическую независимость,SWE_economic_independence,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8398
+Национальные фокусы,SWE,Интегрировать экономику в государство [GER.GetNameDef],SWE_economic_integration,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8360
+Национальные фокусы,SWE,Признание претензий на Финляндию,SWE_finland_claims,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8583
+Национальные фокусы,SWE,Принять германскую культуру,SWE_germanify_sweden,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8503
+Национальные фокусы,SWE,Сохранить военную независимость,SWE_military_independence,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8476
+Национальные фокусы,SWE,Интегрировать войска в государство [GER.GetNameDef],SWE_military_integration,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8425
+Национальные фокусы,SWE,Поддержать скандинавскую идентичность,SWE_promote_nordic_identity,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8524
+Национальные фокусы,SWE,[GER.GetAdjective]о-[SWE.GetAdjective]ая программа «Уранпроект»,SWE_uranium_project,cost,10,5,-5,ед. стоимости фокуса,,common/national_focus/sweden.txt:8693
+Подразделения,,Бронемашина,armored_car,max_organisation,20,30,10,игровые ед. параметра,,common/units/armored_car_battalion.txt:31
+Подразделения,,Бронемашина,armored_car,max_strength,5,15,10,игровые ед. параметра,,common/units/armored_car_battalion.txt:34
+Подразделения,,Бронемашина,armored_car,supply_consumption,0.14,0.1,-0.04,игровые ед. параметра,,common/units/armored_car_battalion.txt:36
+Решения,ENG,Обсудить умиротворение,ENG_discuss_appeasement,cost,50,25,-25,ед. стоимости скрипта,,common/decisions/ENG.txt:9053
+Решения,ENG,Обсудить оборону империи,ENG_discuss_imperial_defense,cost,50,25,-25,ед. стоимости скрипта,,common/decisions/ENG.txt:8959
+Решения,ENG,Обсудить экономику империи,ENG_discuss_imperial_economy,cost,50,25,-25,ед. стоимости скрипта,,common/decisions/ENG.txt:9021
+Решения,ENG,Обсудить федеративную империю,ENG_discuss_imperial_federation,cost,100,50,-50,ед. стоимости скрипта,,common/decisions/ENG.txt:9094
+Решения,ENG,Обсудить торговлю империи,ENG_discuss_imperial_trade,cost,50,25,-25,ед. стоимости скрипта,,common/decisions/ENG.txt:8990
+События,,Швеция приглашает нас вступить в Северный совет по обороне,AAT_Sweden_nordic_defense_council.1,option[AAT_Sweden_nordic_defense_council.1.a]/ai_chance/base,5,0,-5,игровое значение,,events/AAT_Sweden.txt:7668
+События,,Швеция приглашает нас вступить в Северный совет по обороне,AAT_Sweden_nordic_defense_council.1,option[AAT_Sweden_nordic_defense_council.1.b]/ai_chance/base,2,10000,9998,игровое значение,,events/AAT_Sweden.txt:7697
+События,,[FROM.GetAdjective]ое давление на правительство,NSB_soviet_foreign_politics_events.1,option[NSB_soviet_foreign_politics_events.1.a]/ai_chance/base,20,10000,9980,игровое значение,,events/NSB_Soviet.txt:2166
+События,,[FROM.GetAdjective]ое давление на правительство,NSB_soviet_foreign_politics_events.1,option[NSB_soviet_foreign_politics_events.1.c]/ai_chance/base,10,0,-10,игровое значение,,events/NSB_Soviet.txt:2271
+Специальные проекты,,Осевой реактивный двигатель,sp_air_axial_jet_engine,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/air_projects.txt:1111
+Специальные проекты,,Прыгающая бомба,sp_air_bouncing_bomb,Длительность итерации прототипа,60,13,-47,дн.,,common/special_projects/projects/air_projects.txt:52
+Специальные проекты,,Прыгающая бомба,sp_air_bouncing_bomb,Прогресс за итерацию — максимум,20,25,5,ед. прогресса,,common/special_projects/projects/air_projects.txt:54
+Специальные проекты,,Сейсмическая бомба,sp_air_earthshaker_bomb,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/air_projects.txt:227
+Специальные проекты,,Сейсмическая бомба,sp_air_earthshaker_bomb,Прогресс за итерацию — максимум,20,25,5,ед. прогресса,,common/special_projects/projects/air_projects.txt:229
+Специальные проекты,,Вертолет,sp_air_helicopter,breakthrough_cost/specialization_air,2,1,-1,игровое значение,,common/special_projects/projects/air_projects.txt:1580
+Специальные проекты,,Вертолет,sp_air_helicopter,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/air_projects.txt:1590
+Специальные проекты,,Межконтинентальный бомбардировщик,sp_air_intercontinental_bomber,Длительность итерации прототипа,200,150,-50,дн.,,common/special_projects/projects/air_projects.txt:421
+Специальные проекты,,Межконтинентальный бомбардировщик,sp_air_intercontinental_bomber,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/air_projects.txt:422
+Специальные проекты,,Межконтинентальный бомбардировщик,sp_air_intercontinental_bomber,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/air_projects.txt:422
+Специальные проекты,,Реактивный двигатель,sp_air_jet_engine,breakthrough_cost/specialization_air,3,2,-1,игровое значение,,common/special_projects/projects/air_projects.txt:820
+Специальные проекты,,Реактивный двигатель,sp_air_jet_engine,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/air_projects.txt:831
+Специальные проекты,,Самолет-матка,sp_air_mothership_aircraft,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/air_projects.txt:640
+Специальные проекты,,Самолет-матка,sp_air_mothership_aircraft,Прогресс за итерацию — максимум,20,15,-5,ед. прогресса,,common/special_projects/projects/air_projects.txt:590
+Специальные проекты,,Самолет-матка,sp_air_mothership_aircraft,Прогресс за итерацию — минимум,15,10,-5,ед. прогресса,,common/special_projects/projects/air_projects.txt:590
+Специальные проекты,,Радар,sp_air_radar,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/radar_projects.txt:6
+Специальные проекты,,Сверхзвуковой реактивный самолет,sp_air_supersonic_jet,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/air_projects.txt:1386
+Специальные проекты,,Коммерческий ядерный реактор,sp_commercial_nuclear_reactor,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/nuclear_projects.txt:266
+Специальные проекты,,Коммерческий ядерный реактор,sp_commercial_nuclear_reactor,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:267
+Специальные проекты,,Коммерческий ядерный реактор,sp_commercial_nuclear_reactor,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:267
+Специальные проекты,,Сухопутный крейсер,sp_land_land_cruiser,breakthrough_cost/specialization_land,3,2,-1,игровое значение,,common/special_projects/projects/land_projects.txt:241
+Специальные проекты,,Сухопутный крейсер,sp_land_land_cruiser,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/land_projects.txt:236
+Специальные проекты,,Сухопутный крейсер,sp_land_land_cruiser,Прогресс за итерацию — максимум,10,20,10,ед. прогресса,,common/special_projects/projects/land_projects.txt:238
+Специальные проекты,,Сухопутный крейсер,sp_land_land_cruiser,Прогресс за итерацию — минимум,5,15,10,ед. прогресса,,common/special_projects/projects/land_projects.txt:238
+Специальные проекты,,Многозарядное крупнокалиберное орудие,sp_land_multi_charge_large_caliber_gun,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/land_projects.txt:1309
+Специальные проекты,,Цепь укреплений,sp_land_stronghold_network,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/land_projects.txt:1555
+Специальные проекты,,Цепь укреплений,sp_land_stronghold_network,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/land_projects.txt:1557
+Специальные проекты,,Цепь укреплений,sp_land_stronghold_network,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/land_projects.txt:1557
+Специальные проекты,,Сверхтяжелая гаубица,sp_land_super_heavy_howitzer,Прогресс за итерацию — максимум,20,25,5,ед. прогресса,,common/special_projects/projects/land_projects.txt:960
+Специальные проекты,,Сверхтяжелое железнодорожное орудие,sp_land_super_heavy_railway_gun,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/land_projects.txt:1222
+Специальные проекты,,Воздухонезависимая силовая установка,sp_naval_aip_engine,breakthrough_cost/specialization_naval,2,1,-1,игровое значение,,common/special_projects/projects/naval_projects.txt:1373
+Специальные проекты,,Воздухонезависимая силовая установка,sp_naval_aip_engine,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/naval_projects.txt:1377
+Специальные проекты,,Воздухонезависимая силовая установка,sp_naval_aip_engine,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:1376
+Специальные проекты,,Воздухонезависимая силовая установка,sp_naval_aip_engine,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:1376
+Специальные проекты,,Авианосец сопровождения,sp_naval_escort_carrier,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/naval_projects.txt:3844
+Специальные проекты,,Авианосец сопровождения,sp_naval_escort_carrier,Прогресс за итерацию — максимум,20,25,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3843
+Специальные проекты,,Эскадренная подводная лодка,sp_naval_fleet_submarine,Длительность итерации прототипа,100,60,-40,дн.,,common/special_projects/projects/naval_projects.txt:195
+Специальные проекты,,Пайкеритовый авианосец,sp_naval_ice_carrier,Длительность итерации прототипа,200,100,-100,дн.,,common/special_projects/projects/naval_projects.txt:3181
+Специальные проекты,,Пайкеритовый авианосец,sp_naval_ice_carrier,Прогресс за итерацию — максимум,15,20,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3180
+Специальные проекты,,Пайкеритовый авианосец,sp_naval_ice_carrier,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3180
+Специальные проекты,,Современный линкор,sp_naval_modern_battleship,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/naval_projects.txt:2497
+Специальные проекты,,Современный линкор,sp_naval_modern_battleship,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:2496
+Специальные проекты,,Современный линкор,sp_naval_modern_battleship,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:2496
+Специальные проекты,,Современный авианосец,sp_naval_modern_carrier,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/naval_projects.txt:2852
+Специальные проекты,,Современный авианосец,sp_naval_modern_carrier,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:2851
+Специальные проекты,,Современный авианосец,sp_naval_modern_carrier,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:2851
+Специальные проекты,,Подлодка с ядерными ракетами,sp_naval_nuclear_missile_submarine,Длительность итерации прототипа,200,10,-190,дн.,,common/special_projects/projects/naval_projects.txt:767
+Специальные проекты,,Подлодка с ядерными ракетами,sp_naval_nuclear_missile_submarine,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:766
+Специальные проекты,,Подлодка с ядерными ракетами,sp_naval_nuclear_missile_submarine,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:766
+Специальные проекты,,Атомная подлодка,sp_naval_nuclear_submarine,breakthrough_cost/specialization_naval,3,1,-2,игровое значение,,common/special_projects/projects/naval_projects.txt:393
+Специальные проекты,,Атомная подлодка,sp_naval_nuclear_submarine,Длительность итерации прототипа,100,20,-80,дн.,,common/special_projects/projects/naval_projects.txt:378
+Специальные проекты,,Атомная подлодка,sp_naval_nuclear_submarine,Прогресс за итерацию — максимум,10,25,15,ед. прогресса,,common/special_projects/projects/naval_projects.txt:377
+Специальные проекты,,Атомная подлодка,sp_naval_nuclear_submarine,Прогресс за итерацию — минимум,5,15,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:377
+Специальные проекты,,Атомная торпеда,sp_naval_nuclear_torpedo,Длительность итерации прототипа,100,10,-90,дн.,,common/special_projects/projects/naval_projects.txt:947
+Специальные проекты,,Атомная торпеда,sp_naval_nuclear_torpedo,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:946
+Специальные проекты,,Атомная торпеда,sp_naval_nuclear_torpedo,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:946
+Специальные проекты,,Дистанционный взрыватель,sp_naval_proximity_fuze,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/naval_projects.txt:3516
+Специальные проекты,,Дистанционный взрыватель,sp_naval_proximity_fuze,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3515
+Специальные проекты,,Дистанционный взрыватель,sp_naval_proximity_fuze,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3515
+Специальные проекты,,Ракетная подлодка,sp_naval_rocket_launching_submarine,breakthrough_cost/specialization_naval,2,1,-1,игровое значение,,common/special_projects/projects/naval_projects.txt:587
+Специальные проекты,,Ракетная подлодка,sp_naval_rocket_launching_submarine,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/naval_projects.txt:572
+Специальные проекты,,Ракетная подлодка,sp_naval_rocket_launching_submarine,Прогресс за итерацию — максимум,20,25,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:571
+Специальные проекты,,Подводный авианосец,sp_naval_submarine_carrier,breakthrough_cost/specialization_naval,2,1,-1,игровое значение,,common/special_projects/projects/naval_projects.txt:1721
+Специальные проекты,,Подводный авианосец,sp_naval_submarine_carrier,Прогресс за итерацию — максимум,15,20,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:1724
+Специальные проекты,,Подводный авианосец,sp_naval_submarine_carrier,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:1724
+Специальные проекты,,Торпедный крейсер,sp_naval_torpedo_cruiser,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/naval_projects.txt:1932
+Специальные проекты,,Пополнение на ходу,sp_naval_underway_replenishment,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/naval_projects.txt:3385
+Специальные проекты,,Пополнение на ходу,sp_naval_underway_replenishment,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3384
+Специальные проекты,,Пополнение на ходу,sp_naval_underway_replenishment,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/naval_projects.txt:3384
+Специальные проекты,,Проект атомной бомбы,sp_nuclear_bomb,Длительность итерации прототипа,100,60,-40,дн.,,common/special_projects/projects/nuclear_projects.txt:473
+Специальные проекты,,Ядерные двигатели,sp_nuclear_engines,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/nuclear_projects.txt:416
+Специальные проекты,,Ядерные двигатели,sp_nuclear_engines,Прогресс за итерацию — максимум,20,25,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:417
+Специальные проекты,,Ядерный реактор,sp_nuclear_reactor,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/nuclear_projects.txt:19
+Специальные проекты,,Ядерный реактор,sp_nuclear_reactor,Прогресс за итерацию — максимум,15,20,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:4
+Специальные проекты,,Ядерный реактор,sp_nuclear_reactor,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:4
+Специальные проекты,,Ядерные боеголовки,sp_nuclear_warheads,Длительность итерации прототипа,100,45,-55,дн.,,common/special_projects/projects/nuclear_projects.txt:810
+Специальные проекты,,Ядерные боеголовки,sp_nuclear_warheads,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:811
+Специальные проекты,,Ядерные боеголовки,sp_nuclear_warheads,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:811
+Специальные проекты,,Реактивный перехватчик,sp_rocket_interceptor,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/rocket_projects.txt:1093
+Специальные проекты,,Реактивный перехватчик,sp_rocket_interceptor,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/rocket_projects.txt:1093
+Специальные проекты,,Баллистическая ракета,sp_rockets_ballistic_missile,breakthrough_cost/specialization_air,3,2,-1,игровое значение,,common/special_projects/projects/rocket_projects.txt:338
+Специальные проекты,,Баллистическая ракета,sp_rockets_ballistic_missile,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/rocket_projects.txt:345
+Специальные проекты,,Баллистическая ракета,sp_rockets_ballistic_missile,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/rocket_projects.txt:345
+Специальные проекты,,Летающая бомба,sp_rockets_flying_bomb,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/rocket_projects.txt:56
+Специальные проекты,,Ракеты «земля — воздух»,sp_rockets_ground_to_air_missile,Прогресс за итерацию — максимум,15,25,10,ед. прогресса,,common/special_projects/projects/rocket_projects.txt:901
+Специальные проекты,,Ракеты «земля — воздух»,sp_rockets_ground_to_air_missile,Прогресс за итерацию — минимум,10,15,5,ед. прогресса,,common/special_projects/projects/rocket_projects.txt:901
+Специальные проекты,,МБР,sp_rockets_long_range_ballistic_missile,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/rocket_projects.txt:746
+Специальные проекты,,БРСД,sp_rockets_medium_range_ballistic_missile,Длительность итерации прототипа,60,45,-15,дн.,,common/special_projects/projects/rocket_projects.txt:590
+Специальные проекты,,Термоядерная бомба,sp_thermo_nuclear_bomb,Прогресс за итерацию — максимум,10,15,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:710
+Специальные проекты,,Термоядерная бомба,sp_thermo_nuclear_bomb,Прогресс за итерацию — минимум,5,10,5,ед. прогресса,,common/special_projects/projects/nuclear_projects.txt:710
+Строительство,,Институт аэродинамики и авионики,air_facility,base_cost,10000,12000,2000,ед. строительства,,common/buildings/00_buildings.txt:535
+Строительство,,Институт аэродинамики и авионики,air_facility,per_controlled_building_extra_cost,6000,5000,-1000,ед. строительства,,common/buildings/00_buildings.txt:536
+Строительство,,Институт наземной войны,land_facility,base_cost,10000,12000,2000,ед. строительства,,common/buildings/00_buildings.txt:558
+Строительство,,Институт наземной войны,land_facility,per_controlled_building_extra_cost,6000,5000,-1000,ед. строительства,,common/buildings/00_buildings.txt:559
+Строительство,,Институт военно-морской техники,naval_facility,base_cost,10000,12000,2000,ед. строительства,,common/buildings/00_buildings.txt:128
+Строительство,,Институт военно-морской техники,naval_facility,per_controlled_building_extra_cost,6000,5000,-1000,ед. строительства,,common/buildings/00_buildings.txt:129
+Техника,,Противотанковая бронемашина,armored_car_at_equipment,fuel_consumption,1.8,1,-0.8,игровые ед. параметра,,common/units/equipment/armored_car.txt:161
+Техника,,Бронемашина,armored_car_equipment,fuel_consumption,1.8,1,-0.8,игровые ед. параметра,,common/units/equipment/armored_car.txt:50
+Техника,,Базовая баллистическая ракета,ballistic_missile_equipment_1,air_bombing,550,4000,3450,игровое значение,,common/units/equipment/ballistic_missiles.txt:65
+Техника,,Баллистическая ракета средней дальности,ballistic_missile_equipment_2,air_bombing,700,3500,2800,игровое значение,,common/units/equipment/ballistic_missiles.txt:83
+Техника,,Межконтинентальная баллистическая ракета,ballistic_missile_equipment_3,air_bombing,900,3000,2100,игровое значение,,common/units/equipment/ballistic_missiles.txt:103
+Техника,,$mega_gun_emplacement$,explosive_ammo_equipment_1,air_bombing,1000,2000,1000,игровое значение,,common/units/equipment/emplacement_gun_ammo.txt:42
+Техника,,Базовая управляемая ракета,guided_missile_equipment_1,air_bombing,450,3000,2550,игровое значение,,common/units/equipment/guided_missiles.txt:65
+Техника,,Базовая управляемая ракета,guided_missile_equipment_1,air_range,500,800,300,игровые ед. параметра,,common/units/equipment/guided_missiles.txt:62
+Техника,,Улучшенная управляемая ракета,guided_missile_equipment_2,air_bombing,550,3500,2950,игровое значение,,common/units/equipment/guided_missiles.txt:82
+Техника,,Улучшенная управляемая ракета,guided_missile_equipment_2,air_range,640,1000,360,игровые ед. параметра,,common/units/equipment/guided_missiles.txt:79
+Техника,,Усовершенствованная управляемая ракета,guided_missile_equipment_3,air_bombing,700,3000,2300,игровое значение,,common/units/equipment/guided_missiles.txt:101
+Техника,,Межвоенная бронемашина,gw_armored_car_equipment,fuel_consumption,0.8,0.4,-0.4,игровые ед. параметра,,common/units/equipment/armored_car.txt:80
+Техника,,Ядерная баллистическая ракета,nuclear_missile_equipment,build_cost_ic,800,8000,7200,ед. производственной стоимости,,common/units/equipment/nuclear_missiles.txt:45
+Техника,,Ядерная ракета средней дальности,nuclear_missile_equipment_1,air_bombing,500,100000,99500,игровое значение,,common/units/equipment/nuclear_missiles.txt:66
+Техника,,Межконтинентальная ядерная ракета,nuclear_missile_equipment_2,air_bombing,600,150000,149400,игровое значение,,common/units/equipment/nuclear_missiles.txt:85
+Техника,,Межконтинентальная ядерная ракета,nuclear_missile_equipment_2,build_cost_ic,1200,10000,8800,ед. производственной стоимости,,common/units/equipment/nuclear_missiles.txt:76
+Техника,,Межконтинентальный бомбардировщик,strat_bomber_intercontinental_equipment_1,air_bombing,36,80,44,игровое значение,,common/units/equipment/intercontinental_bomber.txt:57
+Техника,,Сверхтяжелая гаубица,super_heavy_artillery_equipment,max_military_factories,5,150,145,игровое значение,,common/units/equipment/artillery.txt:224
+Цели альянсов,,,faction_goal_a_large_faction,completed/num_faction_members (>),9,7,-2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:1116
+Цели альянсов,,,faction_goal_contain_japanese_expansion_asia,completed/JAP/ELSE/collection_size/value (<),20,45,25,игровое значение,,common/factions/goals/faction_goals_long_term.txt:457
+Цели альянсов,,,faction_goal_control_attu_island,complete_effect/650/add_building_construction#1/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:7399
+Цели альянсов,,,faction_goal_control_attu_island,complete_effect/650/add_building_construction#3/level,1,7,6,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:7409
+Цели альянсов,,,faction_goal_control_azores,complete_effect/698/add_building_construction#1/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4429
+Цели альянсов,,,faction_goal_control_azores,complete_effect/698/add_building_construction#2/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4434
+Цели альянсов,,,faction_goal_control_azores,complete_effect/698/add_building_construction#3/level,1,6,5,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4439
+Цели альянсов,,,faction_goal_control_brittany_bases,complete_effect/14/add_building_construction#1/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5026
+Цели альянсов,,,faction_goal_control_brittany_bases,complete_effect/14/add_building_construction#2/level,1,5,4,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5031
+Цели альянсов,,,faction_goal_control_ceylon,complete_effect/422/add_building_construction#1/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6250
+Цели альянсов,,,faction_goal_control_ceylon,complete_effect/422/add_building_construction#2/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6255
+Цели альянсов,,,faction_goal_control_ceylon,complete_effect/422/add_building_construction#3/level,1,5,4,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6260
+Цели альянсов,,,faction_goal_control_chinese_metals,complete_effect/every_state/if/add_building_construction/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:3329
+Цели альянсов,,,faction_goal_control_curacao_oil,complete_effect/695/if/add_building_construction/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:2343
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/37/add_building_construction#1/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4908
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/37/add_building_construction#2/level,2,3,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4913
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/37/add_building_construction#3/level,2,3,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4919
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/911/add_building_construction/level,2,3,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4927
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/99/add_building_construction#1/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4935
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/99/add_building_construction#2/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4940
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/99/add_building_construction#3/level,2,3,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4946
+Цели альянсов,,,faction_goal_control_danish_belts,complete_effect/99/add_building_construction#4/level,2,3,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4952
+Цели альянсов,,,faction_goal_control_gibraltar,complete_effect/118/add_building_construction#3/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5119
+Цели альянсов,,,faction_goal_control_iceland,complete_effect/100/add_building_construction#2/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4556
+Цели альянсов,,,faction_goal_control_iceland,complete_effect/100/add_building_construction#3/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4561
+Цели альянсов,,,faction_goal_control_indonesian_riches,complete_effect/every_state/if/add_building_construction/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:3612
+Цели альянсов,,,faction_goal_control_iraqi_oil,complete_effect/every_state/if/add_building_construction/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:3097
+Цели альянсов,,,faction_goal_control_malayan_riches,complete_effect/every_state/if/add_building_construction/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:3453
+Цели альянсов,,,faction_goal_control_malta,complete_effect/116/add_building_construction#1/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5204
+Цели альянсов,,,faction_goal_control_manila,complete_effect/327/add_building_construction#1/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6472
+Цели альянсов,,,faction_goal_control_manila,complete_effect/327/add_building_construction#2/level,1,5,4,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6477
+Цели альянсов,,,faction_goal_control_manila,complete_effect/327/add_building_construction#3/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6482
+Цели альянсов,,,faction_goal_control_manila,complete_effect/327/add_building_construction#4/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6491
+Цели альянсов,,,faction_goal_control_narvik,complete_effect/144/add_building_construction#1/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4817
+Цели альянсов,,,faction_goal_control_narvik,complete_effect/144/add_building_construction#2/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4822
+Цели альянсов,,,faction_goal_control_narvik,complete_effect/144/add_building_construction#3/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4827
+Цели альянсов,,,faction_goal_control_narvik,complete_effect/144/add_building_construction#4/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:4836
+Цели альянсов,,,faction_goal_control_ploiesti_oil_fields,complete_effect/46/if/add_building_construction/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:2865
+Цели альянсов,,,faction_goal_control_singapore,complete_effect/1021/add_building_construction#1/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6360
+Цели альянсов,,,faction_goal_control_singapore,complete_effect/1021/add_building_construction#2/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6365
+Цели альянсов,,,faction_goal_control_singapore,complete_effect/1021/add_building_construction#3/level,1,5,4,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:6370
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#1/level,1,2,1,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5844
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#2/level,1,4,3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5849
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#3/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5855
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#4/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5861
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#5/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5867
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#6/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5873
+Цели альянсов,,,faction_goal_control_suez_canal,complete_effect/446/add_building_construction#7/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:5879
+Цели альянсов,,,faction_goal_control_suriname_bauxite,complete_effect/309/if/add_building_construction/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:2653
+Цели альянсов,,,faction_goal_develop_chinese_metals,completed/593/infrastructure (>),4,3,-1,игровое значение,,common/factions/goals/faction_goals_short_term.txt:2778
+Цели альянсов,,,faction_goal_develop_chinese_metals,completed/599/infrastructure (>),4,3,-1,игровое значение,,common/factions/goals/faction_goals_short_term.txt:2783
+Цели альянсов,,,faction_goal_eastern_european_security,completed/count_triggers/amount,6,5,-1,игровое значение,,common/factions/goals/faction_goals_long_term.txt:521
+Цели альянсов,,,faction_goal_expand_iceland_bases,completed/100/air_base (>),1,2,1,игровое значение,,common/factions/goals/faction_goals_short_term.txt:3944
+Цели альянсов,,,faction_goal_expand_narvik_bases,completed/144/air_base (>),2,3,1,игровое значение,,common/factions/goals/faction_goals_short_term.txt:4114
+Цели альянсов,,,faction_goal_expand_newfoundland_bases,completed/331/air_base (>),1,2,1,игровое значение,,common/factions/goals/faction_goals_short_term.txt:3419
+Цели альянсов,,,faction_goal_expand_singapore_naval_base,complete_effect/1021/add_building_construction/level,1,3,2,игровое значение,,common/factions/goals/faction_goals_short_term.txt:5441
+Цели альянсов,,,faction_goal_fortify_gibraltar,completed/118/air_base (>),3,5,2,игровое значение,,common/factions/goals/faction_goals_short_term.txt:4311
+Цели альянсов,,,faction_goal_fortify_gibraltar,completed/118/any_province_building_level#1/level (>),6,2,-4,игровое значение,,common/factions/goals/faction_goals_short_term.txt:4318
+Цели альянсов,,,faction_goal_fortify_iwo_jima,completed/645/air_base (>),2,1,-1,игровое значение,,common/factions/goals/faction_goals_short_term.txt:5678
+Цели альянсов,,,faction_goal_fortify_manila_bay,completed/custom_trigger_tooltip/327/air_base (>),7,4,-3,игровое значение,,common/factions/goals/faction_goals_short_term.txt:5521
+Цели альянсов,,,faction_goal_fortify_panama_canal,completed/685/air_base (>),7,2,-5,игровое значение,,common/factions/goals/faction_goals_short_term.txt:3688
+Цели альянсов,,,faction_goal_high_seas_fleet,completed/count_in_collection/size (>),19,16,-3,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:227
+Цели альянсов,,,faction_goal_imperial_glory,completed/longest_war_length (>),36,26,-10,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:348
+Цели альянсов,,,faction_goal_indifference_is_a_threat,completed/collection_size/value (<),5,11,6,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:943
+Цели альянсов,,,faction_goal_industrial_domination,completed/count_in_collection/size (>),1000,600,-400,игровое значение,,common/factions/goals/faction_goals_long_term.txt:1301
+Цели альянсов,,,faction_goal_industrial_expansion,complete_effect/every_faction_member/limit/num_of_civilian_factories (>),49,29,-20,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:1915
+Цели альянсов,,,faction_goal_resource_control,completed/has_resources_in_collection#1/amount (>),499,66,-433,игровое значение,,common/factions/goals/faction_goals_long_term.txt:61
+Цели альянсов,,,faction_goal_resource_control,completed/has_resources_in_collection#2/amount (>),499,333,-166,игровое значение,,common/factions/goals/faction_goals_long_term.txt:71
+Цели альянсов,,,faction_goal_resource_control,completed/has_resources_in_collection#3/amount (>),199,77,-122,игровое значение,,common/factions/goals/faction_goals_long_term.txt:81
+Цели альянсов,,,faction_goal_resource_control,completed/has_resources_in_collection#5/amount (>),199,155,-44,игровое значение,,common/factions/goals/faction_goals_long_term.txt:101
+Цели альянсов,,,faction_goal_resource_control,completed/has_resources_in_collection#6/amount (>),199,122,-77,игровое значение,,common/factions/goals/faction_goals_long_term.txt:111
+Цели альянсов,,,faction_goal_rule_the_waves,completed/count_in_collection/size (>),59,37,-22,игровое значение,,common/factions/goals/faction_goals_long_term.txt:770
+Цели альянсов,,,faction_goal_secure_european_continent,completed/collection_size/value (>),8,2,-6,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:120
+Цели альянсов,,,faction_goal_strategic_bombing_campaign,completed/count_in_collection/size (>),199,198,-1,игровое значение,,common/factions/goals/faction_goals_long_term.txt:936
+Цели альянсов,,,faction_goal_submarine_force,completed/count_in_collection/size (>),99,78,-21,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:1573
+Цели альянсов,,,faction_goal_the_arteries_of_trade,completed/count_triggers/amount,10,8,-2,игровое значение,,common/factions/goals/faction_goals_medium_term.txt:288
+Цели альянсов,,,faction_goal_unlock_research,available/FROM/num_faction_members (>),2,0,-2,игровое значение,,common/factions/goals/faction_goals_short_term.txt:246
+Черты лидеров,,,air_air_combat_training_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16181
+Черты лидеров,,,air_air_combat_training_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16198
+Черты лидеров,,,air_air_combat_training_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16215
+Черты лидеров,,,air_air_superiority_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16342
+Черты лидеров,,,air_air_superiority_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16359
+Черты лидеров,,,air_air_superiority_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16376
+Черты лидеров,,,air_airborne_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16556
+Черты лидеров,,,air_airborne_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16574
+Черты лидеров,,,air_airborne_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16592
+Черты лидеров,,,air_bomber_interception_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16290
+Черты лидеров,,,air_bomber_interception_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16307
+Черты лидеров,,,air_bomber_interception_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16324
+Черты лидеров,,,air_close_air_support_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16395
+Черты лидеров,,,air_close_air_support_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16413
+Черты лидеров,,,air_close_air_support_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16431
+Черты лидеров,,,air_naval_strike_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16234
+Черты лидеров,,,air_naval_strike_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16253
+Черты лидеров,,,air_naval_strike_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16272
+Черты лидеров,,,air_pilot_training_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16609
+Черты лидеров,,,air_pilot_training_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16625
+Черты лидеров,,,air_pilot_training_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16641
+Черты лидеров,,,air_strategic_bombing_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16450
+Черты лидеров,,,air_strategic_bombing_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16468
+Черты лидеров,,,air_strategic_bombing_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16486
+Черты лидеров,,,air_tactical_bombing_1,Вес выбора черты ИИ,0.4,0.42,0.02,коэффициент,,common/country_leader/00_traits.txt:16503
+Черты лидеров,,,air_tactical_bombing_2,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:16520
+Черты лидеров,,,air_tactical_bombing_3,Вес выбора черты ИИ,0.8,0.86,0.06,коэффициент,,common/country_leader/00_traits.txt:16537
+Черты лидеров,IRQ,,IRQ_air_vice_marshal,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:17563
+Черты лидеров,IRQ,,IRQ_fliegerfuhrer,Вес выбора черты ИИ,0.6,0.64,0.04,коэффициент,,common/country_leader/00_traits.txt:17545
+Черты лидеров,ROM,Передовой социолог,ROM_cultural_sociologist,compliance_gain,0.02,0.05,0.03,игровое значение,,common/country_leader/00_traits.txt:19173
