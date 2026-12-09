@@ -1,0 +1,13 @@
+defined_text = {
+	name = FOCUS_CHANGER_ACTIVITY
+
+	text = {
+		trigger = {
+			has_country_flag = show_focus_changer_gui
+		}
+		localization_key = focus_changer_on
+	}
+	text = {
+		localization_key = focus_changer_off
+	}
+}

@@ -1,0 +1,30 @@
+peace_ai_desires = {
+	
+	dont_take_untaken_land = {
+		peace_action_type = { take_states liberate puppet force_government }
+		enable = {
+			ROOT = {
+				has_country_flag = custom_peace_in_progress
+			}	
+			NOT = {
+				FROM.FROM.FROM = {
+					is_controlled_by_ROOT_or_ally = yes
+				}
+			}	
+		}
+		ai_desire = -1000
+	}
+	
+	DO_take_taken_land = {
+		peace_action_type = { take_states liberate puppet force_government }
+		enable = {
+			ROOT = {
+				has_country_flag = custom_peace_in_progress
+			}	
+			FROM.FROM.FROM = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+		}
+		ai_desire = 250
+	}
+}	

@@ -146,7 +146,7 @@ guiTypes = {
 			position = {x=120 y=180}
 			spriteType = "GFX_joining_rule_all_the_world"
          	pdx_tooltip = "HKS_show_change_tag_interface"
-			scale = 0.75
+			scale = 0.7
 		}
 		
 ####################################################################

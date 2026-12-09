@@ -1,0 +1,103 @@
+scripted_gui = {
+	focus_changer_gui = {	
+		context_type = selected_state_context
+		window_name = "focus_changer_gui_container"
+
+		visible = {
+			ROOT = {
+				has_country_flag = show_focus_changer_gui
+				is_ai = no
+			}
+		}
+
+		properties = {
+			SOV_focus_change_button = {
+				image = "[SOV.GetFlag]"
+			}
+			GER_focus_change_button = {
+				image = "[GER.GetFlag]"
+			}
+			ENG_focus_change_button = {
+				image = "[ENG.GetFlag]"
+			}
+			USA_focus_change_button = {
+				image = "[USA.GetFlag]"
+			}
+			JAP_focus_change_button = {
+				image = "[JAP.GetFlag]"
+			}
+			ITA_focus_change_button = {
+				image = "[ITA.GetFlag]"
+			}
+			FRA_focus_change_button = {
+				image = "[FRA.GetFlag]"
+			}
+		}
+		
+		triggers = {
+			SOV_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = soviet_focus } }
+			}
+			GER_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = german_focus } }
+			}
+			ENG_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = british_focus } }
+			}
+			USA_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = usa_focus } }
+			}
+			JAP_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = japan_wtt_focus } }
+			}
+			ITA_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = italian_focus } }
+			}
+			FRA_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = french_focus } }
+			}
+			GENERIC_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = generic_focus } }
+			}
+			GENERIC_ETHIOPIA_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = horn_of_africa_tree } }
+			}
+			GENERIC_IMPROVED_focus_change_button_enabled = {
+				owner = { NOT = { has_focus_tree = RCP_generic_focus } }
+			}
+		}
+
+		effects = {
+			SOV_focus_change_button_click = {
+				owner = { load_focus_tree = soviet_focus }
+			}
+			GER_focus_change_button_click = {
+				owner = { load_focus_tree = german_focus }
+			}
+			ENG_focus_change_button_click = {
+				owner = { load_focus_tree = british_focus }
+			}
+			USA_focus_change_button_click = {
+				owner = { load_focus_tree = usa_focus }
+			}
+			JAP_focus_change_button_click = {
+				owner = { load_focus_tree = japan_wtt_focus }
+			}
+			ITA_focus_change_button_click = {
+				owner = { load_focus_tree = italian_focus }
+			}
+			FRA_focus_change_button_click = {
+				owner = { load_focus_tree = french_focus }
+			}
+			GENERIC_focus_change_button_click = {
+				owner = { load_focus_tree = generic_focus }
+			}
+			GENERIC_ETHIOPIA_focus_change_button_click = {
+				owner = { load_focus_tree = horn_of_africa_tree }
+			}
+			GENERIC_IMPROVED_focus_change_button_click = {
+				owner = { load_focus_tree = RCP_generic_focus }
+			}
+		}
+	}
+}

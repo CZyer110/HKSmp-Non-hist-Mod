@@ -124,9 +124,8 @@ king = {
 		removal_cost = -1
 		picture = idea_generic_oppression
 		modifier = {
-		army_morale_factor = 0.05
 		stability_factor = -0.05
-		resistance_damage_to_garrison = -0.1
+		resistance_damage_to_garrison = -0.5
 		non_core_manpower = -0.5
 		}
 		}		
@@ -135,8 +134,9 @@ king = {
 		removal_cost = -1
 		picture = idea_saf_ossewabrandwag_2
 		modifier = {
-		army_attack_factor = 0.1
-		war_support_factor = 0.05
+		compliance_gain = 0.15
+		resistance_growth = 0.3
+		war_support_factor = 0.15
 		}
 		}		
 		
@@ -1076,9 +1076,9 @@ rcp_comp2 = {
 
 	
 			modifier = {
-			war_support_factor = 0.12
-			stability_factor = -0.12
-			consumer_goods_factor = 0.025
+			war_support_factor = 0.1
+			stability_factor = -0.1
+			consumer_goods_factor = -0.1
 			army_armor_attack_factor = 0.1
 			production_factory_efficiency_gain_factor = 0.1
 			}

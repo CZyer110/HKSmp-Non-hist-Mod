@@ -4412,6 +4412,10 @@ level = 2
 instant_build = yes
 }
 }
+			every_country = {
+				limit = { has_market_access_with = ROOT }
+				send_embargo = ROOT
+			}
 		}
 	}
 
