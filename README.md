@@ -17,6 +17,24 @@ HKSmp | Non-hist Mod is developed for organized Hearts of Iron IV multiplayer ou
 - Gameplay and interface adjustments for multiplayer sessions.
 - Host tools for managing sessions and supporting players.
 
+## Что меняется в игре
+
+HKSmp перерабатывает отдельные национальные ветки, события и решения, меняет затраты опыта в редакторе дивизий, лимиты производства и условия специальных проектов. Правила дипломатии учитывают дату и статус стран. Для организованных партий доступны настройки лобби, передача инструментов хоста и промышленный рейтинг стран.
+
+Дескриптор мода указывает совместимость с HOI4 `1.20.*`. Текущая документация сверена с HOI4 1.20.1 и GitHub 2.5.1, коммит `309924c`. Steam Workshop с тем же номером версии отличается по нескольким параметрам. Для сетевой партии сверяйте контрольную сумму с хостом. [Сведения о сборках](docs/README.md#сборки-и-версия-игры)
+
+## Документация
+
+| Раздел | Что в нём |
+|---|---|
+| [Обзор и версии](docs/README.md) | Как читать сравнения и какую сборку использует документация |
+| [Страны и национальные фокусы](docs/countries.md) | Изменения по тегам, примеры фокусов и условия веток |
+| [Баланс в цифрах](docs/balance.md) | Сравнение ванили, GitHub и опубликованного Workshop |
+| [Игровые механики](docs/mechanics.md) | Армия, авиация, флот, экономика, специальные проекты и дипломатия |
+| [Мультиплеер и интерфейс](docs/multiplayer.md) | Настройки лобби, инструменты организатора и выбор страны |
+| [Разработчикам](docs/CONTRIBUTING.md) | Редактирование на GitHub и обновление данных |
+| [Design Vision](docs/DESIGN_VISION.md) | Черновик для обсуждения командой |
+
 ## Play and official channels
 
 Subscribe through the [official Steam Workshop listing](https://steamcommunity.com/sharedfiles/filedetails/?id=3536010404) when the release is available, enable it in your Hearts of Iron IV launcher playset and use the same release as your host. Visit the [HKSmp Discord](https://discord.gg/gumWqBbFJ5) for games and community support. This [GitHub repository](https://github.com/CZyer110/HKSmp-Non-hist-Mod) is the official source repository. The [in-mod README](<HKSMPmod(nonHIST)/README.md>) accompanies the Workshop package.
