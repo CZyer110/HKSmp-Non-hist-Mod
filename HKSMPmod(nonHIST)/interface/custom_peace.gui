@@ -1,0 +1,967 @@
+guiTypes = {
+    containerWindowType = {
+        name = "custom_peace_hidden_tracker"
+        position = { x = 14 y = 42 }
+        size = { width = 260 height = 40 }
+        buttonType = {
+            name = "tracker_select_btn"
+            position = { x = 0 y = 0 }
+            spriteType = "GFX_button_221x34"
+            buttonText = "CUSTOM_PEACE_PICK_FROM_MAP"
+            buttonFont = "hoi_16mbs"
+        }
+        iconType = {
+            name = "tracker_avail_icon"
+            position = { x = 224 y = 3 }
+            spriteType = "GFX_accept_decline_icon"
+            frame = 2
+            alwaystransparent = yes
+        }
+    }
+    containerWindowType = {
+        name = "custom_peace_toggle_window"
+        position = { x = 6 y = 82 }
+        size = { width = 230 height = 36 }
+        buttonType = {
+            name = "btn_open_conference"
+            position = { x = 4 y = 1 }
+            spriteType = "GFX_button_221x34"
+            buttonText = "CUSTOM_PEACE_OPEN"
+            buttonFont = "hoi_16mbs"
+        }
+    }
+    containerWindowType = {
+        name = "custom_peace_dispute_window"
+        position = { x = 555 y = 190 }
+        size = { width = 390 height = 270 }
+        moveable = yes
+        background = {
+            name = "Background"
+            quadTextureSprite = "GFX_tiled_bg"
+        }
+        instantTextboxType = {
+            name = "dispute_title"
+            position = { x = 14 y = 10 }
+            font = "hoi_18mbs"
+            text = "CUSTOM_PEACE_DISPUTES_HEADER"
+                alwaystransparent = yes
+            maxWidth = 360
+            format = center
+        }
+        containerWindowType = {
+            name = "disputed_states_list_bg"
+            position = { x = 12 y = 42 }
+            size = { width = 366 height = 170 }
+            verticalScrollbar = "right_vertical_slider"
+            background = {
+                name = "Background"
+                quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+            }
+            gridboxtype = {
+                name = "disputed_states_grid"
+                position = { x = 8 y = 8 }
+                size = { width = 340 height = 150 }
+                slotsize = { width = 340 height = 30 }
+                max_slots_horizontal = 1
+            }
+        }
+        buttonType = {
+            name = "btn_dispute_select_all"
+            position = { x = 14 y = 220 }
+            spriteType = "GFX_button_148x34"
+            buttonText = "CUSTOM_PEACE_DISPUTES_SELECT_ALL"
+            buttonFont = "hoi_16mbs"
+        }
+        buttonType = {
+            name = "btn_dispute_decline"
+            position = { x = 220 y = 220 }
+            spriteType = "GFX_button_148x34"
+            buttonText = "CUSTOM_PEACE_DISPUTES_DECLINE"
+            buttonFont = "hoi_16mbs"
+        }
+    }
+    containerWindowType = {
+        name = "custom_peace_disputed_state_entry"
+        size = { width = 340 height = 30 }
+        iconType = {
+            name = "disputed_state_flag"
+            position = { x = 2 y = 4 }
+            quadTextureSprite = "GFX_flag_small2"
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "disputed_state_name"
+            position = { x = 42 y = 5 }
+            font = "hoi_16mbs"
+            text = "CUSTOM_PEACE_DISPUTED_STATE_ITEM"
+            maxWidth = 285
+            format = left
+        }
+    }
+    containerWindowType = {
+        name = "custom_peace_main_window"
+        position = { x = 180 y = 65 }
+        size = { width = 1240 height = 650 }
+        moveable = yes
+        background = {
+            name = "Background"
+            quadTextureSprite = "GFX_tiled_bg"
+        }
+        containerWindowType = {
+            name = "col_left"
+            position = { x = 8 y = 8 }
+            size = { width = 370 height = 634 }
+            background = {
+                name = "Background"
+                quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+            }
+            instantTextboxType = {
+                name = "title"
+                position = { x = 10 y = 8 }
+                font = "hoi_20bs"
+                text = "CUSTOM_PEACE_TITLE"
+                alwaystransparent = yes
+                maxWidth = 350
+                format = center
+            }
+            instantTextboxType = {
+                name = "points_text"
+                position = { x = 5 y = 30 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_POINTS"
+                alwaystransparent = yes
+                maxWidth = 360
+                format = center
+            }
+            buttonType = {
+                name = "btn_annex_state"
+                position = { x = 12 y = 72 }
+                spriteType = "GFX_button_148x34"
+                buttonText = "DME_DARKMOON_CP_ANNEX"
+                buttonFont = "hoi_16mbs"
+            }
+            iconType = {
+                name = "action_annex_glow"
+                position = { x = 12 y = 72 }
+                spriteType = "GFX_dme_selected_148x34"
+                alwaystransparent = yes
+            }
+            buttonType = {
+                name = "btn_puppet_state"
+                position = { x = 166 y = 72 }
+                spriteType = "GFX_button_148x34"
+                buttonText = "DME_DARKMOON_CP_PUPPET"
+                buttonFont = "hoi_16mbs"
+            }
+            iconType = {
+                name = "action_puppet_glow"
+                position = { x = 166 y = 72 }
+                spriteType = "GFX_dme_selected_148x34"
+                alwaystransparent = yes
+            }
+            buttonType = {
+                name = "btn_demilitarize_state"
+                position = { x = 12 y = 110 }
+                spriteType = "GFX_button_148x34"
+                buttonText = "DME_DARKMOON_CP_DEMIL"
+                buttonFont = "hoi_16mbs"
+            }
+            iconType = {
+                name = "action_demil_glow"
+                position = { x = 12 y = 110 }
+                spriteType = "GFX_dme_selected_148x34"
+                alwaystransparent = yes
+            }
+            buttonType = {
+                name = "btn_pop_navy"
+                position = { x = 166 y = 110 }
+                spriteType = "GFX_button_148x34"
+                buttonText = "CUSTOM_PEACE_NAVY_HEADER"
+                buttonFont = "hoi_16mbs"
+            }
+            iconType = {
+                name = "pop_navy_glow"
+                position = { x = 166 y = 110 }
+                spriteType = "GFX_dme_selected_148x34"
+                alwaystransparent = yes
+            }
+            buttonType = {
+                name = "btn_match_ideology"
+                position = { x = 12 y = 148 }
+                spriteType = "GFX_button_148x34"
+                buttonText = "CUSTOM_PEACE_IDEOLOGY_MATCH"
+                buttonFont = "hoi_16mbs"
+            }
+            iconType = {
+                name = "action_ideology_glow"
+                position = { x = 12 y = 148 }
+                spriteType = "GFX_dme_selected_148x34"
+                alwaystransparent = yes
+            }
+            buttonType = {
+                name = "btn_pop_reparations"
+                position = { x = -9000 y = -9000 }
+                spriteType = "GFX_button_148x34"
+                buttonText = "DME_DARKMOON_CP_REPARATIONS"
+                buttonFont = "hoi_16mbs"
+            }
+            iconType = {
+                name = "pop_reparations_glow"
+                position = { x = -9000 y = -9000 }
+                spriteType = "GFX_dme_selected_148x34"
+                alwaystransparent = yes
+            }
+            instantTextboxType = {
+                name = "action_none"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_ACTION_NONE"
+                maxWidth = 345
+                format = left
+            }
+            instantTextboxType = {
+                name = "action_annex"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_ACTION_ANNEX"
+                maxWidth = 345
+                format = left
+            }
+            instantTextboxType = {
+                name = "action_puppet"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_ACTION_PUPPET"
+                maxWidth = 345
+                format = left
+            }
+            instantTextboxType = {
+                name = "action_demil"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_ACTION_DEMIL"
+                maxWidth = 345
+                format = left
+            }
+            instantTextboxType = {
+                name = "action_transfer"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_ACTION_TRANSFER"
+                maxWidth = 345
+                format = left
+            }
+            instantTextboxType = {
+                name = "action_ideology"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "CUSTOM_PEACE_ACTION_IDEOLOGY"
+                maxWidth = 145
+                format = left
+            }
+            instantTextboxType = {
+                name = "liberation_order_pending"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "DME_DARKMOON_CP_LIBERATION_QUEUED"
+                maxWidth = 345
+                format = left
+            }
+            instantTextboxType = {
+                name = "liberation_order_error"
+                position = { x = 14 y = 186 }
+                font = "hoi_16mbs"
+                text = "DME_DARKMOON_CP_LIBERATION_ERROR_POINTS"
+maxWidth = 345
+format = left
+}
+instantTextboxType = {
+name = "liberation_order_no_regions"
+position = { x = 14 y = 186 }
+font = "hoi_16mbs"
+text = "DME_DARKMOON_CP_LIBERATION_NO_REGIONS"
+maxWidth = 345
+format = left
+}
+buttonType = {
+name = "btn_confirm_ideology"
+position = { x = 166 y = 184 }
+spriteType = "GFX_button_148x34"
+buttonText = "DME_DARKMOON_CP_IDEOLOGY_CONFIRM"
+buttonFont = "hoi_16mbs"
+}
+instantTextboxType = {
+name = "losers_header"
+position = { x = 14 y = 224 }
+font = "hoi_18mbs"
+text = "CUSTOM_PEACE_LOSERS_HEADER"
+                alwaystransparent = yes
+maxWidth = 340
+format = left
+}
+containerWindowType = {
+name = "losers_list_bg"
+position = { x = 6 y = 248 }
+size = { width = 358 height = 378 }
+verticalScrollbar = "right_vertical_slider"
+background = {
+name = "Background"
+quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+}
+gridboxtype = {
+name = "losers_grid"
+position = { x = 6 y = 6 }
+size = { width = 335 height = 370 }
+slotsize = { width = 335 height = 34 }
+max_slots_horizontal = 1
+}
+}
+}
+containerWindowType = {
+name = "col_center"
+position = { x = 382 y = 8 }
+size = { width = 460 height = 634 }
+background = {
+name = "Background"
+quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+}
+buttonType = {
+name = "btn_cont_all"
+position = { x = 10 y = 10 }
+spriteType = "GFX_button_94x31"
+buttonText = "CONT_ALL"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cont_all_glow"
+position = { x = 10 y = 10 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_cont_eur"
+position = { x = 108 y = 10 }
+spriteType = "GFX_button_94x31"
+buttonText = "CONT_EUR"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cont_eur_glow"
+position = { x = 108 y = 10 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_cont_asia"
+position = { x = 206 y = 10 }
+spriteType = "GFX_button_94x31"
+buttonText = "CONT_ASIA"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cont_asia_glow"
+position = { x = 206 y = 10 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_cont_afr"
+position = { x = 304 y = 10 }
+spriteType = "GFX_button_94x31"
+buttonText = "CONT_AFR"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cont_afr_glow"
+position = { x = 304 y = 10 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_cont_amer"
+position = { x = 10 y = 46 }
+spriteType = "GFX_button_94x31"
+buttonText = "CONT_AMER"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cont_amer_glow"
+position = { x = 10 y = 46 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_select_all"
+position = { x = 108 y = 46 }
+spriteType = "GFX_button_94x31"
+buttonText = "CUSTOM_PEACE_SELECT_ALL"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "select_all_glow"
+position = { x = 108 y = 46 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_clear_sel"
+position = { x = 206 y = 46 }
+spriteType = "GFX_button_94x31"
+buttonText = "CUSTOM_PEACE_CLEAR_SEL"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_hide_my_claims"
+position = { x = 304 y = 46 }
+spriteType = "GFX_button_94x31"
+buttonText = "DME_DARKMOON_CP_HIDE_CLAIMS"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_show_my_claims"
+position = { x = 304 y = 46 }
+spriteType = "GFX_button_94x31"
+buttonText = "DME_DARKMOON_CP_SHOW_CLAIMS"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "show_claims_glow"
+position = { x = 304 y = 46 }
+spriteType = "GFX_dme_selected_94x31"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_select_puppets"
+position = { x = 55 y = 88 }
+spriteType = "GFX_button_148x34"
+buttonText = "DME_DARKMOON_CP_SELECT_PUPPETS"
+buttonFont = "hoi_16mbs"
+oversound = ui_menu_over
+}
+buttonType = {
+name = "btn_liberate_countries"
+position = { x = 255 y = 88 }
+spriteType = "GFX_button_148x34"
+buttonText = "DME_DARKMOON_CP_LIBERATE"
+buttonFont = "hoi_16mbs"
+oversound = ui_menu_over
+}
+buttonType = {
+name = "btn_resume_turn"
+position = { x = 10 y = 532 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_RESUME"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_undo_last"
+position = { x = 10 y = 582 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_UNDO"
+buttonFont = "hoi_16mbs"
+}
+instantTextboxType = {
+name = "waiting_others_text"
+position = { x = 235 y = 540 }
+font = "hoi_16mbs"
+text = "CUSTOM_PEACE_WAITING_OTHERS"
+maxWidth = 221
+format = center
+}
+buttonType = {
+name = "btn_end_turn"
+position = { x = 235 y = 582 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_END_TURN"
+buttonFont = "hoi_16mbs"
+}
+}
+containerWindowType = {
+name = "states_list_bg"
+position = { x = 392 y = 166 }
+size = { width = 440 height = 364 }
+verticalScrollbar = "right_vertical_slider"
+background = {
+name = "Background"
+quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+}
+gridboxtype = {
+name = "states_grid"
+position = { x = 8 y = 8 }
+size = { width = 415 height = 374 }
+slotsize = { width = 415 height = 34 }
+max_slots_horizontal = 1
+}
+gridboxtype = {
+name = "liberation_preview_states_grid"
+position = { x = 8 y = 48 }
+size = { width = 415 height = 326 }
+slotsize = { width = 415 height = 34 }
+max_slots_horizontal = 1
+}
+}
+instantTextboxType = {
+name = "liberation_preview_header"
+position = { x = 408 y = 145 }
+font = "hoi_18mbs"
+text = "CUSTOM_PEACE_LIBERATE_PREVIEW_HEADER"
+maxWidth = 410
+format = left
+}
+instantTextboxType = {
+name = "liberation_preview_total"
+position = { x = 408 y = 170 }
+font = "hoi_16mbs"
+text = "CUSTOM_PEACE_LIBERATE_PREVIEW_TOTAL"
+maxWidth = 410
+format = left
+}
+instantTextboxType = {
+name = "liberation_preview_empty"
+position = { x = 408 y = 194 }
+font = "hoi_16mbs"
+text = "CUSTOM_PEACE_LIBERATE_PREVIEW_EMPTY"
+maxWidth = 400
+format = left
+}
+instantTextboxType = {
+name = "liberation_preview_no_regions"
+position = { x = 408 y = 194 }
+font = "hoi_16mbs"
+text = "CUSTOM_PEACE_LIBERATE_PREVIEW_NO_REGIONS"
+maxWidth = 400
+format = left
+}
+instantTextboxType = {
+name = "navy_header"
+position = { x = 408 y = 154 }
+font = "hoi_18mbs"
+text = "CUSTOM_PEACE_NAVY_HEADER"
+maxWidth = 400
+format = left
+}
+buttonType = {
+name = "btn_navy_dd"
+position = { x = 408 y = 188 }
+spriteType = "GFX_button_261x34"
+buttonText = "CUSTOM_PEACE_NAVY_DD"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "dd_glow"
+position = { x = 408 y = 188 }
+spriteType = "GFX_dme_selected_261x34"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_navy_sub"
+position = { x = 408 y = 232 }
+spriteType = "GFX_button_261x34"
+buttonText = "CUSTOM_PEACE_NAVY_SUB"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "sub_glow"
+position = { x = 408 y = 232 }
+spriteType = "GFX_dme_selected_261x34"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_navy_bb"
+position = { x = 408 y = 276 }
+spriteType = "GFX_button_261x34"
+buttonText = "CUSTOM_PEACE_NAVY_BB"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "bb_glow"
+position = { x = 408 y = 276 }
+spriteType = "GFX_dme_selected_261x34"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_navy_cv"
+position = { x = 408 y = 320 }
+spriteType = "GFX_button_261x34"
+buttonText = "CUSTOM_PEACE_NAVY_CV"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cv_glow"
+position = { x = 408 y = 320 }
+spriteType = "GFX_dme_selected_261x34"
+alwaystransparent = yes
+}
+instantTextboxType = {
+name = "reparations_header"
+position = { x = -9000 y = -9000 }
+font = "hoi_18mbs"
+text = "DME_DARKMOON_CP_REPARATIONS"
+maxWidth = 400
+format = left
+}
+buttonType = {
+name = "btn_puppet_cic"
+position = { x = 392 y = 128 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_PUPPET_CIC"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "cic_reparation_glow"
+position = { x = 392 y = 128 }
+spriteType = "GFX_dme_selected_221x34"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_puppet_mic"
+position = { x = 613 y = 128 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_PUPPET_MIC"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "mic_reparation_glow"
+position = { x = 613 y = 128 }
+spriteType = "GFX_dme_selected_221x34"
+alwaystransparent = yes
+}
+containerWindowType = {
+name = "col_right"
+position = { x = 846 y = 8 }
+size = { width = 386 height = 634 }
+background = {
+name = "Background"
+quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+}
+instantTextboxType = {
+name = "winners_header"
+position = { x = 12 y = 10 }
+font = "hoi_18mbs"
+text = "CUSTOM_PEACE_WINNERS_HEADER"
+                alwaystransparent = yes
+maxWidth = 280
+format = left
+}
+instantTextboxType = {
+name = "transfer_targets_header"
+position = { x = 12 y = 10 }
+font = "hoi_18mbs"
+text = "CUSTOM_PEACE_TRANSFER_HEADER"
+                alwaystransparent = yes
+maxWidth = 280
+format = left
+}
+instantTextboxType = {
+name = "liberate_targets_header"
+position = { x = 12 y = 10 }
+font = "hoi_18mbs"
+text = "CUSTOM_PEACE_LIBERATE_HEADER"
+                alwaystransparent = yes
+maxWidth = 280
+format = left
+}
+buttonType = {
+name = "btn_minimize"
+position = { x = 306 y = 8 }
+spriteType = "GFX_small_button_71x26"
+buttonText = "DME_DARKMOON_CP_MINIMIZE"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_transfer_state"
+position = { x = 10 y = 38 }
+spriteType = "GFX_button_148x34"
+buttonText = "DME_DARKMOON_CP_TRANSFER"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "action_transfer_glow"
+position = { x = 10 y = 38 }
+spriteType = "GFX_dme_selected_148x34"
+alwaystransparent = yes
+}
+instantTextboxType = {
+name = "transfer_target_label"
+position = { x = 166 y = 46 }
+font = "hoi_16mbs"
+text = "CUSTOM_PEACE_TRANSFER_SELECTED"
+maxWidth = 210
+format = left
+fixedsize = yes
+}
+containerWindowType = {
+name = "right_list_bg"
+position = { x = 8 y = 78 }
+size = { width = 370 height = 496 }
+verticalScrollbar = "right_vertical_slider"
+background = {
+name = "Background"
+quadTextureSprite = "GFX_tiled_window_thin_border2"
+                alwaystransparent = yes
+}
+instantTextboxType = {
+name = "transfer_targets_empty_label"
+position = { x = 18 y = 24 }
+font = "hoi_16mbs"
+text = "CUSTOM_PEACE_TRANSFER_NO_TARGETS"
+maxWidth = 320
+format = center
+fixedsize = yes
+}
+gridboxtype = {
+name = "winners_grid"
+position = { x = 4 y = 6 }
+size = { width = 355 height = 484 }
+slotsize = { width = 355 height = 72 }
+max_slots_horizontal = 1
+}
+gridboxtype = {
+name = "transfer_targets_grid"
+position = { x = 4 y = 6 }
+size = { width = 355 height = 484 }
+slotsize = { width = 355 height = 36 }
+max_slots_horizontal = 1
+}
+gridboxtype = {
+name = "liberate_targets_grid"
+position = { x = 4 y = 6 }
+size = { width = 355 height = 484 }
+slotsize = { width = 355 height = 36 }
+max_slots_horizontal = 1
+}
+}
+buttonType = {
+name = "btn_liberate_select_all"
+position = { x = 10 y = 38 }
+spriteType = "GFX_button_148x34"
+buttonText = "CUSTOM_PEACE_LIBERATE_SELECT_ALL"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_liberate_release_confirm"
+position = { x = 86 y = 582 }
+spriteType = "GFX_button_148x34"
+buttonText = "CUSTOM_PEACE_LIBERATE_RELEASE"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_liberate_puppet_confirm"
+position = { x = 236 y = 582 }
+spriteType = "GFX_button_148x34"
+buttonText = "CUSTOM_PEACE_LIBERATE_PUPPET"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_transfer_cancel"
+position = { x = 10 y = 588 }
+spriteType = "GFX_small_button_71x26"
+buttonText = "CUSTOM_PEACE_TRANSFER_BACK"
+buttonFont = "hoi_16mbs"
+}
+buttonType = {
+name = "btn_leave_conf"
+position = { x = 155 y = 582 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_LEAVE"
+buttonFont = "hoi_16mbs"
+}
+}
+}
+containerWindowType = {
+name = "custom_peace_state_entry"
+size = { width = 335 height = 34 }
+iconType = {
+name = "state_owner_flag"
+position = { x = 3 y = 6 }
+quadTextureSprite = "GFX_flag_small2"
+alwaystransparent = yes
+}
+iconType = {
+name = "state_owner_flag_frame"
+position = { x = 1 y = 4 }
+spriteType = "GFX_small_flag_frame_thin"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_select_state_entry"
+position = { x = 48 y = 0 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_STATE_ITEM"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "selected_glow"
+position = { x = 48 y = 0 }
+spriteType = "GFX_dme_selected_221x34"
+alwaystransparent = yes
+}
+iconType = {
+name = "contested_icon"
+position = { x = 295 y = 3 }
+spriteType = "GFX_accept_decline_icon"
+frame = 1
+alwaystransparent = yes
+}
+}
+containerWindowType = {
+name = "custom_peace_liberation_preview_state_entry"
+size = { width = 415 height = 34 }
+iconType = {
+name = "liberation_preview_state_flag"
+position = { x = 3 y = 6 }
+quadTextureSprite = "GFX_flag_small2"
+alwaystransparent = yes
+}
+iconType = {
+name = "liberation_preview_state_flag_frame"
+position = { x = 1 y = 4 }
+spriteType = "GFX_small_flag_frame_thin"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_liberation_preview_state"
+position = { x = 48 y = 0 }
+spriteType = "GFX_button_221x34"
+buttonText = "CUSTOM_PEACE_STATE_ITEM"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "liberation_preview_selected_glow"
+position = { x = 48 y = 0 }
+spriteType = "GFX_dme_selected_221x34"
+alwaystransparent = yes
+}
+}
+    containerWindowType = {
+        name = "custom_peace_winner_entry"
+        size = { width = 355 height = 46 }
+        iconType = {
+            name = "winner_flag"
+            position = { x = 2 y = 12 }
+            quadTextureSprite = "GFX_flag_small2"
+            alwaystransparent = yes
+        }
+        iconType = {
+            name = "winner_flag_frame"
+            position = { x = 0 y = 10 }
+            spriteType = "GFX_small_flag_frame_thin"
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "winner_name_pts"
+            position = { x = 46 y = 15 }
+            font = "hoi_16mbs"
+            text = "CUSTOM_PEACE_WINNER_ITEM"
+            maxWidth = 132
+            format = left
+        }
+        buttonType = {
+            name = "btn_give_pts_entry"
+            position = { x = 180 y = 10 }
+            spriteType = "GFX_small_button_71x26"
+            buttonText = "CUSTOM_PEACE_GIVE_POINTS"
+            buttonFont = "hoi_16mbs"
+        }
+        buttonType = {
+            name = "btn_take_puppet_pts_entry"
+            position = { x = 252 y = 10 }
+            spriteType = "GFX_small_button_71x26"
+            buttonText = "CUSTOM_PEACE_TAKE_POINTS"
+            buttonFont = "hoi_16mbs"
+        }
+        buttonType = {
+            name = "btn_kick_entry"
+            position = { x = 324 y = 8 }
+            spriteType = "GFX_closebutton"
+        }
+    }
+containerWindowType = {
+name = "custom_peace_transfer_target_entry"
+size = { width = 355 height = 34 }
+iconType = {
+name = "transfer_target_flag"
+position = { x = 2 y = 6 }
+quadTextureSprite = "GFX_flag_small2"
+alwaystransparent = yes
+}
+iconType = {
+name = "transfer_target_flag_frame"
+position = { x = 0 y = 4 }
+spriteType = "GFX_small_flag_frame_thin"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_transfer_target_entry"
+position = { x = 44 y = 0 }
+spriteType = "GFX_button_261x34"
+buttonText = "CUSTOM_PEACE_TRANSFER_TARGET_ITEM"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "transfer_target_glow"
+position = { x = 44 y = 0 }
+spriteType = "GFX_dme_selected_261x34"
+alwaystransparent = yes
+}
+}
+containerWindowType = {
+name = "custom_peace_liberate_target_entry"
+size = { width = 355 height = 34 }
+iconType = {
+name = "liberate_target_flag"
+position = { x = 2 y = 6 }
+quadTextureSprite = "GFX_flag_small2"
+alwaystransparent = yes
+}
+iconType = {
+name = "liberate_target_flag_frame"
+position = { x = 0 y = 4 }
+spriteType = "GFX_small_flag_frame_thin"
+alwaystransparent = yes
+}
+buttonType = {
+name = "btn_liberate_target_entry"
+position = { x = 44 y = 0 }
+spriteType = "GFX_button_261x34"
+buttonText = "CUSTOM_PEACE_LIBERATE_TARGET_ITEM"
+buttonFont = "hoi_16mbs"
+}
+iconType = {
+name = "liberate_target_glow"
+position = { x = 44 y = 0 }
+spriteType = "GFX_dme_selected_261x34"
+alwaystransparent = yes
+}
+}
+containerWindowType = {
+name = "custom_peace_loser_entry"
+size = { width = 335 height = 34 }
+iconType = {
+name = "loser_flag"
+position = { x = 4 y = 6 }
+quadTextureSprite = "GFX_flag_small2"
+alwaystransparent = yes
+}
+iconType = {
+name = "loser_flag_frame"
+position = { x = 2 y = 4 }
+spriteType = "GFX_small_flag_frame_thin"
+alwaystransparent = yes
+}
+instantTextboxType = {
+name = "loser_name_txt"
+position = { x = 52 y = 7 }
+font = "hoi_16mbs"
+text = "[This.GetNameDef]"
+maxWidth = 273
+format = left
+}
+}
+}

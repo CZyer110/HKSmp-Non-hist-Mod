@@ -87,7 +87,7 @@ calculate_custom_statuses_effect = {
 				limit = {
 					OR = {
 						is_core_of = PREV
-						compliance > 40
+						compliance > 30
 					}
 				}
                 PREV = {
@@ -105,7 +105,10 @@ calculate_custom_statuses_effect = {
 		
         if = {                                                                    # Принудительное понижение субъектов
             limit = {
-                is_subject = yes
+				OR = {
+					is_subject = yes
+					check_variable = { f_temp < 30 }                              # Минимальный порог фабрик для статуса мажора
+				}
                 OR = {
                     has_country_flag = custom_status_supermajor
                     has_country_flag = custom_status_major
@@ -116,17 +119,28 @@ calculate_custom_statuses_effect = {
             set_country_flag = custom_status_minor
             news_event = { id = country_status_events.4 days = 4 }
         }
-        #else_if = {                                                               # Мажор -> Сверхмажор
-        #    limit = {
-        #        is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
-        #        check_variable = { f_temp > global.supermajor_threshold_up }
-        #        has_country_flag = custom_status_major
-		#		NOT = { has_country_flag = custom_status_supermajor }
-        #    }
-        #    clr_country_flag = custom_status_major
-        #    set_country_flag = custom_status_supermajor
-        #    news_event = { id = country_status_events.1 days = 1 }
-        #}
+        else_if = {                                                               # Мажор -> Сверхмажор
+            limit = {
+                is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
+                has_country_flag = custom_status_major
+		        NOT = { has_country_flag = custom_status_supermajor }
+				OR = {
+					has_cosmetic_tag = EUR_UNIFIED
+					has_cosmetic_tag = ENG_imperial_federation_unified
+					has_cosmetic_tag = ENG_imperial_federation_india_unified
+					has_cosmetic_tag = SPQR_UNIFIED
+					has_cosmetic_tag = HRE_UNIFIED
+					has_cosmetic_tag = GER_greater_german_reich
+					has_cosmetic_tag = GER_greater_proletarian_german_state
+					has_cosmetic_tag = TUR_turan
+					has_cosmetic_tag = HND_UNIFIED
+					has_cosmetic_tag = SLAVIC_UNIFIED
+				}
+            }
+            clr_country_flag = custom_status_major
+            set_country_flag = custom_status_supermajor
+            news_event = { id = country_status_events.1 days = 1 }
+        }
         #else_if = {                                                               # Сверхмажор -> Мажор            ######  ВЫРЕЗАНО ######
         #    limit = {
         #        is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
@@ -142,6 +156,7 @@ calculate_custom_statuses_effect = {
             limit = {
                 is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
                 check_variable = { f_temp > global.major_threshold_up }
+				check_variable = { f_temp > 29 }
                 has_country_flag = custom_status_minor
 				NOT = { has_country_flag = custom_status_major }
             }

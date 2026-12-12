@@ -5,6 +5,10 @@ on_actions = {
 				limit = {
 					is_in_faction = yes
 					is_faction_leader = no
+					has_game_rule = {
+						rule = hks_fast_conference
+						option = fast_conference_full
+					}
 				}
 				#if = {
 				#	limit = { has_dlc = "No Compromise, No Surrender" }

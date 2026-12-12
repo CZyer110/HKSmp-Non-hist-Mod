@@ -1,15 +1,14 @@
-﻿add_namespace = rcpnew
+﻿add_namespace = country_status_help
 
 ##Event: A New Major Power
-news_event = {
-	id = rcpnew.1
-	title = rcpnew.1.title
-	desc = rcpnew.1.desc
-	picture = GFX_news_event_064
+country_event = {
+	id = country_status_help.1
+	title = country_status_help.1.t
+	desc = country_status_help.1.d
+	picture = GFX_report_event_generic_handshake
 	is_triggered_only = yes
-	major = yes
 	option = {
-		name = rcpnew.1.a
+		name = country_status_help.1.a
 		ai_chance = { factor = 1}
 	}
 }

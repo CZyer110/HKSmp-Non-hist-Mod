@@ -8724,6 +8724,7 @@ focus_tree = {
 		id = ENG_imperial_federation
 		prerequisite = { focus = ENG_imperial_conference }
 		available = {
+			date > 1941.1.1
 			if = {
 				limit = {
 					has_dlc = "Together for Victory"
@@ -8733,10 +8734,6 @@ focus_tree = {
 					OR = {
 						AND = {
 							is_subject_of = ENG
-							OR = {
-								has_autonomy_state = autonomy_integrated_puppet
-								has_autonomy_state = autonomy_reichskommissariat
-							}
 						}
 						AND = {
 							exists = no
@@ -8753,10 +8750,6 @@ focus_tree = {
 					OR = {
 						AND = {
 							is_subject_of = ENG
-							OR = {
-								has_autonomy_state = autonomy_integrated_puppet
-								has_autonomy_state = autonomy_reichskommissariat
-							}
 						}
 						AND = {
 							exists = no
@@ -8777,11 +8770,6 @@ focus_tree = {
 						OR = {
 							AND = {
 								is_subject_of = ENG
-								OR = {
-									has_autonomy_state = autonomy_integrated_puppet
-									has_autonomy_state = autonomy_reichskommissariat
-									ROOT = { has_country_leader_with_trait = viceroy_emeritus }
-								}
 							}
 							AND = {
 								exists = no
@@ -8801,10 +8789,6 @@ focus_tree = {
 					OR = {
 						AND = {
 							is_subject_of = ENG
-							OR = {
-								has_autonomy_state = autonomy_integrated_puppet
-								has_autonomy_state = autonomy_reichskommissariat
-							}
 						}
 						AND = {
 							exists = no
@@ -8821,10 +8805,6 @@ focus_tree = {
 					OR = {
 						AND = {
 							is_subject_of = ENG
-							OR = {
-								has_autonomy_state = autonomy_integrated_puppet
-								has_autonomy_state = autonomy_reichskommissariat
-							}
 						}
 						AND = {
 							exists = no

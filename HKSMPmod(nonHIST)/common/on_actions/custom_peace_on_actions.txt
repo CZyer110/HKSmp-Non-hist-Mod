@@ -1,0 +1,321 @@
+on_actions = {
+    on_startup = {
+        effect = {
+            every_state = {
+                set_variable = { state_initial_owner = OWNER.id }
+                clear_array = state_claimants
+                clear_array = peace_queue_winners
+                clear_array = peace_queue_losers
+                clear_array = peace_queue_human_winners
+                clear_array = state_annex_claimants
+                clear_array = state_puppet_claimants
+                clear_array = state_demil_claimants
+                clear_array = state_defenders
+                set_variable = { state_peace_defense_round = 0 }
+                clr_state_flag = peace_queue_storage_used
+                clr_state_flag = peace_defense_pending
+                clr_state_flag = peace_owner_returned_this_turn
+                clr_state_flag = dme_liberation_price_locked
+            }
+            every_country = {
+                clr_country_flag = peace_queue_country_storage_used
+                clear_array = peace_queue_winners
+                clear_array = peace_queue_losers
+                clear_array = peace_queue_human_winners
+            }
+            clear_array = global.peace_conf_queue_entries
+            clear_array = global.peace_conf_queue_entries_after_overflow
+            clear_array = global.peace_conf_overflow_winners
+            clear_array = global.peace_conf_overflow_losers
+            clear_array = global.peace_conf_overflow_human_winners
+            clr_global_flag = peace_conf_overflow_fallback_active
+            clr_global_flag = dme_loaded_overflow_fallback
+            clear_array = global.peace_capture_winners
+            clear_array = global.peace_capture_losers
+            clear_array = global.peace_capture_human_winners
+            clr_global_flag = peace_pair_needs_handling
+            clr_global_flag = peace_pair_not_queued
+            clr_global_flag = peace_queue_storage_slot_found
+            clr_global_flag = peace_queue_country_slot_found
+            clr_global_flag = peace_queue_entry_saved
+            clr_global_flag = peace_queue_overflow
+        }
+    }
+    on_annex = {
+        effect = {
+            if = {
+                limit = { FROM = { has_country_flag = peace_daily_runner } }
+                FROM = { clr_country_flag = peace_daily_runner }
+                ROOT = { set_country_flag = peace_daily_runner }
+            }
+        }
+    }
+    on_capitulation = {
+        effect = {
+            if = {
+                limit = {
+					has_game_rule = {
+						rule = hks_fast_conference
+						option = fast_conference_full
+					}
+                    has_war_with = FROM
+                    OR = {
+                        is_in_faction = no
+                        NOT = {
+                            any_allied_country = {
+                                is_major = yes
+                                has_war_with = FROM
+                                has_capitulated = no
+                            }
+                        }
+                    }
+                    OR = {
+                        FROM = { is_ai = no }
+                        FROM = {
+                            any_allied_country = {
+                                has_war_with = ROOT
+                                is_ai = no
+                            }
+                        }
+                    }
+                }
+                ROOT = { save_event_target_as = main_loser }
+                FROM = { save_event_target_as = main_winner }
+                capture_custom_peace_war_participants_from_capitulation = yes
+                ROOT = {
+                    every_subject_country = {
+                        limit = { NOT = { is_in_array = { global.peace_capture_losers = THIS } } }
+                        add_to_array = { global.peace_capture_losers = THIS }
+                    }
+                }
+                if = {
+                    limit = {
+                        any_country = {
+                            is_in_array = { global.peace_capture_human_winners = THIS }
+                        }
+                    }
+                    if = {
+                        limit = {
+                            has_global_flag = custom_peace_active
+                            FROM = { is_in_array = { global.peace_winners = THIS } }
+                            ROOT = { is_in_array = { global.peace_losers = THIS } }
+                        }
+                        white_peace_captured_conflict = yes
+                        clear_array = global.peace_capture_winners
+                        clear_array = global.peace_capture_losers
+                        clear_array = global.peace_capture_human_winners
+                    }
+                    else_if = {
+                        limit = {
+                            OR = {
+                                has_global_flag = custom_peace_active
+                                check_variable = { global.peace_conf_queue_entries^num > 0 }
+                                check_variable = { global.peace_conf_queue_entries_after_overflow^num > 0 }
+                                has_global_flag = peace_conf_overflow_fallback_active
+                            }
+                        }
+                        queue_custom_peace_conference = yes
+                        if = {
+                            limit = {
+                                NOT = { has_global_flag = custom_peace_active }
+                                OR = {
+                                    check_variable = { global.peace_conf_queue_entries^num > 0 }
+                                    check_variable = { global.peace_conf_queue_entries_after_overflow^num > 0 }
+                                    has_global_flag = peace_conf_overflow_fallback_active
+                                }
+                            }
+                            log = "Dark Moon: starting queued peace conference while no conference is active."
+                            start_next_custom_peace_queue_entry = yes
+                        }
+                    }
+                    else = {
+                        start_custom_peace_conference_effect = yes
+                    }
+                }
+                else = {
+                    clear_array = global.peace_capture_winners
+                    clear_array = global.peace_capture_losers
+                    clear_array = global.peace_capture_human_winners
+                }
+            }
+        }
+    }
+    on_daily = {
+        effect = {
+            if = {
+                limit = {
+                    NOT = { any_country = { exists = yes has_country_flag = peace_daily_runner } }
+					has_game_rule = {
+						rule = hks_fast_conference
+						option = fast_conference_full
+					}
+                }
+                if = {
+                    limit = { any_country = { exists = yes is_ai = no } }
+                    random_country = {
+                        limit = { exists = yes is_ai = no }
+                        set_country_flag = peace_daily_runner
+                    }
+                }
+                else = {
+                    random_country = {
+                        limit = { exists = yes }
+                        set_country_flag = peace_daily_runner
+                    }
+                }
+            }
+            if = {
+                limit = {
+                    has_country_flag = peace_daily_runner
+                    NOT = { has_global_flag = custom_peace_active }
+                    OR = {
+                        check_variable = { global.peace_conf_queue_entries^num > 0 }
+                        check_variable = { global.peace_conf_queue_entries_after_overflow^num > 0 }
+                        has_global_flag = peace_conf_overflow_fallback_active
+                    }
+                }
+                log = "Dark Moon: recovering queued peace conference without active conference."
+                start_next_custom_peace_queue_entry = yes
+            }
+            if = {
+                limit = {
+                    has_country_flag = peace_daily_runner
+                    has_global_flag = custom_peace_active
+                }
+                every_country = {
+                    limit = { is_in_array = { global.peace_active_players = THIS } }
+                    refresh_custom_peace_winners_display = yes
+                }
+                every_country = {
+                    limit = {
+                        is_in_array = { global.peace_active_players = THIS }
+                        is_ai = yes
+                    }
+                    save_event_target_as = peace_disconnected_country
+                    if = { limit = { is_in_array = { global.peace_active_players = THIS } } remove_from_array = { global.peace_active_players = THIS } }
+                    if = {
+                        limit = { NOT = { is_in_array = { global.peace_left_players = THIS } } }
+                        add_to_array = { global.peace_left_players = THIS }
+                    }
+                    set_country_flag = peace_disconnected_from_conf
+                    set_country_flag = peace_left_human
+                    set_country_flag = peace_ai_takeover
+                    clr_country_flag = ai_left_peace
+                    set_variable = { peace_wait_days = 0 }
+                    if = {
+                        limit = { NOT = { has_country_flag = peace_turn_done } }
+                        remove_custom_peace_country_claims = yes
+                    }
+                    clr_country_flag = peace_turn_done
+                    clr_country_flag = peace_afk_skipped
+                }
+                every_country = {
+                    limit = {
+                        is_in_array = { global.peace_active_players = THIS }
+                        is_ai = no
+                    }
+                    if = {
+                        limit = { has_country_flag = peace_afk_skipped }
+                        set_country_flag = peace_turn_done
+                    }
+                    else_if = {
+                        limit = { NOT = { has_country_flag = peace_turn_done } }
+                        add_to_variable = { peace_wait_days = 1 }
+                        if = {
+                            limit = { check_variable = { peace_wait_days > 29 } }
+                            set_country_flag = peace_afk_skipped
+                            set_country_flag = peace_turn_done
+                        }
+                    }
+                    else = {
+                        set_variable = { peace_wait_days = 0 }
+                    }
+                }
+                every_country = {
+                    limit = { has_country_flag = peace_recall_requested is_ai = yes }
+                    add_to_variable = { peace_recall_days = 1 }
+                    if = {
+                        limit = { check_variable = { var = peace_recall_days value = 7 compare = greater_than_or_equals } }
+                        clr_country_flag = peace_recall_requested
+                        set_country_flag = peace_recall_expired
+                    }
+                }
+                every_country = {
+                    limit = {
+                        has_country_flag = peace_disconnected_from_conf
+                        NOT = { has_country_flag = peace_kicked }
+                        is_ai = no
+                        is_in_array = { global.peace_winners = THIS }
+                    }
+                    if = {
+                        limit = { NOT = { is_in_array = { global.peace_active_players = THIS } } }
+                        add_to_array = { global.peace_active_players = THIS }
+                    }
+                    if = { limit = { is_in_array = { global.peace_left_players = THIS } } remove_from_array = { global.peace_left_players = THIS } }
+                    clr_country_flag = peace_disconnected_from_conf
+                    clr_country_flag = peace_left_human
+                    clr_country_flag = peace_recall_requested
+                    clr_country_flag = peace_recall_expired
+                    clr_country_flag = ai_left_peace
+                    clr_country_flag = peace_ai_takeover
+                    clr_country_flag = peace_turn_done
+                    clr_country_flag = peace_afk_skipped
+                    set_variable = { peace_wait_days = 0 }
+                    set_variable = { peace_recall_days = 0 }
+                    every_owned_state = {
+                        limit = { has_state_flag = peace_defense_pending }
+                        set_variable = { state_peace_defense_round = global.peace_turn_number }
+                        add_to_variable = { state_peace_defense_round = 1 }
+                    }
+                    country_event = { id = custom_peace_evt.1 }
+                }
+                if = {
+                    limit = {
+                        any_country = {
+                            has_country_flag = peace_is_host
+                            is_ai = yes
+                        }
+                    }
+                    assign_custom_peace_host = yes
+                }
+                if = {
+                    limit = { NOT = { any_country = { is_in_array = { global.peace_winners = THIS } is_ai = no NOT = { has_country_flag = peace_turn_done } NOT = { has_country_flag = peace_ai_takeover } } } }
+                    if = {
+                        limit = {
+                            any_country = {
+                                is_in_array = { global.peace_winners = THIS }
+                                NOT = { has_country_flag = ai_left_peace }
+                                OR = {
+                                    is_ai = yes
+                                    has_country_flag = peace_ai_takeover
+                                }
+                            }
+                        }
+                        set_variable = { global.peace_empty_days = 0 }
+                        try_resolve_peace_turn = yes
+                    }
+                    else_if = {
+                        limit = {
+                            any_country = {
+                                has_country_flag = peace_disconnected_from_conf
+                                NOT = { has_country_flag = peace_recall_expired }
+                            }
+                        }
+                        add_to_variable = { global.peace_empty_days = 1 }
+                        if = {
+                            limit = { check_variable = { var = global.peace_empty_days value = 7 compare = greater_than_or_equals } }
+                            finish_custom_peace_conference = yes
+                        }
+                    }
+                    else = {
+                        finish_custom_peace_conference = yes
+                    }
+                }
+                else = {
+                    set_variable = { global.peace_empty_days = 0 }
+                    try_resolve_peace_turn = yes
+                }
+            }
+        }
+    }
+}

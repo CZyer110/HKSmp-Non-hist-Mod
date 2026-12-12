@@ -1,0 +1,5 @@
+peace_conf_highlight_modifier = {
+enable = { always = yes }
+icon = GFX_idea_generic_democratic_drift_bonus
+local_building_slots_factor = 0.0
+}

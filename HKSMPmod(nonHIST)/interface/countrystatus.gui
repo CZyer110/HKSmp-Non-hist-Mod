@@ -19,6 +19,13 @@ guiTypes = {
             format = center
         }
 
+		buttonType = {
+            name = "help_button"
+            position = { x = 16 y = 15 }
+            quadTextureSprite = "GFX_help_button"
+            scale = 1.1
+            clicksound = click_close
+        }
 
         buttonType = {
             name = "close_button"

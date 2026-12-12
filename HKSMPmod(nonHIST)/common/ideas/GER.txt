@@ -45,6 +45,11 @@ ideas = {
 			}
 			picture = can_wartime_prices_and_trade_board
 		}
+		
+		GER_barbarossa_ai = {
+            allowed = { always = no }
+            removal_cost = -1
+        }
 
 		triumphant_will = {
 			

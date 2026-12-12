@@ -302,6 +302,27 @@ on_actions = {
 			random_country = {calculate_custom_statuses_effect = yes}
         }
     }
+	on_government_change = {
+        effect = {
+            ROOT = {
+				if = {
+					limit = { has_government = democratic }
+					set_occupation_law = autonomous_occupation
+				}
+				else_if = {
+					limit = { has_government = communism }
+					set_occupation_law = liberate_workers_occupation
+				}
+				else = {
+					set_occupation_law = foreign_civilian_oversight
+				}
+                every_controlled_state = {
+                    limit = { NOT = {is_core_of = ROOT} } 
+                    add_compliance = 50
+                }
+            }
+        }
+    }
     on_monthly = {
         effect = {
             random_country = {calculate_custom_statuses_effect = yes}

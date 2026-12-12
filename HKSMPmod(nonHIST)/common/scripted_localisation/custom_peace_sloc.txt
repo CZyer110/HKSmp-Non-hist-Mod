@@ -1,0 +1,121 @@
+defined_text = {
+name = GetInitialOwnerTag
+text = {
+trigger = { var:state_initial_owner = { exists = yes } }
+localization_key = "[?state_initial_owner.GetTag]"
+}
+text = {
+localization_key = "[THIS.Owner.GetTag]"
+}
+}
+defined_text = {
+name = GetLoserFactionName
+text = {
+trigger = { event_target:peace_loser_leader = { is_in_faction = yes } }
+localization_key = "[peace_loser_leader.GetFactionName]"
+}
+text = {
+localization_key = "CUSTOM_PEACE_NONE"
+}
+}
+defined_text = {
+name = GetWinnerFactionName
+text = {
+trigger = { event_target:peace_winner_leader = { is_in_faction = yes } }
+localization_key = "[peace_winner_leader.GetFactionName]"
+}
+text = {
+localization_key = "CUSTOM_PEACE_NONE"
+}
+}
+defined_text = {
+name = GetWinner1Name
+text = {
+trigger = { check_variable = { global.peace_winners^num > 0 } }
+localization_key = "CUSTOM_PEACE_W1"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetWinner2Name
+text = {
+trigger = { check_variable = { global.peace_winners^num > 1 } }
+localization_key = "CUSTOM_PEACE_W2"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetWinner3Name
+text = {
+trigger = { check_variable = { global.peace_winners^num > 2 } }
+localization_key = "CUSTOM_PEACE_W3"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetWinner4Name
+text = {
+trigger = { check_variable = { global.peace_winners^num > 3 } }
+localization_key = "CUSTOM_PEACE_W4"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetWinnerMoreCount
+text = {
+trigger = { check_variable = { global.peace_winners^num > 4 } }
+localization_key = "CUSTOM_PEACE_WMORE"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetLoser1Name
+text = {
+trigger = { check_variable = { global.peace_losers^num > 0 } }
+localization_key = "CUSTOM_PEACE_L1"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetLoser2Name
+text = {
+trigger = { check_variable = { global.peace_losers^num > 1 } }
+localization_key = "CUSTOM_PEACE_L2"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetLoser3Name
+text = {
+trigger = { check_variable = { global.peace_losers^num > 2 } }
+localization_key = "CUSTOM_PEACE_L3"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetLoser4Name
+text = {
+trigger = { check_variable = { global.peace_losers^num > 3 } }
+localization_key = "CUSTOM_PEACE_L4"
+}
+text = { localization_key = "" }
+}
+defined_text = {
+name = GetLoserMoreCount
+text = {
+trigger = { check_variable = { global.peace_losers^num > 4 } }
+localization_key = "CUSTOM_PEACE_LMORE"
+}
+text = { localization_key = "" }
+}
+defined_text = { name = GetWTotCas text = { trigger = { check_variable = { global.peace_wtot_tier = 1 } } localization_key = CAS_WTOT_ED } text = { trigger = { check_variable = { global.peace_wtot_tier = 2 } } localization_key = CAS_WTOT_K } text = { trigger = { check_variable = { global.peace_wtot_tier = 3 } } localization_key = CAS_WTOT_M0 } text = { localization_key = CAS_WTOT_M1 } }
+defined_text = { name = GetLTotCas text = { trigger = { check_variable = { global.peace_ltot_tier = 1 } } localization_key = CAS_LTOT_ED } text = { trigger = { check_variable = { global.peace_ltot_tier = 2 } } localization_key = CAS_LTOT_K } text = { trigger = { check_variable = { global.peace_ltot_tier = 3 } } localization_key = CAS_LTOT_M0 } text = { localization_key = CAS_LTOT_M1 } }
+defined_text = { name = GetW0Cas text = { trigger = { check_variable = { global.peace_w0_tier = 1 } } localization_key = CAS_W0_ED } text = { trigger = { check_variable = { global.peace_w0_tier = 2 } } localization_key = CAS_W0_K } text = { trigger = { check_variable = { global.peace_w0_tier = 3 } } localization_key = CAS_W0_M0 } text = { localization_key = CAS_W0_M1 } }
+defined_text = { name = GetW1Cas text = { trigger = { check_variable = { global.peace_w1_tier = 1 } } localization_key = CAS_W1_ED } text = { trigger = { check_variable = { global.peace_w1_tier = 2 } } localization_key = CAS_W1_K } text = { trigger = { check_variable = { global.peace_w1_tier = 3 } } localization_key = CAS_W1_M0 } text = { localization_key = CAS_W1_M1 } }
+defined_text = { name = GetW2Cas text = { trigger = { check_variable = { global.peace_w2_tier = 1 } } localization_key = CAS_W2_ED } text = { trigger = { check_variable = { global.peace_w2_tier = 2 } } localization_key = CAS_W2_K } text = { trigger = { check_variable = { global.peace_w2_tier = 3 } } localization_key = CAS_W2_M0 } text = { localization_key = CAS_W2_M1 } }
+defined_text = { name = GetW3Cas text = { trigger = { check_variable = { global.peace_w3_tier = 1 } } localization_key = CAS_W3_ED } text = { trigger = { check_variable = { global.peace_w3_tier = 2 } } localization_key = CAS_W3_K } text = { trigger = { check_variable = { global.peace_w3_tier = 3 } } localization_key = CAS_W3_M0 } text = { localization_key = CAS_W3_M1 } }
+defined_text = { name = GetL0Cas text = { trigger = { check_variable = { global.peace_l0_tier = 1 } } localization_key = CAS_L0_ED } text = { trigger = { check_variable = { global.peace_l0_tier = 2 } } localization_key = CAS_L0_K } text = { trigger = { check_variable = { global.peace_l0_tier = 3 } } localization_key = CAS_L0_M0 } text = { localization_key = CAS_L0_M1 } }
+defined_text = { name = GetL1Cas text = { trigger = { check_variable = { global.peace_l1_tier = 1 } } localization_key = CAS_L1_ED } text = { trigger = { check_variable = { global.peace_l1_tier = 2 } } localization_key = CAS_L1_K } text = { trigger = { check_variable = { global.peace_l1_tier = 3 } } localization_key = CAS_L1_M0 } text = { localization_key = CAS_L1_M1 } }
+defined_text = { name = GetL2Cas text = { trigger = { check_variable = { global.peace_l2_tier = 1 } } localization_key = CAS_L2_ED } text = { trigger = { check_variable = { global.peace_l2_tier = 2 } } localization_key = CAS_L2_K } text = { trigger = { check_variable = { global.peace_l2_tier = 3 } } localization_key = CAS_L2_M0 } text = { localization_key = CAS_L2_M1 } }
+defined_text = { name = GetL3Cas text = { trigger = { check_variable = { global.peace_l3_tier = 1 } } localization_key = CAS_L3_ED } text = { trigger = { check_variable = { global.peace_l3_tier = 2 } } localization_key = CAS_L3_K } text = { trigger = { check_variable = { global.peace_l3_tier = 3 } } localization_key = CAS_L3_M0 } text = { localization_key = CAS_L3_M1 } }
+defined_text = { name = GetWinnerReadyStatus text = { trigger = { has_country_flag = peace_afk_skipped } localization_key = PEACE_STATUS_AFK } text = { trigger = { OR = { has_country_flag = peace_turn_done is_ai = yes } } localization_key = PEACE_STATUS_READY } text = { localization_key = PEACE_STATUS_WAIT } }

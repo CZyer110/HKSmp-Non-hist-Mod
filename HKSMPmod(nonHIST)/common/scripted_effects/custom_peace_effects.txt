@@ -1,0 +1,3358 @@
+format_cas_k_to_global = {
+    if = {
+        limit = { NOT = { check_variable = { global.tmp_in_k > 0 } } }
+        set_variable = { global.tmp_out_val = 0 }
+        set_variable = { global.tmp_out_tier = 1 }
+    }
+    else_if = {
+        limit = { check_variable = { global.tmp_in_k < 1 } }
+        set_variable = { global.tmp_out_val = global.tmp_in_k }
+        multiply_variable = { global.tmp_out_val = 1000 }
+        round_variable = global.tmp_out_val
+        set_variable = { global.tmp_out_tier = 1 }
+    }
+    else_if = {
+        limit = { check_variable = { global.tmp_in_k < 1000 } }
+        set_variable = { global.tmp_out_val = global.tmp_in_k }
+        round_variable = global.tmp_out_val
+        set_variable = { global.tmp_out_tier = 2 }
+    }
+    else = {
+        set_variable = { global.tmp_out_val = global.tmp_in_k }
+        if = {
+                    limit = { check_variable = { 1000 > 0 } }
+                    if = {
+                    limit = { check_variable = { 1000 > 0 } }
+                    divide_variable = { global.tmp_out_val = 1000 }
+                }
+                }
+        multiply_variable = { global.tmp_out_val = 10 }
+        round_variable = global.tmp_out_val
+        if = {
+                    limit = { check_variable = { 10 > 0 } }
+                    if = {
+                    limit = { check_variable = { 10 > 0 } }
+                    divide_variable = { global.tmp_out_val = 10 }
+                }
+                }
+        set_temp_variable = { m_chk = global.tmp_out_val }
+        round_temp_variable = m_chk
+        if = {
+            limit = { check_variable = { global.tmp_out_val = m_chk } }
+            set_variable = { global.tmp_out_tier = 3 }
+        }
+        else = { set_variable = { global.tmp_out_tier = 4 } }
+    }
+}
+update_turn_bonus_preview = {
+    every_country = {
+        if = {
+            limit = { is_in_array = { global.peace_winners = THIS } }
+            set_variable = { peace_free_points = peace_points }
+            subtract_from_variable = { peace_free_points = turn_spent_points }
+            if = {
+                limit = { check_variable = { global.peace_bonus_turns_left > 0 } }
+                set_variable = { next_turn_bonus = peace_points_installment }
+            }
+            else = { set_variable = { next_turn_bonus = 0 } }
+        }
+        else = {
+            set_variable = { peace_free_points = 0 }
+            set_variable = { next_turn_bonus = 0 }
+        }
+    }
+}
+count_loser_navy_classes = {
+    set_temp_variable = { c_dd = 0 }
+    while_loop_effect = {
+        limit = { has_navy_size = { type = screen_ship size > c_dd } }
+        add_to_temp_variable = { c_dd = 1 }
+    }
+    add_to_variable = { global.peace_dd_count = c_dd }
+    set_temp_variable = { c_sub = 0 }
+    while_loop_effect = {
+        limit = { has_navy_size = { type = submarine size > c_sub } }
+        add_to_temp_variable = { c_sub = 1 }
+    }
+    add_to_variable = { global.peace_sub_count = c_sub }
+    set_temp_variable = { c_bb = 0 }
+    while_loop_effect = {
+        limit = { has_navy_size = { type = capital_ship size > c_bb } }
+        add_to_temp_variable = { c_bb = 1 }
+    }
+    add_to_variable = { global.peace_bb_count = c_bb }
+    set_temp_variable = { c_cv = 0 }
+    while_loop_effect = {
+        limit = { has_navy_size = { type = carrier size > c_cv } }
+        add_to_temp_variable = { c_cv = 1 }
+    }
+    add_to_variable = { global.peace_cv_count = c_cv }
+}
+init_navy_class_prices = {
+    set_variable = { global.peace_dd_cost = global.peace_dd_count }
+    multiply_variable = { global.peace_dd_cost = 5 }
+    add_to_variable = { global.peace_dd_cost = 20 }
+    round_variable = global.peace_dd_cost
+    set_variable = { global.peace_dd_min_req = global.peace_dd_cost }
+    subtract_from_variable = { global.peace_dd_min_req = 1 }
+    set_variable = { global.peace_sub_cost = global.peace_sub_count }
+    multiply_variable = { global.peace_sub_cost = 6 }
+    add_to_variable = { global.peace_sub_cost = 20 }
+    round_variable = global.peace_sub_cost
+    set_variable = { global.peace_sub_min_req = global.peace_sub_cost }
+    subtract_from_variable = { global.peace_sub_min_req = 1 }
+    set_variable = { global.peace_bb_cost = global.peace_bb_count }
+    multiply_variable = { global.peace_bb_cost = 25 }
+    add_to_variable = { global.peace_bb_cost = 50 }
+    round_variable = global.peace_bb_cost
+    set_variable = { global.peace_bb_min_req = global.peace_bb_cost }
+    subtract_from_variable = { global.peace_bb_min_req = 1 }
+    set_variable = { global.peace_cv_cost = global.peace_cv_count }
+    multiply_variable = { global.peace_cv_cost = 40 }
+    add_to_variable = { global.peace_cv_cost = 80 }
+    round_variable = global.peace_cv_cost
+    set_variable = { global.peace_cv_min_req = global.peace_cv_cost }
+    subtract_from_variable = { global.peace_cv_min_req = 1 }
+}
+init_peace_state_exact_cost = {
+    set_variable = { state_exact_cost = 15 }
+    set_temp_variable = { c_lvl = industrial_complex_level }
+    multiply_temp_variable = { c_lvl = 15 }
+    add_to_variable = { state_exact_cost = c_lvl }
+    set_temp_variable = { m_lvl = arms_factory_level }
+    multiply_temp_variable = { m_lvl = 20 }
+    add_to_variable = { state_exact_cost = m_lvl }
+    round_variable = state_exact_cost
+    if = {
+        limit = { check_variable = { state_exact_cost < 15 } }
+        set_variable = { state_exact_cost = 15 }
+    }
+    set_variable = { state_min_req = state_exact_cost }
+    subtract_from_variable = { state_min_req = 1 }
+}
+calc_country_contrib_weight = {
+    set_variable = { country_war_contrib = 10 }
+    set_temp_variable = { w_cas = casualties_k }
+    round_temp_variable = w_cas
+    if = {
+        limit = { check_variable = { w_cas > 0 } }
+        add_to_variable = { country_war_contrib = w_cas }
+    }
+    every_controlled_state = {
+        limit = { has_state_flag = available_in_peace_conf }
+        PREV = { add_to_variable = { country_war_contrib = 50 } }
+    }
+}
+distribute_proportional_peace_points = {
+    set_variable = { peace_points = global.peace_total_pool }
+    multiply_variable = { peace_points = country_war_contrib }
+    if = {
+        limit = { check_variable = { global.peace_total_contrib > 0 } }
+        if = {
+                    limit = { check_variable = { global.peace_total_contrib > 0 } }
+                    if = {
+                    limit = { check_variable = { global.peace_total_contrib > 0 } }
+                    divide_variable = { peace_points = global.peace_total_contrib }
+                }
+                }
+    }
+    add_to_variable = { peace_points = 100 }
+    round_variable = peace_points
+    set_variable = { peace_points_total = peace_points }
+    set_variable = { peace_points_installment = peace_points_total }
+    multiply_variable = { peace_points_installment = 0.2 }
+    round_variable = peace_points_installment
+    set_variable = { peace_points_final_installment = peace_points_total }
+    set_temp_variable = { peace_paid_first_four = peace_points_installment }
+    multiply_temp_variable = { peace_paid_first_four = 4 }
+    subtract_from_variable = { peace_points_final_installment = peace_paid_first_four }
+    set_variable = { peace_points = peace_points_installment }
+}
+add_state_to_filtered_list = {
+    if = {
+        limit = {
+            ROOT = { has_country_flag = peace_hide_my_claims }
+            NOT = { ROOT = { is_in_array = { my_selected_states = PREV } } }
+            NOT = { is_in_array = { state_claimants = ROOT } }
+            NOT = { is_in_array = { state_defenders = ROOT } }
+        }
+        add_to_array = { ROOT.my_filtered_states = THIS }
+    }
+    else_if = {
+        limit = { ROOT = { NOT = { has_country_flag = peace_hide_my_claims } } }
+        add_to_array = { ROOT.my_filtered_states = THIS }
+    }
+}
+reduce_puppet_army_to_10_percent = {
+    if = {
+        limit = { NOT = { has_country_flag = puppet_army_reduced } num_divisions > 1 }
+        set_country_flag = puppet_army_reduced
+        every_country_division = {
+            limit = { PREV = { num_divisions > 1 } }
+            random = { chance = 90 destroy_unit = yes }
+        }
+    }
+}
+capture_custom_peace_war_participants_from_capitulation = {
+    clear_array = global.peace_capture_winners
+    clear_array = global.peace_capture_losers
+    clear_array = global.peace_capture_human_winners
+    FROM = { add_to_array = { global.peace_capture_winners = THIS } }
+    add_to_array = { global.peace_capture_losers = THIS }
+    if = {
+        limit = { FROM = { is_in_faction = yes } }
+        every_country = {
+            limit = {
+                NOT = { is_in_array = { global.peace_capture_winners = THIS } }
+                has_war_with = ROOT
+                is_in_faction_with = FROM
+            }
+            add_to_array = { global.peace_capture_winners = THIS }
+        }
+    }
+    if = {
+        limit = { ROOT = { is_in_faction = yes } }
+        every_country = {
+            limit = {
+                NOT = { is_in_array = { global.peace_capture_losers = THIS } }
+                has_war_with = FROM
+                is_in_faction_with = ROOT
+            }
+            add_to_array = { global.peace_capture_losers = THIS }
+        }
+    }
+    every_country = {
+        limit = {
+            is_in_array = { global.peace_capture_winners = THIS }
+            OR = {
+                is_ai = no
+                is_in_array = { global.peace_active_players = THIS }
+                has_country_flag = peace_left_human
+                has_country_flag = peace_disconnected_from_conf
+            }
+        }
+        add_to_array = { global.peace_capture_human_winners = THIS }
+    }
+}
+queue_custom_peace_conference = {
+    set_global_flag = peace_pair_not_queued
+    clr_global_flag = peace_queue_entry_saved
+    for_each_scope_loop = {
+        array = global.peace_conf_queue_entries
+        if = {
+            limit = {
+                is_in_array = { peace_queue_winners = FROM }
+                is_in_array = { peace_queue_losers = ROOT }
+            }
+            clr_global_flag = peace_pair_not_queued
+            set_global_flag = peace_queue_entry_saved
+        }
+    }
+    for_each_scope_loop = {
+        array = global.peace_conf_queue_entries_after_overflow
+        if = {
+            limit = {
+                is_in_array = { peace_queue_winners = FROM }
+                is_in_array = { peace_queue_losers = ROOT }
+            }
+            clr_global_flag = peace_pair_not_queued
+            set_global_flag = peace_queue_entry_saved
+        }
+    }
+    if = {
+        limit = {
+            has_global_flag = peace_conf_overflow_fallback_active
+            is_in_array = { global.peace_conf_overflow_winners = FROM }
+            is_in_array = { global.peace_conf_overflow_losers = ROOT }
+        }
+        clr_global_flag = peace_pair_not_queued
+        set_global_flag = peace_queue_entry_saved
+    }
+    if = {
+        limit = { has_global_flag = peace_pair_not_queued }
+        if = {
+            limit = {
+                OR = {
+                    has_global_flag = peace_conf_overflow_fallback_active
+                    check_variable = { global.peace_conf_queue_entries_after_overflow^num > 0 }
+                }
+            }
+            clr_global_flag = peace_queue_country_slot_found
+            every_country = {
+                limit = {
+                    NOT = { has_country_flag = peace_queue_country_storage_used }
+                    NOT = { has_global_flag = peace_queue_country_slot_found }
+                    NOT = { is_in_array = { global.peace_winners = THIS } }
+                    NOT = { is_in_array = { global.peace_losers = THIS } }
+                    NOT = { is_in_array = { global.peace_active_players = THIS } }
+                    NOT = { is_in_array = { global.peace_capture_winners = THIS } }
+                    NOT = { is_in_array = { global.peace_capture_losers = THIS } }
+                }
+                set_country_flag = peace_queue_country_storage_used
+                clear_array = peace_queue_winners
+                clear_array = peace_queue_losers
+                clear_array = peace_queue_human_winners
+                for_each_scope_loop = {
+                    array = global.peace_capture_winners
+                    add_to_array = { PREV.peace_queue_winners = THIS }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_capture_losers
+                    add_to_array = { PREV.peace_queue_losers = THIS }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_capture_human_winners
+                    add_to_array = { PREV.peace_queue_human_winners = THIS }
+                }
+                save_event_target_as = peace_queue_country_storage
+                set_global_flag = peace_queue_country_slot_found
+            }
+            if = {
+                limit = { has_global_flag = peace_queue_country_slot_found }
+                add_to_array = { global.peace_conf_queue_entries_after_overflow = event_target:peace_queue_country_storage }
+                set_global_flag = peace_queue_entry_saved
+                log = "Dark Moon: additional capitulation stored in post-overflow country queue lane."
+            }
+            else = {
+                log = "Dark Moon ERROR: post-overflow country queue is full; conflict was NOT white-peaced and remains at war."
+            }
+        }
+        else = {
+            clr_global_flag = peace_queue_storage_slot_found
+            every_state = {
+                limit = {
+                    NOT = { has_state_flag = peace_queue_storage_used }
+                    NOT = { has_global_flag = peace_queue_storage_slot_found }
+                }
+                set_state_flag = peace_queue_storage_used
+                clear_array = peace_queue_winners
+                clear_array = peace_queue_losers
+                clear_array = peace_queue_human_winners
+                for_each_scope_loop = {
+                    array = global.peace_capture_winners
+                    add_to_array = { PREV.peace_queue_winners = THIS }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_capture_losers
+                    add_to_array = { PREV.peace_queue_losers = THIS }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_capture_human_winners
+                    add_to_array = { PREV.peace_queue_human_winners = THIS }
+                }
+                save_event_target_as = peace_queue_storage
+                set_global_flag = peace_queue_storage_slot_found
+            }
+            if = {
+                limit = { has_global_flag = peace_queue_storage_slot_found }
+                add_to_array = { global.peace_conf_queue_entries = event_target:peace_queue_storage }
+                set_global_flag = peace_queue_entry_saved
+            }
+            else = {
+                set_global_flag = peace_queue_overflow
+                clear_array = global.peace_conf_overflow_winners
+                clear_array = global.peace_conf_overflow_losers
+                clear_array = global.peace_conf_overflow_human_winners
+                for_each_scope_loop = {
+                    array = global.peace_capture_winners
+                    add_to_array = { global.peace_conf_overflow_winners = THIS }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_capture_losers
+                    add_to_array = { global.peace_conf_overflow_losers = THIS }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_capture_human_winners
+                    add_to_array = { global.peace_conf_overflow_human_winners = THIS }
+                }
+                set_global_flag = peace_conf_overflow_fallback_active
+                set_global_flag = peace_queue_entry_saved
+                log = "Dark Moon: primary state-slot pool is full; conflict stored in legacy overflow slot."
+            }
+        }
+    }
+    if = {
+        limit = { has_global_flag = peace_queue_entry_saved }
+        for_each_scope_loop = {
+        array = global.peace_capture_losers
+        every_subject_country = {
+            limit = { NOT = { is_in_array = { global.peace_capture_losers = THIS } } }
+            add_to_array = { global.peace_capture_losers = THIS }
+        }
+    }
+    white_peace_captured_conflict = yes
+    }
+    clr_global_flag = peace_pair_not_queued
+    clr_global_flag = peace_queue_storage_slot_found
+    clr_global_flag = peace_queue_country_slot_found
+    clr_global_flag = peace_queue_entry_saved
+    clear_array = global.peace_capture_winners
+    clear_array = global.peace_capture_losers
+    clear_array = global.peace_capture_human_winners
+}
+white_peace_captured_conflict = {
+    for_each_scope_loop = {
+        array = global.peace_capture_winners
+        save_event_target_as = peace_pair_winner
+        for_each_scope_loop = {
+            array = global.peace_capture_losers
+            event_target:peace_pair_winner = { white_peace = PREV }
+        }
+    }
+}
+update_peace_reparation_preview = {
+    clr_country_flag = dme_temp_filled_rep_states
+    if = {
+        limit = { check_variable = { my_selected_states^num = 0 } }
+        save_event_target_as = dme_rep_preview_owner
+        every_state = {
+            limit = {
+                has_state_flag = peace_original_loser_state
+                NOT = { has_state_flag = peace_perm_demil }
+                OWNER = {
+                    has_country_flag = puppeted_in_this_conf
+                    is_subject_of = event_target:dme_rep_preview_owner
+                }
+            }
+            event_target:dme_rep_preview_owner = { add_to_array = { my_selected_states = PREV } }
+        }
+        if = { limit = { check_variable = { my_selected_states^num > 0 } } set_country_flag = dme_temp_filled_rep_states }
+    }
+    save_event_target_as = peace_reparation_preview_player
+    set_variable = { peace_reparations_cic_total = 0 }
+    set_variable = { peace_reparations_mic_total = 0 }
+    for_each_scope_loop = {
+        array = my_selected_states
+        if = {
+            limit = {
+                has_state_flag = peace_original_loser_state
+                NOT = { has_state_flag = peace_perm_demil }
+                OWNER = {
+                    has_country_flag = puppeted_in_this_conf
+                    is_subject_of = event_target:peace_reparation_preview_player
+                }
+            }
+            event_target:peace_reparation_preview_player = {
+                add_to_variable = { peace_reparations_cic_total = PREV.industrial_complex_level }
+                add_to_variable = { peace_reparations_mic_total = PREV.arms_factory_level }
+            }
+        }
+    }
+    set_variable = { peace_reparations_cic_amount = peace_reparations_cic_total }
+    multiply_variable = { peace_reparations_cic_amount = 0.2 }
+    round_variable = peace_reparations_cic_amount
+    if = {
+        limit = {
+            check_variable = { peace_reparations_cic_total > 0 }
+            check_variable = { peace_reparations_cic_amount < 1 }
+        }
+        set_variable = { peace_reparations_cic_amount = 1 }
+    }
+    set_variable = { peace_reparations_cic_cost = peace_reparations_cic_amount }
+    multiply_variable = { peace_reparations_cic_cost = 20 }
+    set_variable = { peace_reparations_cic_min_req = peace_reparations_cic_cost }
+    subtract_from_variable = { peace_reparations_cic_min_req = 1 }
+    set_variable = { peace_reparations_mic_amount = peace_reparations_mic_total }
+    multiply_variable = { peace_reparations_mic_amount = 0.2 }
+    round_variable = peace_reparations_mic_amount
+    if = {
+        limit = {
+            check_variable = { peace_reparations_mic_total > 0 }
+            check_variable = { peace_reparations_mic_amount < 1 }
+        }
+        set_variable = { peace_reparations_mic_amount = 1 }
+    }
+    set_variable = { peace_reparations_mic_cost = peace_reparations_mic_amount }
+    multiply_variable = { peace_reparations_mic_cost = 20 }
+        set_variable = { peace_reparations_mic_min_req = peace_reparations_mic_cost }
+    subtract_from_variable = { peace_reparations_mic_min_req = 1 }
+    if = {
+        limit = { has_country_flag = dme_temp_filled_rep_states }
+        clear_array = my_selected_states
+        clr_country_flag = dme_temp_filled_rep_states
+    }
+}
+cancel_cic_reparation_claim = {
+    if = {
+                limit = { has_country_flag = cic_reparations_claimed }
+                if = {
+                    limit = { check_variable = { peace_cic_reparation_states^num = 0 } }
+                    every_state = {
+                        limit = {
+                            has_state_flag = peace_original_loser_state
+                            OWNER = { has_country_flag = puppeted_in_this_conf is_subject_of = event_target:peace_reparation_player }
+                        }
+                        event_target:peace_reparation_player = { add_to_array = { peace_cic_reparation_states = PREV } }
+                    }
+                }
+        subtract_from_variable = { turn_spent_points = peace_reparations_cic_reserved_cost }
+        if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+    }
+    clr_country_flag = cic_reparations_claimed
+    set_variable = { peace_reparations_cic_reserved_cost = 0 }
+    clear_array = peace_cic_reparation_states
+}
+cancel_mic_reparation_claim = {
+    if = {
+                limit = { has_country_flag = mic_reparations_claimed }
+                if = {
+                    limit = { check_variable = { peace_mic_reparation_states^num = 0 } }
+                    every_state = {
+                        limit = {
+                            has_state_flag = peace_original_loser_state
+                            OWNER = { has_country_flag = puppeted_in_this_conf is_subject_of = event_target:peace_reparation_player }
+                        }
+                        event_target:peace_reparation_player = { add_to_array = { peace_mic_reparation_states = PREV } }
+                    }
+                }
+        subtract_from_variable = { turn_spent_points = peace_reparations_mic_reserved_cost }
+        if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+    }
+    clr_country_flag = mic_reparations_claimed
+    set_variable = { peace_reparations_mic_reserved_cost = 0 }
+    clear_array = peace_mic_reparation_states
+}
+cancel_peace_reparation_claims = {
+    cancel_cic_reparation_claim = yes
+    cancel_mic_reparation_claim = yes
+}
+dme_register_conference_puppet = {
+    clr_country_flag = dme_liberation_order_queued
+    clr_country_flag = dme_liberation_batch_unaffordable
+    clr_country_flag = dme_liberation_no_regions
+    clr_country_flag = dme_liberation_insufficient_points
+    set_country_flag = puppeted_in_this_conf
+    set_country_flag = ai_left_peace
+    set_country_flag = peace_turn_done
+    if = { limit = { is_in_array = { global.peace_winners = THIS } } remove_from_array = { global.peace_winners = THIS } }
+    if = { limit = { is_in_array = { global.peace_active_players = THIS } } remove_from_array = { global.peace_active_players = THIS } }
+    set_country_flag = peace_puppet_created_this_turn
+    set_variable = { peace_points = 0 }
+    set_variable = { turn_spent_points = 0 }
+    set_variable = { peace_liberation_reserved_cost = 0 }
+    set_variable = { peace_liberation_actual_cost = 0 }
+    set_variable = { peace_liberation_target_cost = 0 }
+    set_variable = { peace_liberation_batch_cost = 0 }
+    clear_array = peace_liberation_release_orders
+    clear_array = peace_liberation_puppet_orders
+    clear_array = peace_liberation_batch_targets
+    clear_array = peace_liberation_cost_targets
+    clr_country_flag = dme_liberation_batch_affordable
+    clr_country_flag = dme_liberation_order_affordable
+    set_variable = { peace_wait_days = 0 }
+    if = {
+        limit = { is_in_array = { global.peace_losers = THIS } }
+        remove_from_array = { global.peace_losers = THIS }
+    }
+    if = {
+        limit = { NOT = { is_in_array = { global.peace_winners = THIS } } }
+        if = {
+                        limit = {
+                            OR = {
+                                tag = ROOT
+                                is_subject_of = ROOT
+                                any_country = {
+                                    is_in_array = { global.peace_losers = THIS }
+                                    PREV = { has_war_with = PREV }
+                                }
+                            }
+                        }
+                        add_to_array = { global.peace_winners = THIS }
+                    }
+    }
+    if = {
+        limit = { is_ai = no }
+        clr_country_flag = ai_left_peace
+        clr_country_flag = peace_turn_done
+        if = { limit = { NOT = { is_in_array = { global.peace_active_players = THIS } } } add_to_array = { global.peace_active_players = THIS } }
+        if = { limit = { is_in_array = { global.peace_left_players = THIS } } remove_from_array = { global.peace_left_players = THIS } }
+        set_country_flag = peace_ui_open
+    }
+    else = {
+        set_country_flag = ai_left_peace
+        clr_country_flag = peace_ui_open
+    }
+    every_country = {
+        limit = { is_in_array = { global.peace_active_players = THIS } }
+        refresh_custom_peace_winners_display = yes
+    }
+}
+
+refresh_custom_peace_winners_display = {
+    clear_array = peace_winners_display
+    if = {
+        limit = {
+            NOT = { has_country_flag = peace_transfer_picker_open }
+            NOT = { has_country_flag = peace_liberate_picker_open }
+        }
+        save_event_target_as = dme_winners_view_owner
+        for_each_scope_loop = {
+            array = global.peace_winners
+            if = {
+                limit = { exists = yes NOT = { has_country_flag = peace_kicked } }
+                event_target:dme_winners_view_owner = {
+                    if = {
+                        limit = { NOT = { is_in_array = { peace_winners_display = PREV } } }
+                        add_to_array = { peace_winners_display = PREV }
+                    }
+                }
+            }
+        }
+    }
+}
+
+dme_cleanup_empty_conference_puppet = {
+    every_country = {
+        limit = {
+            has_country_flag = puppeted_in_this_conf
+            NOT = { any_owned_state = { always = yes } }
+        }
+        remove_custom_peace_country_claims = yes
+        if = { limit = { is_in_array = { global.peace_winners = THIS } } remove_from_array = { global.peace_winners = THIS } }
+        if = { limit = { is_in_array = { global.peace_active_players = THIS } } remove_from_array = { global.peace_active_players = THIS } }
+        if = { limit = { is_in_array = { global.peace_left_players = THIS } } remove_from_array = { global.peace_left_players = THIS } }
+        clr_country_flag = peace_ui_open
+        clr_country_flag = puppeted_in_this_conf
+        clr_country_flag = liberated_in_this_conf
+        clr_country_flag = peace_puppet_created_this_turn
+        clr_country_flag = ai_left_peace
+        set_variable = { peace_points = 0 }
+        set_variable = { turn_spent_points = 0 }
+        every_country = {
+            limit = { is_in_array = { global.peace_active_players = THIS } }
+            refresh_custom_peace_winners_display = yes
+        }
+    }
+}
+dme_remove_released_state_from_peace = {
+    every_country = {
+        if = {
+            limit = { is_in_array = { PREV.state_claimants = THIS } }
+            subtract_from_variable = { turn_spent_points = PREV.state_exact_cost }
+            if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+        }
+        if = { limit = { is_in_array = { my_selected_states = PREV } } remove_from_array = { my_selected_states = PREV } }
+        if = { limit = { is_in_array = { my_filtered_states = PREV } } remove_from_array = { my_filtered_states = PREV } }
+        if = { limit = { is_in_array = { my_disputed_states = PREV } } remove_from_array = { my_disputed_states = PREV } }
+        if = {
+            limit = {
+                OR = {
+                    is_in_array = { peace_cic_reparation_states = PREV }
+                    is_in_array = { peace_mic_reparation_states = PREV }
+                }
+            }
+            cancel_peace_reparation_claims = yes
+        }
+    }
+    clr_state_flag = available_in_peace_conf
+    clr_state_flag = selected_in_peace_conf
+    clr_state_flag = state_is_contested
+    clr_state_flag = peace_defense_pending
+    clr_state_flag = peace_owner_returned_this_turn
+    if = {
+        limit = { OWNER = { NOT = { has_country_flag = puppeted_in_this_conf } } }
+        clr_state_flag = peace_original_loser_state
+    }
+    clear_array = state_claimants
+    clear_array = state_annex_claimants
+    clear_array = state_puppet_claimants
+    clear_array = state_demil_claimants
+    clear_array = state_transfer_claimants
+    clear_array = state_transfer_target
+    clear_array = state_defenders
+    set_variable = { state_claim_type = 0 }
+    if = {
+        limit = { is_in_array = { global.peace_available_states = THIS } }
+        remove_from_array = { global.peace_available_states = THIS }
+    }
+}
+refresh_custom_peace_selected_state_flags = {
+    every_state = {
+        clr_state_flag = selected_in_peace_conf
+    }
+    every_country = {
+        for_each_scope_loop = {
+            array = my_selected_states
+            set_state_flag = selected_in_peace_conf
+        }
+    }
+}
+remove_custom_peace_country_claims = {
+    save_event_target_as = peace_claim_cleanup_country
+    set_variable = { turn_spent_points = 0 }
+    clear_array = my_selected_states
+    clear_array = my_disputed_states
+    clear_array = peace_transfer_target
+    clear_array = peace_transfer_targets
+    clear_array = peace_liberatable_countries
+    clear_array = peace_liberate_targets_selected
+    clear_array = peace_liberation_release_orders
+    clear_array = peace_liberation_puppet_orders
+    clear_array = peace_liberation_batch_targets
+    clear_array = peace_liberation_cost_targets
+    clear_array = peace_liberation_preview_states
+        clear_array = peace_liberation_preview_selected_states
+        clear_array = peace_liberation_order_states
+        clear_array = peace_liberation_batch_states
+    clear_array = peace_liberation_saved_filtered_states
+    set_variable = { peace_liberation_preview_total_cost = 0 }
+    set_variable = { peace_liberation_reserved_cost = 0 }
+    set_variable = { peace_liberation_actual_cost = 0 }
+    set_variable = { peace_liberation_target_cost = 0 }
+    set_variable = { peace_liberation_batch_cost = 0 }
+    clr_country_flag = dme_liberation_batch_affordable
+    clr_country_flag = dme_liberation_order_affordable
+    clr_country_flag = dme_liberation_order_queued
+    clr_country_flag = dme_liberation_batch_unaffordable
+    clr_country_flag = dme_liberation_no_regions
+    clr_country_flag = dme_liberation_insufficient_points
+    clr_country_flag = peace_liberate_picker_open
+    clr_country_flag = peace_action_transfer_selected
+    clr_country_flag = peace_transfer_picker_open
+    clr_country_flag = peace_transfer_target_selected
+    clr_country_flag = peace_action_annex_selected
+    clr_country_flag = peace_action_puppet_selected
+    clr_country_flag = peace_action_demil_selected
+    clr_country_flag = cic_reparations_claimed
+    clr_country_flag = mic_reparations_claimed
+    clr_country_flag = peace_puppet_selection_active
+    clear_array = peace_cic_reparation_states
+    clear_array = peace_mic_reparation_states
+    set_variable = { peace_reparations_cic_reserved_cost = 0 }
+    set_variable = { peace_reparations_mic_reserved_cost = 0 }
+    clr_country_flag = peace_puppet_created_this_turn
+    if = { limit = { is_in_array = { global.peace_dd_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { global.peace_dd_claimants = event_target:peace_claim_cleanup_country } }
+    if = { limit = { is_in_array = { global.peace_sub_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { global.peace_sub_claimants = event_target:peace_claim_cleanup_country } }
+    if = { limit = { is_in_array = { global.peace_bb_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { global.peace_bb_claimants = event_target:peace_claim_cleanup_country } }
+    if = { limit = { is_in_array = { global.peace_cv_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { global.peace_cv_claimants = event_target:peace_claim_cleanup_country } }
+    every_state = {
+        if = { limit = { is_in_array = { state_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { state_claimants = event_target:peace_claim_cleanup_country } }
+        if = { limit = { is_in_array = { state_annex_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { state_annex_claimants = event_target:peace_claim_cleanup_country } }
+        if = { limit = { is_in_array = { state_puppet_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { state_puppet_claimants = event_target:peace_claim_cleanup_country } }
+        if = { limit = { is_in_array = { state_demil_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { state_demil_claimants = event_target:peace_claim_cleanup_country } }
+        if = { limit = { is_in_array = { state_transfer_claimants = event_target:peace_claim_cleanup_country } } remove_from_array = { state_transfer_claimants = event_target:peace_claim_cleanup_country } }
+        if = { limit = { is_in_array = { state_defenders = event_target:peace_claim_cleanup_country } } remove_from_array = { state_defenders = event_target:peace_claim_cleanup_country } }
+        if = {
+            limit = { check_variable = { state_claimants^num = 0 } }
+            set_variable = { state_claim_type = 0 }
+            clear_array = state_annex_claimants
+            clear_array = state_puppet_claimants
+            clear_array = state_demil_claimants
+            clear_array = state_transfer_claimants
+            clear_array = state_transfer_target
+            clr_state_flag = peace_defense_pending
+            clr_state_flag = peace_owner_returned_this_turn
+            clr_state_flag = state_is_contested
+        }
+    }
+    refresh_custom_peace_selected_state_flags = yes
+}
+assign_custom_peace_host = {
+    every_country = {
+        limit = { has_country_flag = peace_is_host }
+        clr_country_flag = peace_is_host
+    }
+    random_country = {
+        limit = {
+            is_in_array = { global.peace_active_players = THIS }
+            is_ai = no
+        }
+        set_country_flag = peace_is_host
+        save_global_event_target_as = peace_winner_leader
+    }
+    if = {
+        limit = { NOT = { any_country = { has_country_flag = peace_is_host } } }
+        random_country = {
+            limit = { is_in_array = { global.peace_winners = THIS } }
+            set_country_flag = peace_is_host
+            save_global_event_target_as = peace_winner_leader
+        }
+    }
+}
+refresh_custom_peace_winners_display = {
+    clear_array = peace_winners_display
+    if = {
+        limit = {
+            NOT = { has_country_flag = peace_transfer_picker_open }
+            NOT = { has_country_flag = peace_liberate_picker_open }
+        }
+        save_event_target_as = dme_winners_view_owner
+        for_each_scope_loop = {
+            array = global.peace_winners
+            if = {
+                limit = {
+                    exists = yes
+                    NOT = { has_country_flag = peace_kicked }
+                }
+                event_target:dme_winners_view_owner = {
+                    if = {
+                        limit = { NOT = { is_in_array = { peace_winners_display = PREV } } }
+                        add_to_array = { peace_winners_display = PREV }
+                    }
+                }
+            }
+        }
+    }
+}
+start_custom_peace_conference_effect = {
+    event_target:main_loser = { save_global_event_target_as = peace_loser_leader }
+    set_global_flag = custom_peace_active
+    clr_global_flag = peace_conference_kick_used
+    set_variable = { global.peace_turn_number = 1 }
+    set_variable = { global.peace_bonus_turns_left = 4 }
+    set_variable = { global.peace_empty_days = 0 }
+    set_global_flag = peace_initializing
+    clr_global_flag = peace_dd_taken
+    clr_global_flag = peace_sub_taken
+    clr_global_flag = peace_bb_taken
+    clr_global_flag = peace_cv_taken
+    clr_global_flag = peace_ideology_changed
+    clr_global_flag = peace_liberations_done
+    clear_array = global.peace_dd_claimants
+    clear_array = global.peace_sub_claimants
+    clear_array = global.peace_bb_claimants
+    clear_array = global.peace_cv_claimants
+    set_variable = { global.peace_dd_count = 0 }
+    set_variable = { global.peace_sub_count = 0 }
+    set_variable = { global.peace_bb_count = 0 }
+    set_variable = { global.peace_cv_count = 0 }
+    clear_array = global.peace_winners
+    clear_array = global.peace_active_players
+    clear_array = global.peace_losers
+    clear_array = global.peace_left_players
+    clear_array = global.peace_available_states
+    set_variable = { global.peace_winners_casualties_k = 0 }
+    set_variable = { global.peace_losers_casualties_k = 0 }
+    set_variable = { global.peace_wtot_val = 0 }
+    set_variable = { global.peace_wtot_tier = 1 }
+    set_variable = { global.peace_ltot_val = 0 }
+    set_variable = { global.peace_ltot_tier = 1 }
+    set_variable = { global.peace_w0_val = 0 }
+    set_variable = { global.peace_w0_tier = 1 }
+    set_variable = { global.peace_w1_val = 0 }
+    set_variable = { global.peace_w1_tier = 1 }
+    set_variable = { global.peace_w2_val = 0 }
+    set_variable = { global.peace_w2_tier = 1 }
+    set_variable = { global.peace_w3_val = 0 }
+    set_variable = { global.peace_w3_tier = 1 }
+    set_variable = { global.peace_l0_val = 0 }
+    set_variable = { global.peace_l0_tier = 1 }
+    set_variable = { global.peace_l1_val = 0 }
+    set_variable = { global.peace_l1_tier = 1 }
+    set_variable = { global.peace_l2_val = 0 }
+    set_variable = { global.peace_l2_tier = 1 }
+    set_variable = { global.peace_l3_val = 0 }
+    set_variable = { global.peace_l3_tier = 1 }
+    set_variable = { global.peace_total_land_cost = 0 }
+    set_variable = { global.peace_total_contrib = 0 }
+    every_state = {
+        clr_state_flag = available_in_peace_conf
+        clr_state_flag = state_is_contested
+        clr_state_flag = peace_perm_demil
+        clr_state_flag = peace_defense_pending
+        clr_state_flag = peace_owner_returned_this_turn
+        clr_state_flag = selected_in_peace_conf
+        clr_state_flag = peace_original_loser_state
+        clr_state_flag = dme_liberation_price_locked
+        clear_array = state_claimants
+        clear_array = state_annex_claimants
+        clear_array = state_puppet_claimants
+        clear_array = state_demil_claimants
+        clear_array = state_transfer_claimants
+            clear_array = state_transfer_target
+        clear_array = state_defenders
+        set_variable = { state_claim_type = 0 }
+        set_variable = { state_peace_defense_round = 0 }
+        set_variable = { state_exact_cost = 15 }
+    }
+    every_country = {
+        clr_country_flag = dme_conference_split_puppet
+        clr_country_flag = liberated_in_this_conf
+        clr_country_flag = puppeted_in_this_conf
+        clr_country_flag = liberated_in_this_conf
+        clr_country_flag = puppet_army_reduced
+        clr_country_flag = cic_reparations_claimed
+        clr_country_flag = mic_reparations_claimed
+        clr_country_flag = cic_reparations_taken
+        clr_country_flag = mic_reparations_taken
+        clr_country_flag = peace_puppet_selection_active
+        clear_array = peace_cic_reparation_states
+        clear_array = peace_mic_reparation_states
+        set_variable = { peace_reparations_cic_total = 0 }
+        set_variable = { peace_reparations_mic_total = 0 }
+        set_variable = { peace_reparations_cic_amount = 0 }
+        set_variable = { peace_reparations_mic_amount = 0 }
+        set_variable = { peace_reparations_cic_cost = 0 }
+        set_variable = { peace_reparations_mic_cost = 0 }
+        set_variable = { peace_reparations_cic_min_req = 0 }
+        set_variable = { peace_reparations_mic_min_req = 0 }
+        set_variable = { peace_reparations_cic_reserved_cost = 0 }
+        set_variable = { peace_reparations_mic_reserved_cost = 0 }
+        set_variable = { peace_reparations_cic_remaining = 0 }
+        set_variable = { peace_reparations_mic_remaining = 0 }
+        set_variable = { peace_reparations_cic_actual = 0 }
+        set_variable = { peace_reparations_mic_actual = 0 }
+        clr_country_flag = peace_turn_done
+        clr_country_flag = peace_points_transfer_picker_open
+        clr_country_flag = peace_points_transfer_applied
+        clear_array = peace_points_transfer_target
+        set_variable = { peace_points_transfer_amount = 0 }
+        set_variable = { peace_points_transfer_max = 0 }
+        set_variable = { peace_points_transfer_mode = 0 }
+        clr_country_flag = peace_ui_open
+        clr_country_flag = peace_tab_navy
+        clr_country_flag = peace_tab_puppets
+        clr_country_flag = peace_drawer_navy
+        clr_country_flag = peace_drawer_reparations
+        clr_country_flag = peace_action_ideology_selected
+        clr_country_flag = peace_afk_skipped
+        clr_country_flag = ai_left_peace
+        clr_country_flag = peace_ai_takeover
+        clr_country_flag = peace_kicked
+        clr_country_flag = peace_disconnected_from_conf
+        clr_country_flag = peace_recall_requested
+        clr_country_flag = peace_recall_expired
+        clr_country_flag = peace_left_human
+        clr_country_flag = peace_action_annex_selected
+        clr_country_flag = peace_action_puppet_selected
+        clr_country_flag = peace_action_demil_selected
+        clr_country_flag = peace_action_transfer_selected
+        clr_country_flag = peace_transfer_picker_open
+        clr_country_flag = peace_liberate_picker_open
+        clr_country_flag = peace_transfer_target_selected
+        clr_country_flag = peace_hide_my_claims
+        clear_array = my_disputed_states
+        clr_country_flag = peace_temp_release_target
+        clr_country_flag = peace_select_all_check
+        clr_country_flag = peace_puppet_created_this_turn
+        clr_country_flag = peace_filter_all_selected
+        clr_country_flag = peace_filter_eur_selected
+        clr_country_flag = peace_filter_asia_selected
+        clr_country_flag = peace_filter_afr_selected
+        clr_country_flag = peace_filter_amer_selected
+        set_country_flag = peace_filter_all_selected
+        set_variable = { peace_select_all_budget = 0 }
+        set_variable = { peace_recall_days = 0 }
+        set_variable = { peace_wait_days = 0 }
+        clear_array = my_selected_states
+        clear_array = my_filtered_states
+        clear_array = peace_transfer_target
+        clear_array = peace_winners_display
+        clear_array = peace_transfer_targets
+        clear_array = peace_liberatable_countries
+        clear_array = peace_liberate_targets_selected
+        clear_array = peace_liberation_release_orders
+        clear_array = peace_liberation_puppet_orders
+        clear_array = peace_liberation_batch_targets
+        clear_array = peace_liberation_cost_targets
+        clear_array = peace_liberation_preview_states
+        clear_array = peace_liberation_preview_selected_states
+        clear_array = peace_liberation_order_states
+        clear_array = peace_liberation_batch_states
+        clear_array = peace_liberation_saved_filtered_states
+        set_variable = { peace_liberation_preview_total_cost = 0 }
+        set_variable = { peace_liberation_reserved_cost = 0 }
+        set_variable = { peace_liberation_actual_cost = 0 }
+        set_variable = { peace_liberation_target_cost = 0 }
+        set_variable = { peace_liberation_batch_cost = 0 }
+        clr_country_flag = dme_liberation_batch_affordable
+        clr_country_flag = dme_liberation_order_affordable
+        clr_country_flag = peace_liberate_picker_open
+        set_variable = { turn_spent_points = 0 }
+        set_variable = { peace_free_points = 0 }
+        set_variable = { country_war_contrib = 0 }
+    }
+    for_each_scope_loop = {
+        array = global.peace_capture_losers
+        add_to_array = { global.peace_losers = THIS }
+        count_loser_navy_classes = yes
+        set_temp_variable = { current_loser_cas = casualties_k }
+        add_to_variable = { global.peace_losers_casualties_k = current_loser_cas }
+        set_variable = { global.tmp_in_k = current_loser_cas }
+        format_cas_k_to_global = yes
+        if = {
+            limit = { check_variable = { global.peace_losers^num = 1 } }
+            set_variable = { global.peace_l0_val = global.tmp_out_val }
+            set_variable = { global.peace_l0_tier = global.tmp_out_tier }
+        }
+        else_if = {
+            limit = { check_variable = { global.peace_losers^num = 2 } }
+            set_variable = { global.peace_l1_val = global.tmp_out_val }
+            set_variable = { global.peace_l1_tier = global.tmp_out_tier }
+        }
+        else_if = {
+            limit = { check_variable = { global.peace_losers^num = 3 } }
+            set_variable = { global.peace_l2_val = global.tmp_out_val }
+            set_variable = { global.peace_l2_tier = global.tmp_out_tier }
+        }
+        else_if = {
+            limit = { check_variable = { global.peace_losers^num = 4 } }
+            set_variable = { global.peace_l3_val = global.tmp_out_val }
+            set_variable = { global.peace_l3_tier = global.tmp_out_tier }
+        }
+        every_owned_state = {
+            set_state_flag = peace_original_loser_state
+            set_state_flag = available_in_peace_conf
+            init_peace_state_exact_cost = yes
+            add_to_variable = { global.peace_total_land_cost = state_exact_cost }
+            if = { limit = { NOT = { is_in_array = { global.peace_available_states = THIS } } } add_to_array = { global.peace_available_states = THIS } }
+        }
+        every_controlled_state = {
+            limit = { NOT = { has_state_flag = peace_original_loser_state } }
+            set_state_flag = peace_original_loser_state
+            set_state_flag = available_in_peace_conf
+            init_peace_state_exact_cost = yes
+            add_to_variable = { global.peace_total_land_cost = state_exact_cost }
+            if = { limit = { NOT = { is_in_array = { global.peace_available_states = THIS } } } add_to_array = { global.peace_available_states = THIS } }
+        }
+    }
+    set_variable = { global.tmp_in_k = global.peace_losers_casualties_k }
+    format_cas_k_to_global = yes
+    set_variable = { global.peace_ltot_val = global.tmp_out_val }
+    set_variable = { global.peace_ltot_tier = global.tmp_out_tier }
+    init_navy_class_prices = yes
+    set_variable = { global.peace_total_pool = global.peace_total_land_cost }
+    multiply_variable = { global.peace_total_pool = 2.7 }
+    round_variable = global.peace_total_pool
+    if = {
+        limit = { check_variable = { global.peace_total_pool < 300 } }
+        set_variable = { global.peace_total_pool = 300 }
+    }
+    for_each_scope_loop = {
+        array = global.peace_capture_winners
+        if = {
+                        limit = {
+                            OR = {
+                                tag = ROOT
+                                is_subject_of = ROOT
+                                any_country = {
+                                    is_in_array = { global.peace_losers = THIS }
+                                    PREV = { has_war_with = PREV }
+                                }
+                            }
+                        }
+                        add_to_array = { global.peace_winners = THIS }
+                    }
+        if = {
+            limit = { is_ai = no }
+            add_to_array = { global.peace_active_players = THIS }
+            clr_country_flag = peace_left_human
+        }
+        else_if = {
+            limit = { is_in_array = { global.peace_capture_human_winners = THIS } }
+            set_country_flag = peace_disconnected_from_conf
+            set_country_flag = peace_left_human
+            set_country_flag = peace_ai_takeover
+            clr_country_flag = ai_left_peace
+            add_to_array = { global.peace_left_players = THIS }
+        }
+        set_temp_variable = { current_winner_cas = casualties_k }
+        add_to_variable = { global.peace_winners_casualties_k = current_winner_cas }
+        set_variable = { global.tmp_in_k = current_winner_cas }
+        format_cas_k_to_global = yes
+        if = {
+            limit = { check_variable = { global.peace_winners^num = 1 } }
+            set_variable = { global.peace_w0_val = global.tmp_out_val }
+            set_variable = { global.peace_w0_tier = global.tmp_out_tier }
+        }
+        else_if = {
+            limit = { check_variable = { global.peace_winners^num = 2 } }
+            set_variable = { global.peace_w1_val = global.tmp_out_val }
+            set_variable = { global.peace_w1_tier = global.tmp_out_tier }
+        }
+        else_if = {
+            limit = { check_variable = { global.peace_winners^num = 3 } }
+            set_variable = { global.peace_w2_val = global.tmp_out_val }
+            set_variable = { global.peace_w2_tier = global.tmp_out_tier }
+        }
+        else_if = {
+            limit = { check_variable = { global.peace_winners^num = 4 } }
+            set_variable = { global.peace_w3_val = global.tmp_out_val }
+            set_variable = { global.peace_w3_tier = global.tmp_out_tier }
+        }
+        calc_country_contrib_weight = yes
+        add_to_variable = { global.peace_total_contrib = country_war_contrib }
+    }
+    event_target:main_winner = {
+        add_to_variable = { country_war_contrib = 200 }
+        add_to_variable = { global.peace_total_contrib = 200 }
+    }
+    set_variable = { global.tmp_in_k = global.peace_winners_casualties_k }
+    format_cas_k_to_global = yes
+    set_variable = { global.peace_wtot_val = global.tmp_out_val }
+    set_variable = { global.peace_wtot_tier = global.tmp_out_tier }
+    every_country = {
+        limit = { is_in_array = { global.peace_winners = THIS } }
+        distribute_proportional_peace_points = yes
+        clear_array = my_filtered_states
+        for_each_scope_loop = {
+            array = global.peace_available_states
+            add_to_array = { PREV.my_filtered_states = THIS }
+        }
+        update_turn_bonus_preview = yes
+        refresh_custom_peace_winners_display = yes
+    }
+    assign_custom_peace_host = yes
+    if = {
+        limit = { NOT = { any_country = { has_country_flag = peace_daily_runner } } }
+        random_country = {
+            limit = { has_country_flag = peace_is_host }
+            set_country_flag = peace_daily_runner
+        }
+        if = {
+            limit = { NOT = { any_country = { has_country_flag = peace_daily_runner } } }
+            random_country = {
+                limit = { is_in_array = { global.peace_winners = THIS } }
+                set_country_flag = peace_daily_runner
+            }
+        }
+    }
+    every_country = {
+        limit = { is_ai = no }
+        if = {
+            limit = { is_in_array = { global.peace_active_players = THIS } }
+            set_country_flag = peace_ui_open
+            every_country = {
+            limit = { is_in_array = { global.peace_winners = THIS } }
+            set_variable = { peace_conf_war_casualties_k = 0 }
+            save_event_target_as = dme_cas_winner
+            every_country = {
+                limit = { is_in_array = { global.peace_losers = THIS } }
+                set_temp_variable = { dme_cas_from_loser = casualties_inflicted_by@event_target:dme_cas_winner }
+                divide_temp_variable = { dme_cas_from_loser = 1000 }
+                event_target:dme_cas_winner = { add_to_variable = { peace_conf_war_casualties_k = dme_cas_from_loser } }
+            }
+            round_variable = peace_conf_war_casualties_k
+        }
+        country_event = { id = custom_peace_evt.1 }
+        }
+        else_if = {
+            limit = { is_in_array = { global.peace_losers = THIS } }
+            country_event = { id = custom_peace_evt.2 }
+        }
+        else = {
+            country_event = { id = custom_peace_evt.3 }
+        }
+    }
+    for_each_scope_loop = {
+        array = global.peace_capture_losers
+        every_subject_country = {
+            limit = { NOT = { is_in_array = { global.peace_capture_losers = THIS } } }
+            add_to_array = { global.peace_capture_losers = THIS }
+        }
+    }
+    white_peace_captured_conflict = yes
+    clear_array = global.peace_capture_winners
+    clear_array = global.peace_capture_losers
+    clear_array = global.peace_capture_human_winners
+    clr_global_flag = peace_initializing
+}
+start_next_custom_peace_queue_entry = {
+    clr_global_flag = peace_queue_item_found
+    clr_global_flag = dme_loaded_overflow_fallback
+    clr_global_flag = dme_loaded_post_overflow_entry
+    for_each_scope_loop = {
+        array = global.peace_conf_queue_entries
+        if = {
+            limit = { NOT = { has_global_flag = peace_queue_item_found } }
+            save_event_target_as = peace_next_storage
+            set_global_flag = peace_queue_item_found
+        }
+    }
+    if = {
+        limit = { has_global_flag = peace_queue_item_found }
+        remove_from_array = { global.peace_conf_queue_entries = event_target:peace_next_storage }
+        clear_array = global.peace_capture_winners
+        clear_array = global.peace_capture_losers
+        clear_array = global.peace_capture_human_winners
+        event_target:peace_next_storage = {
+            for_each_scope_loop = {
+                array = peace_queue_winners
+                add_to_array = { global.peace_capture_winners = THIS }
+            }
+            for_each_scope_loop = {
+                array = peace_queue_losers
+                add_to_array = { global.peace_capture_losers = THIS }
+            }
+            for_each_scope_loop = {
+                array = peace_queue_human_winners
+                add_to_array = { global.peace_capture_human_winners = THIS }
+            }
+            clear_array = peace_queue_winners
+            clear_array = peace_queue_losers
+            clear_array = peace_queue_human_winners
+            clr_state_flag = peace_queue_storage_used
+        }
+    }
+    if = {
+        limit = {
+            NOT = { has_global_flag = peace_queue_item_found }
+            has_global_flag = peace_conf_overflow_fallback_active
+        }
+        clear_array = global.peace_capture_winners
+        clear_array = global.peace_capture_losers
+        clear_array = global.peace_capture_human_winners
+        for_each_scope_loop = {
+            array = global.peace_conf_overflow_winners
+            add_to_array = { global.peace_capture_winners = THIS }
+        }
+        for_each_scope_loop = {
+            array = global.peace_conf_overflow_losers
+            add_to_array = { global.peace_capture_losers = THIS }
+        }
+        for_each_scope_loop = {
+            array = global.peace_conf_overflow_human_winners
+            add_to_array = { global.peace_capture_human_winners = THIS }
+        }
+        clear_array = global.peace_conf_overflow_winners
+        clear_array = global.peace_conf_overflow_losers
+        clear_array = global.peace_conf_overflow_human_winners
+        clr_global_flag = peace_conf_overflow_fallback_active
+        set_global_flag = peace_queue_item_found
+        set_global_flag = dme_loaded_overflow_fallback
+    }
+    if = {
+        limit = { NOT = { has_global_flag = peace_queue_item_found } }
+        for_each_scope_loop = {
+            array = global.peace_conf_queue_entries_after_overflow
+            if = {
+                limit = { NOT = { has_global_flag = peace_queue_item_found } }
+                save_event_target_as = peace_next_storage
+                set_global_flag = peace_queue_item_found
+            }
+        }
+        if = {
+            limit = { has_global_flag = peace_queue_item_found }
+            remove_from_array = { global.peace_conf_queue_entries_after_overflow = event_target:peace_next_storage }
+            clear_array = global.peace_capture_winners
+            clear_array = global.peace_capture_losers
+            clear_array = global.peace_capture_human_winners
+            event_target:peace_next_storage = {
+                for_each_scope_loop = {
+                    array = peace_queue_winners
+                    add_to_array = { global.peace_capture_winners = THIS }
+                }
+                for_each_scope_loop = {
+                    array = peace_queue_losers
+                    add_to_array = { global.peace_capture_losers = THIS }
+                }
+                for_each_scope_loop = {
+                    array = peace_queue_human_winners
+                    add_to_array = { global.peace_capture_human_winners = THIS }
+                }
+                clear_array = peace_queue_winners
+                clear_array = peace_queue_losers
+                clear_array = peace_queue_human_winners
+                clr_country_flag = peace_queue_country_storage_used
+            }
+            set_global_flag = dme_loaded_post_overflow_entry
+        }
+    }
+    if = {
+        limit = { has_global_flag = peace_queue_item_found }
+        random_country = {
+            limit = { is_in_array = { global.peace_capture_human_winners = THIS } }
+            save_event_target_as = main_winner
+        }
+        random_country = {
+            limit = { is_in_array = { global.peace_capture_losers = THIS } }
+            save_event_target_as = main_loser
+        }
+        event_target:main_loser = { save_global_event_target_as = peace_loser_leader }
+        event_target:main_winner = {
+            save_global_event_target_as = peace_winner_anchor
+            start_custom_peace_conference_effect = yes
+        }
+        event_target:main_loser = { save_global_event_target_as = peace_loser_anchor }
+    }
+    clr_global_flag = peace_queue_item_found
+    clr_global_flag = dme_loaded_overflow_fallback
+    clr_global_flag = dme_loaded_post_overflow_entry
+}
+save_custom_peace_filtered_states_for_liberation = {
+    clear_array = peace_liberation_saved_filtered_states
+    for_each_scope_loop = {
+        array = my_filtered_states
+        add_to_array = { peace_liberation_saved_filtered_states = THIS }
+    }
+    clear_array = my_filtered_states
+}
+restore_custom_peace_filtered_states_after_liberation = {
+    if = {
+        limit = { check_variable = { peace_liberation_saved_filtered_states^num > 0 } }
+        clear_array = my_filtered_states
+        for_each_scope_loop = {
+            array = peace_liberation_saved_filtered_states
+            add_to_array = { my_filtered_states = THIS }
+        }
+        clear_array = peace_liberation_saved_filtered_states
+    }
+}
+auto_select_custom_peace_liberation_target_states = {
+    save_event_target_as = dme_liberation_preview_player
+    for_each_scope_loop = {
+        array = peace_liberate_targets_selected
+        if = {
+            limit = { exists = no }
+            every_state = {
+                limit = {
+                    has_state_flag = peace_original_loser_state
+                    has_state_flag = available_in_peace_conf
+                    NOT = { has_state_flag = peace_perm_demil }
+                    NOT = { has_state_flag = selected_in_peace_conf }
+                    NOT = { has_state_flag = state_is_contested }
+                    NOT = { has_state_flag = peace_defense_pending }
+                    check_variable = { state_claimants^num = 0 }
+                    check_variable = { state_defenders^num = 0 }
+                    is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                    OR = {
+                        OWNER = { is_in_array = { global.peace_losers = THIS } }
+                        AND = {
+                            CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                            NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                        }
+                    }
+                }
+                event_target:dme_liberation_preview_player = {
+                    if = {
+                        limit = { NOT = { is_in_array = { peace_liberation_preview_selected_states = PREV } } }
+                        add_to_array = { peace_liberation_preview_selected_states = PREV }
+                    }
+                }
+            }
+        }
+    }
+}
+refresh_custom_peace_liberation_preview = {
+    save_event_target_as = dme_liberation_preview_player
+    clear_array = peace_liberation_preview_states
+    set_variable = { peace_liberation_preview_total_cost = 0 }
+    every_state = { clr_state_flag = dme_liberation_preview_counted }
+    for_each_scope_loop = {
+        array = peace_liberate_targets_selected
+        if = {
+            limit = { exists = no }
+            every_state = {
+                limit = {
+                    has_state_flag = peace_original_loser_state
+                    has_state_flag = available_in_peace_conf
+                    NOT = { has_state_flag = peace_perm_demil }
+                    NOT = { has_state_flag = selected_in_peace_conf }
+                    NOT = { has_state_flag = state_is_contested }
+                    NOT = { has_state_flag = peace_defense_pending }
+                    NOT = { has_state_flag = dme_liberation_preview_counted }
+                    check_variable = { state_claimants^num = 0 }
+                    check_variable = { state_defenders^num = 0 }
+                    is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                    OR = {
+                        OWNER = { is_in_array = { global.peace_losers = THIS } }
+                        AND = {
+                            CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                            NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                        }
+                    }
+                }
+                set_state_flag = dme_liberation_preview_counted
+                event_target:dme_liberation_preview_player = {
+                    add_to_array = { peace_liberation_preview_states = PREV }
+                }
+            }
+        }
+    }
+    for_each_scope_loop = {
+        array = peace_liberation_preview_states
+        if = {
+            limit = { is_in_array = { event_target:dme_liberation_preview_player.peace_liberation_preview_selected_states = THIS } }
+            event_target:dme_liberation_preview_player = {
+                add_to_variable = { peace_liberation_preview_total_cost = PREV.state_exact_cost }
+            }
+        }
+    }
+    every_state = { clr_state_flag = dme_liberation_preview_counted }
+}
+prepare_custom_peace_liberation_batch = {
+    save_event_target_as = dme_liberation_order_player
+    clear_array = peace_liberation_batch_targets
+    clear_array = peace_liberation_cost_targets
+    set_variable = { peace_liberation_batch_cost = 0 }
+    set_variable = { peace_liberation_target_cost = 0 }
+    clr_country_flag = dme_liberation_batch_unaffordable
+    clr_country_flag = dme_liberation_no_regions
+    clr_country_flag = dme_liberation_insufficient_points
+    every_state = { clr_state_flag = dme_liberation_cost_counted }
+    clear_array = peace_liberation_batch_states
+    for_each_scope_loop = {
+        array = peace_liberation_order_states
+        event_target:dme_liberation_order_player = {
+            add_to_array = { peace_liberation_batch_states = PREV }
+        }
+    }
+    for_each_scope_loop = {
+        array = peace_liberation_preview_states
+        if = {
+            limit = { is_in_array = { event_target:dme_liberation_order_player.peace_liberation_preview_selected_states = THIS } }
+            event_target:dme_liberation_order_player = {
+                if = {
+                    limit = { NOT = { is_in_array = { peace_liberation_batch_states = PREV } } }
+                    add_to_array = { peace_liberation_batch_states = PREV }
+                }
+            }
+        }
+    }
+    for_each_scope_loop = {
+        array = peace_liberation_release_orders
+        if = {
+            limit = { exists = no }
+            event_target:dme_liberation_order_player = {
+                if = {
+                    limit = { NOT = { is_in_array = { peace_liberation_cost_targets = PREV } } }
+                    add_to_array = { peace_liberation_cost_targets = PREV }
+                }
+            }
+        }
+    }
+    for_each_scope_loop = {
+        array = peace_liberation_puppet_orders
+        if = {
+            limit = { exists = no }
+            event_target:dme_liberation_order_player = {
+                if = {
+                    limit = { NOT = { is_in_array = { peace_liberation_cost_targets = PREV } } }
+                    add_to_array = { peace_liberation_cost_targets = PREV }
+                }
+            }
+        }
+    }
+    for_each_scope_loop = {
+        array = peace_liberate_targets_selected
+        if = {
+            limit = { exists = no }
+            event_target:dme_liberation_order_player = {
+                if = {
+                    limit = { NOT = { is_in_array = { peace_liberation_batch_targets = PREV } } }
+                    add_to_array = { peace_liberation_batch_targets = PREV }
+                }
+                if = {
+                    limit = { NOT = { is_in_array = { peace_liberation_cost_targets = PREV } } }
+                    add_to_array = { peace_liberation_cost_targets = PREV }
+                }
+            }
+        }
+    }
+    for_each_scope_loop = {
+        array = peace_liberation_cost_targets
+        if = {
+            limit = { exists = no }
+            event_target:dme_liberation_order_player = {
+                set_variable = { peace_liberation_target_cost = 0 }
+            }
+            every_state = {
+                limit = {
+                    has_state_flag = peace_original_loser_state
+                    has_state_flag = available_in_peace_conf
+                    NOT = { has_state_flag = peace_perm_demil }
+                    NOT = { has_state_flag = selected_in_peace_conf }
+                    NOT = { has_state_flag = state_is_contested }
+                    NOT = { has_state_flag = peace_defense_pending }
+                    NOT = { has_state_flag = dme_liberation_cost_counted }
+                    check_variable = { state_claimants^num = 0 }
+                    check_variable = { state_defenders^num = 0 }
+                    is_in_array = { event_target:dme_liberation_order_player.peace_liberation_batch_states = THIS }
+                    is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                    OR = {
+                        OWNER = { is_in_array = { global.peace_losers = THIS } }
+                        AND = {
+                            CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                            NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                        }
+                    }
+                }
+                set_state_flag = dme_liberation_cost_counted
+                event_target:dme_liberation_order_player = {
+                    add_to_variable = { peace_liberation_target_cost = PREV.state_exact_cost }
+                }
+            }
+            event_target:dme_liberation_order_player = {
+                add_to_variable = { peace_liberation_batch_cost = peace_liberation_target_cost }
+            }
+        }
+    }
+    every_state = { clr_state_flag = dme_liberation_cost_counted }
+    set_variable = { peace_liberation_free_points = peace_points }
+    subtract_from_variable = { peace_liberation_free_points = turn_spent_points }
+    add_to_variable = { peace_liberation_free_points = peace_liberation_reserved_cost }
+    clr_country_flag = dme_liberation_batch_affordable
+    clr_country_flag = dme_liberation_batch_unaffordable
+    clr_country_flag = dme_liberation_no_regions
+    clr_country_flag = dme_liberation_insufficient_points
+    if = {
+        limit = {
+            OR = {
+                check_variable = { peace_liberation_batch_targets^num = 0 }
+                check_variable = { peace_liberation_batch_cost = 0 }
+            }
+        }
+        set_country_flag = dme_liberation_no_regions
+        set_country_flag = dme_liberation_batch_unaffordable
+    }
+    else_if = {
+        limit = {
+            check_variable = { peace_liberation_batch_cost > peace_liberation_free_points }
+        }
+        set_country_flag = dme_liberation_insufficient_points
+        set_country_flag = dme_liberation_batch_unaffordable
+    }
+    else = {
+        set_country_flag = dme_liberation_batch_affordable
+        for_each_scope_loop = {
+            array = peace_liberation_cost_targets
+            if = {
+                limit = { exists = no }
+                every_state = {
+                    limit = {
+                        has_state_flag = peace_original_loser_state
+                        has_state_flag = available_in_peace_conf
+                        NOT = { has_state_flag = peace_perm_demil }
+                        NOT = { has_state_flag = selected_in_peace_conf }
+                        NOT = { has_state_flag = state_is_contested }
+                        NOT = { has_state_flag = peace_defense_pending }
+                        check_variable = { state_claimants^num = 0 }
+                        check_variable = { state_defenders^num = 0 }
+                        is_in_array = { event_target:dme_liberation_order_player.peace_liberation_batch_states = THIS }
+                        is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                        OR = {
+                            OWNER = { is_in_array = { global.peace_losers = THIS } }
+                            AND = {
+                                CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                                NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                            }
+                        }
+                    }
+                    set_state_flag = dme_liberation_price_locked
+                }
+            }
+        }
+    }
+}
+commit_custom_peace_liberation_release_orders = {
+    save_event_target_as = dme_liberation_order_player
+    if = {
+        limit = { has_country_flag = dme_liberation_batch_affordable }
+        clear_array = peace_liberation_order_states
+        for_each_scope_loop = {
+            array = peace_liberation_batch_states
+            event_target:dme_liberation_order_player = {
+                add_to_array = { peace_liberation_order_states = PREV }
+            }
+        }
+        for_each_scope_loop = {
+            array = peace_liberation_batch_targets
+            if = {
+                limit = { exists = no }
+                event_target:dme_liberation_order_player = {
+                    if = {
+                        limit = { NOT = { is_in_array = { peace_liberation_release_orders = PREV } } }
+                        add_to_array = { peace_liberation_release_orders = PREV }
+                    }
+                    if = {
+                        limit = { is_in_array = { peace_liberation_puppet_orders = PREV } }
+                        remove_from_array = { peace_liberation_puppet_orders = PREV }
+                    }
+                    log = "DME LIBERATION TRACE: release target stored on initiator scope."
+                }
+            }
+        }
+        if = {
+            limit = { check_variable = { peace_liberation_batch_cost > peace_liberation_reserved_cost } }
+            set_temp_variable = { dme_liberation_reserve_delta = peace_liberation_batch_cost }
+            subtract_from_temp_variable = { dme_liberation_reserve_delta = peace_liberation_reserved_cost }
+            add_to_variable = { turn_spent_points = dme_liberation_reserve_delta }
+        }
+        else_if = {
+            limit = { check_variable = { peace_liberation_batch_cost < peace_liberation_reserved_cost } }
+            set_temp_variable = { dme_liberation_reserve_delta = peace_liberation_reserved_cost }
+            subtract_from_temp_variable = { dme_liberation_reserve_delta = peace_liberation_batch_cost }
+            subtract_from_variable = { turn_spent_points = dme_liberation_reserve_delta }
+            if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+        }
+        set_variable = { peace_liberation_reserved_cost = peace_liberation_batch_cost }
+    }
+}
+commit_custom_peace_liberation_puppet_orders = {
+    save_event_target_as = dme_liberation_order_player
+    if = {
+        limit = { has_country_flag = dme_liberation_batch_affordable }
+        clear_array = peace_liberation_order_states
+        for_each_scope_loop = {
+            array = peace_liberation_batch_states
+            event_target:dme_liberation_order_player = {
+                add_to_array = { peace_liberation_order_states = PREV }
+            }
+        }
+        for_each_scope_loop = {
+            array = peace_liberation_batch_targets
+            if = {
+                limit = { exists = no }
+                event_target:dme_liberation_order_player = {
+                    if = {
+                        limit = { NOT = { is_in_array = { peace_liberation_puppet_orders = PREV } } }
+                        add_to_array = { peace_liberation_puppet_orders = PREV }
+                    }
+                    if = {
+                        limit = { is_in_array = { peace_liberation_release_orders = PREV } }
+                        remove_from_array = { peace_liberation_release_orders = PREV }
+                    }
+                    log = "DME LIBERATION TRACE: puppet target stored on initiator scope."
+                }
+            }
+        }
+        if = {
+            limit = { check_variable = { peace_liberation_batch_cost > peace_liberation_reserved_cost } }
+            set_temp_variable = { dme_liberation_reserve_delta = peace_liberation_batch_cost }
+            subtract_from_temp_variable = { dme_liberation_reserve_delta = peace_liberation_reserved_cost }
+            add_to_variable = { turn_spent_points = dme_liberation_reserve_delta }
+        }
+        else_if = {
+            limit = { check_variable = { peace_liberation_batch_cost < peace_liberation_reserved_cost } }
+            set_temp_variable = { dme_liberation_reserve_delta = peace_liberation_reserved_cost }
+            subtract_from_temp_variable = { dme_liberation_reserve_delta = peace_liberation_batch_cost }
+            subtract_from_variable = { turn_spent_points = dme_liberation_reserve_delta }
+            if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+        }
+        set_variable = { peace_liberation_reserved_cost = peace_liberation_batch_cost }
+    }
+}
+dme_resolve_one_custom_peace_liberation_target = {
+    if = {
+        limit = { exists = no }
+        log = "DME LIBERATION TRACE: queued target scope visited."
+        every_state = { clr_state_flag = dme_liberation_state_this_action }
+        event_target:peace_liberation_initiator = {
+            set_variable = { peace_liberation_target_cost = 0 }
+            clr_country_flag = dme_liberation_order_affordable
+        }
+        every_state = {
+            limit = {
+                has_state_flag = peace_original_loser_state
+                has_state_flag = available_in_peace_conf
+                NOT = { has_state_flag = peace_perm_demil }
+                NOT = { has_state_flag = selected_in_peace_conf }
+                NOT = { has_state_flag = state_is_contested }
+                NOT = { has_state_flag = peace_defense_pending }
+                check_variable = { state_claimants^num = 0 }
+                check_variable = { state_defenders^num = 0 }
+                is_in_array = { event_target:peace_liberation_initiator.peace_liberation_order_states = THIS }
+                is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                OR = {
+                    OWNER = { is_in_array = { global.peace_losers = THIS } }
+                    AND = {
+                        CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                        NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                    }
+                }
+            }
+            event_target:peace_liberation_initiator = {
+                add_to_variable = { peace_liberation_target_cost = PREV.state_exact_cost }
+            }
+        }
+        event_target:peace_liberation_initiator = {
+            set_temp_variable = { dme_liberation_remaining_reserved = peace_liberation_reserved_cost }
+            subtract_from_temp_variable = { dme_liberation_remaining_reserved = peace_liberation_actual_cost }
+            set_temp_variable = { dme_liberation_remaining_points = peace_points }
+            subtract_from_temp_variable = { dme_liberation_remaining_points = peace_liberation_actual_cost }
+            if = {
+                limit = {
+                    check_variable = { peace_liberation_target_cost > 0 }
+                    NOT = { check_variable = { peace_liberation_target_cost > dme_liberation_remaining_reserved } }
+                    NOT = { check_variable = { peace_liberation_target_cost > dme_liberation_remaining_points } }
+                }
+                set_country_flag = dme_liberation_order_affordable
+            }
+        }
+        event_target:peace_liberation_initiator = {
+            if = {
+                limit = { has_country_flag = dme_liberation_order_affordable }
+                log = "DME LIBERATION TRACE: target passed affordability check."
+            }
+            else = {
+                log = "DME LIBERATION TRACE: target failed affordability check."
+            }
+        }
+        if = {
+            limit = { event_target:peace_liberation_initiator = { has_country_flag = dme_liberation_order_affordable } }
+            if = {
+                limit = { event_target:peace_liberation_initiator = { is_in_array = { peace_liberation_puppet_orders = PREV } } }
+                every_state = {
+                    limit = {
+                        has_state_flag = peace_original_loser_state
+                        has_state_flag = available_in_peace_conf
+                        NOT = { has_state_flag = peace_perm_demil }
+                        NOT = { has_state_flag = selected_in_peace_conf }
+                        NOT = { has_state_flag = state_is_contested }
+                        NOT = { has_state_flag = peace_defense_pending }
+                        check_variable = { state_claimants^num = 0 }
+                        check_variable = { state_defenders^num = 0 }
+                        is_in_array = { event_target:peace_liberation_initiator.peace_liberation_order_states = THIS }
+                        is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                        OR = {
+                            OWNER = { is_in_array = { global.peace_losers = THIS } }
+                            AND = {
+                                CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                                NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                            }
+                        }
+                    }
+                    set_state_flag = dme_liberation_state_this_action
+                    event_target:peace_liberation_initiator = { transfer_state = PREV }
+                }
+                event_target:peace_liberation_initiator = {
+                    release_autonomy = {
+                        target = PREV
+                        autonomy_state = autonomy_puppet
+                        freedom_level = 0.0
+                        release_non_owned_controlled = no
+                    }
+                }
+                dme_register_conference_puppet = yes
+                every_owned_state = {
+                    if = {
+                        limit = { has_state_flag = dme_liberation_state_this_action }
+                        clr_state_flag = dme_liberation_state_this_action
+                        clr_state_flag = selected_in_peace_conf
+                        clr_state_flag = state_is_contested
+                        clr_state_flag = peace_defense_pending
+                        clr_state_flag = peace_owner_returned_this_turn
+                        clear_array = state_claimants
+                        clear_array = state_annex_claimants
+                        clear_array = state_puppet_claimants
+                        clear_array = state_demil_claimants
+                        clear_array = state_transfer_claimants
+                        clear_array = state_transfer_target
+                        clear_array = state_defenders
+                        set_variable = { state_claim_type = 0 }
+                        set_variable = { state_peace_defense_round = 0 }
+                        set_state_flag = available_in_peace_conf
+                        if = { limit = { NOT = { is_in_array = { global.peace_available_states = THIS } } } add_to_array = { global.peace_available_states = THIS } }
+                    }
+                    else = {
+                        if = {
+                            limit = {
+                                var:state_initial_owner = {
+                                    is_in_array = { global.peace_losers = THIS }
+                                }
+                            }
+                            var:state_initial_owner = { transfer_state = PREV }
+                            log = "DME LIBERATION TRACE: returned unselected core state to its original loser owner."
+                        }
+                        else = {
+                            event_target:peace_liberation_initiator = { transfer_state = PREV }
+                            log = "DME LIBERATION TRACE: returned unselected non-loser core state to initiator."
+                        }
+                    }
+                }
+                event_target:peace_liberation_initiator = {
+                    add_to_variable = { peace_liberation_actual_cost = peace_liberation_target_cost }
+                    clr_country_flag = dme_liberation_order_affordable
+                }
+                every_state = { clr_state_flag = dme_liberation_state_this_action }
+                log = "DME LIBERATION TRACE: puppet creation branch completed; unselected winner-owned cores returned."
+            }
+            else = {
+                every_state = {
+                    limit = {
+                        has_state_flag = peace_original_loser_state
+                        has_state_flag = available_in_peace_conf
+                        NOT = { has_state_flag = peace_perm_demil }
+                        NOT = { has_state_flag = selected_in_peace_conf }
+                        NOT = { has_state_flag = state_is_contested }
+                        NOT = { has_state_flag = peace_defense_pending }
+                        check_variable = { state_claimants^num = 0 }
+                        check_variable = { state_defenders^num = 0 }
+                        is_in_array = { event_target:peace_liberation_initiator.peace_liberation_order_states = THIS }
+                        is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                        OR = {
+                            OWNER = { is_in_array = { global.peace_losers = THIS } }
+                            AND = {
+                                CONTROLLER = { is_in_array = { global.peace_losers = THIS } }
+                                NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } }
+                            }
+                        }
+                    }
+                    set_state_flag = dme_liberation_state_this_action
+                    event_target:peace_liberation_initiator = { transfer_state = PREV }
+                }
+                event_target:peace_liberation_initiator = {
+                    release_autonomy = {
+                        target = PREV
+                        autonomy_state = autonomy_puppet
+                        freedom_level = 0.0
+                        release_non_owned_controlled = no
+                    }
+                    set_autonomy = {
+                        target = PREV
+                        autonomous_state = autonomy_free
+                        end_wars = no
+                        end_civil_wars = no
+                    }
+                }
+                every_owned_state = {
+                    if = {
+                        limit = { has_state_flag = dme_liberation_state_this_action }
+                        clr_state_flag = dme_liberation_state_this_action
+                        dme_remove_released_state_from_peace = yes
+                    }
+                    else = {
+                        event_target:peace_liberation_initiator = { transfer_state = PREV }
+                    }
+                }
+                event_target:peace_liberation_initiator = {
+                    add_to_variable = { peace_liberation_actual_cost = peace_liberation_target_cost }
+                    clr_country_flag = dme_liberation_order_affordable
+                }
+                log = "DME LIBERATION TRACE: independence branch completed."
+            }
+        }
+    }
+}
+resolve_custom_peace_liberation_orders = {
+    log = "DME LIBERATION TRACE: resolver entered."
+    every_country = {
+        set_variable = { peace_liberation_actual_cost = 0 }
+        set_variable = { peace_liberation_target_cost = 0 }
+        clr_country_flag = dme_liberation_order_affordable
+    }
+    every_country = {
+        limit = {
+            is_in_array = { global.peace_winners = THIS }
+            has_country_flag = peace_turn_done
+            NOT = { has_country_flag = peace_kicked }
+            OR = {
+                check_variable = { peace_liberation_release_orders^num > 0 }
+                check_variable = { peace_liberation_puppet_orders^num > 0 }
+            }
+        }
+        save_event_target_as = peace_liberation_initiator
+        log = "DME LIBERATION TRACE: initiator with queued liberation orders found."
+        if = { limit = { check_variable = { peace_liberation_release_orders^num > 0 } } log = "DME LIBERATION TRACE: initiator release order array is non-empty." }
+        if = { limit = { check_variable = { peace_liberation_puppet_orders^num > 0 } } log = "DME LIBERATION TRACE: initiator puppet order array is non-empty." }
+        for_each_scope_loop = {
+            array = peace_liberation_release_orders
+            dme_resolve_one_custom_peace_liberation_target = yes
+        }
+        for_each_scope_loop = {
+            array = peace_liberation_puppet_orders
+            dme_resolve_one_custom_peace_liberation_target = yes
+        }
+    }
+    every_country = {
+        if = {
+            limit = { check_variable = { peace_liberation_reserved_cost > 0 } }
+            subtract_from_variable = { peace_points = peace_liberation_actual_cost }
+            if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+            subtract_from_variable = { turn_spent_points = peace_liberation_reserved_cost }
+            if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+        }
+        set_variable = { peace_liberation_reserved_cost = 0 }
+        set_variable = { peace_liberation_actual_cost = 0 }
+        set_variable = { peace_liberation_target_cost = 0 }
+        set_variable = { peace_liberation_batch_cost = 0 }
+        clear_array = peace_liberation_release_orders
+        clear_array = peace_liberation_puppet_orders
+        clear_array = peace_liberation_batch_targets
+        clear_array = peace_liberation_cost_targets
+        clear_array = peace_liberation_order_states
+        clear_array = peace_liberation_batch_states
+        clear_array = peace_liberation_preview_selected_states
+        clr_country_flag = dme_liberation_batch_affordable
+        clr_country_flag = dme_liberation_order_affordable
+        clr_country_flag = dme_liberation_order_queued
+        clr_country_flag = dme_liberation_batch_unaffordable
+        clr_country_flag = dme_liberation_no_regions
+        clr_country_flag = dme_liberation_insufficient_points
+    }
+    every_state = { clr_state_flag = dme_liberation_price_locked }
+    update_turn_bonus_preview = yes
+    log = "DME LIBERATION TRACE: resolver completed and queued orders cleared."
+}
+finish_custom_peace_conference = {
+    every_country = {
+        limit = {
+            is_in_array = { global.peace_losers = THIS }
+            NOT = { has_country_flag = peace_keeps_demil_state }
+            NOT = { any_owned_state = { always = yes } }
+        }
+        save_event_target_as = peace_empty_loser
+        event_target:peace_winner_leader = {
+            annex_country = { target = event_target:peace_empty_loser transfer_troops = no }
+        }
+    }
+    every_country = {
+        clr_country_flag = dme_conference_split_puppet
+        clr_country_flag = liberated_in_this_conf
+        clr_country_flag = cic_reparations_claimed
+        clr_country_flag = mic_reparations_claimed
+        clr_country_flag = cic_reparations_taken
+        clr_country_flag = mic_reparations_taken
+        clr_country_flag = peace_puppet_selection_active
+        clear_array = peace_cic_reparation_states
+        clear_array = peace_mic_reparation_states
+        clr_country_flag = peace_turn_done
+        clr_country_flag = peace_points_transfer_picker_open
+        clr_country_flag = peace_points_transfer_applied
+        clear_array = peace_points_transfer_target
+        set_variable = { peace_points_transfer_amount = 0 }
+        set_variable = { peace_points_transfer_max = 0 }
+        set_variable = { peace_points_transfer_mode = 0 }
+        clr_country_flag = peace_ui_open
+        clr_country_flag = peace_tab_navy
+        clr_country_flag = peace_tab_puppets
+        clr_country_flag = peace_drawer_navy
+        clr_country_flag = peace_drawer_reparations
+        clr_country_flag = peace_action_ideology_selected
+        clr_country_flag = peace_afk_skipped
+        clr_country_flag = ai_left_peace
+        clr_country_flag = peace_ai_takeover
+        clr_country_flag = peace_disconnected_from_conf
+        clr_country_flag = peace_recall_requested
+        clr_country_flag = peace_recall_expired
+        clr_country_flag = peace_left_human
+        clr_country_flag = peace_kicked
+        clr_country_flag = peace_is_host
+        clr_country_flag = peace_keeps_demil_state
+        clr_country_flag = peace_action_annex_selected
+        clr_country_flag = peace_action_puppet_selected
+        clr_country_flag = peace_action_demil_selected
+        clr_country_flag = peace_action_transfer_selected
+        clr_country_flag = peace_transfer_picker_open
+        clr_country_flag = peace_liberate_picker_open
+        clr_country_flag = peace_transfer_target_selected
+        set_variable = { peace_recall_days = 0 }
+        clear_array = my_selected_states
+        clear_array = my_disputed_states
+        clear_array = my_filtered_states
+        clear_array = peace_transfer_target
+        clear_array = peace_transfer_targets
+        clear_array = peace_liberatable_countries
+        clear_array = peace_liberate_targets_selected
+        clear_array = peace_liberation_release_orders
+        clear_array = peace_liberation_puppet_orders
+        clear_array = peace_liberation_batch_targets
+        clear_array = peace_liberation_cost_targets
+        clear_array = peace_liberation_preview_states
+        clear_array = peace_liberation_preview_selected_states
+        clear_array = peace_liberation_order_states
+        clear_array = peace_liberation_batch_states
+        set_variable = { peace_liberation_preview_total_cost = 0 }
+        set_variable = { peace_liberation_reserved_cost = 0 }
+        set_variable = { peace_liberation_actual_cost = 0 }
+        set_variable = { peace_liberation_target_cost = 0 }
+        set_variable = { peace_liberation_batch_cost = 0 }
+        clr_country_flag = dme_liberation_batch_affordable
+        clr_country_flag = dme_liberation_order_affordable
+        clr_country_flag = peace_liberate_picker_open
+        set_variable = { turn_spent_points = 0 }
+    }
+    every_state = {
+        if = {
+            limit = { NOT = { has_state_flag = peace_perm_demil } }
+            set_demilitarized_zone = no
+        }
+        clr_state_flag = available_in_peace_conf
+        clr_state_flag = state_is_contested
+        clr_state_flag = peace_perm_demil
+        clr_state_flag = peace_defense_pending
+        clr_state_flag = peace_owner_returned_this_turn
+        clr_state_flag = selected_in_peace_conf
+        clr_state_flag = peace_original_loser_state
+        clr_state_flag = dme_liberation_price_locked
+        clear_array = state_claimants
+        clear_array = state_annex_claimants
+        clear_array = state_puppet_claimants
+        clear_array = state_demil_claimants
+        clear_array = state_transfer_claimants
+            clear_array = state_transfer_target
+        clear_array = state_defenders
+        set_variable = { state_claim_type = 0 }
+        set_variable = { state_peace_defense_round = 0 }
+    }
+    clear_array = global.peace_winners
+    clear_array = global.peace_losers
+    clear_array = global.peace_active_players
+    clear_array = global.peace_left_players
+    clear_array = global.peace_available_states
+    clear_array = global.peace_dd_claimants
+    clear_array = global.peace_sub_claimants
+    clear_array = global.peace_bb_claimants
+    clear_array = global.peace_cv_claimants
+    clear_array = global.peace_capture_winners
+    clear_array = global.peace_capture_losers
+    clear_array = global.peace_capture_human_winners
+    clr_global_flag = peace_ideology_changed
+    clr_global_flag = peace_liberations_done
+    clr_global_flag = peace_dd_taken
+    clr_global_flag = peace_sub_taken
+    clr_global_flag = peace_bb_taken
+    clr_global_flag = peace_cv_taken
+    clr_global_flag = custom_peace_active
+    set_variable = { global.peace_empty_days = 0 }
+    if = {
+        limit = {
+            OR = {
+                check_variable = { global.peace_conf_queue_entries^num > 0 }
+                check_variable = { global.peace_conf_queue_entries_after_overflow^num > 0 }
+                has_global_flag = peace_conf_overflow_fallback_active
+            }
+        }
+        start_next_custom_peace_queue_entry = yes
+    }
+    else = {
+        every_country = { clr_country_flag = peace_daily_runner }
+    }
+}
+ai_make_peace_bids = {
+    every_country = {
+        limit = {
+            is_in_array = { global.peace_winners = THIS } NOT = { is_in_array = { global.peace_active_players = THIS } }
+            OR = {
+                is_ai = yes
+                has_country_flag = peace_ai_takeover
+            }
+            NOT = { has_country_flag = ai_left_peace } NOT = { has_country_flag = peace_left_human } NOT = { has_country_flag = puppeted_in_this_conf } is_subject = no
+        }
+        save_event_target_as = current_ai_bidder
+        set_temp_variable = { ai_bids_left = 2 }
+        set_temp_variable = { ai_budget = peace_points }
+        subtract_from_temp_variable = { ai_budget = turn_spent_points }
+        every_state = {
+            limit = {
+                has_state_flag = available_in_peace_conf
+                NOT = { has_state_flag = peace_perm_demil }
+                NOT = { is_owned_by = event_target:current_ai_bidder }
+                NOT = { is_in_array = { state_claimants = event_target:current_ai_bidder } }
+                OR = { is_core_of = event_target:current_ai_bidder is_claimed_by = event_target:current_ai_bidder }
+                event_target:current_ai_bidder = {
+                    check_variable = { ai_bids_left > 0 }
+                    check_variable = { ai_budget > PREV.state_min_req }
+                }
+            }
+            add_to_array = { state_claimants = event_target:current_ai_bidder }
+            add_to_array = { state_annex_claimants = event_target:current_ai_bidder }
+            if = { limit = { check_variable = { state_claimants^num = 1 } } set_variable = { state_claim_type = 1 } }
+            event_target:current_ai_bidder = {
+                add_to_variable = { turn_spent_points = PREV.state_exact_cost }
+                subtract_from_temp_variable = { ai_budget = PREV.state_exact_cost }
+                subtract_from_temp_variable = { ai_bids_left = 1 }
+            }
+        }
+        every_state = {
+            limit = {
+                has_state_flag = available_in_peace_conf
+                NOT = { has_state_flag = peace_perm_demil }
+                NOT = { is_owned_by = event_target:current_ai_bidder }
+                NOT = { OWNER = { has_country_flag = puppeted_in_this_conf } }
+                NOT = { is_in_array = { state_claimants = event_target:current_ai_bidder } }
+                any_neighbor_state = { is_owned_by = event_target:current_ai_bidder }
+                event_target:current_ai_bidder = {
+                    check_variable = { ai_bids_left > 0 }
+                    check_variable = { ai_budget > PREV.state_min_req }
+                }
+            }
+            add_to_array = { state_claimants = event_target:current_ai_bidder }
+            add_to_array = { state_annex_claimants = event_target:current_ai_bidder }
+            if = { limit = { check_variable = { state_claimants^num = 1 } } set_variable = { state_claim_type = 1 } }
+            event_target:current_ai_bidder = {
+                add_to_variable = { turn_spent_points = PREV.state_exact_cost }
+                subtract_from_temp_variable = { ai_budget = PREV.state_exact_cost }
+                subtract_from_temp_variable = { ai_bids_left = 1 }
+            }
+        }
+        if = {
+            limit = { check_variable = { ai_bids_left = 2 } }
+            set_country_flag = ai_left_peace
+        }
+    }
+}
+dme_create_or_reuse_split_puppet_for_state_claim = {
+    save_global_event_target_as = dme_split_puppet_source_country
+    set_temp_variable = { dme_split_original_tag = event_target:dme_split_puppet_source_country }
+    set_temp_variable = { dme_split_copy_tag = event_target:claim_winner }
+    clr_global_flag = dme_split_puppet_found
+    clr_global_flag = dme_split_puppet_transfer_succeeded
+    clear_global_event_target = dme_existing_split_puppet
+    clear_global_event_target = dme_created_split_puppet
+    every_country = {
+        limit = {
+            has_country_flag = dme_conference_split_puppet
+            original_tag = event_target:dme_split_puppet_source_country
+            is_subject_of = event_target:claim_winner
+        }
+        save_global_event_target_as = dme_existing_split_puppet
+        set_global_flag = dme_split_puppet_found
+    }
+    if = {
+        limit = { has_global_flag = dme_split_puppet_found }
+        every_state = {
+            limit = {
+                is_core_of = event_target:dme_existing_split_puppet
+                NOT = { is_owned_by = event_target:dme_existing_split_puppet }
+            }
+            event_target:dme_existing_split_puppet = { remove_state_core = PREV }
+        }
+        event_target:dme_existing_split_puppet = {
+            add_state_core = global.dme_split_selected_state_id
+            transfer_state = global.dme_split_selected_state_id
+            set_country_flag = dme_conference_split_puppet
+        }
+        event_target:dme_split_selected_state = {
+            if = {
+                limit = { is_owned_by = event_target:dme_existing_split_puppet is_core_of = event_target:dme_existing_split_puppet }
+                set_global_flag = dme_split_puppet_transfer_succeeded
+            }
+        }
+        log = "DME MP FIX24: selected state added to the winner-specific split puppet."
+    }
+    else = {
+        log = "DME MP FIX24: creating a new winner-specific split puppet."
+        create_dynamic_country = {
+            original_tag = var:dme_split_original_tag
+            copy_tag = var:dme_split_copy_tag
+            reserve_dynamic_country = yes
+            save_global_event_target_as = dme_created_split_puppet
+            every_state = {
+                event_target:dme_created_split_puppet = {
+                    remove_state_core = PREV
+                }
+            }
+            add_state_core = global.dme_split_selected_state_id
+            transfer_state = global.dme_split_selected_state_id
+            set_capital = {
+                state = global.dme_split_selected_state_id
+                remember_old_capital = no
+            }
+            clr_country_flag = peace_is_host
+            clr_country_flag = peace_daily_runner
+            clr_country_flag = peace_turn_done
+            clr_country_flag = peace_kicked
+            clr_country_flag = peace_ai_takeover
+            clr_country_flag = peace_left_human
+            clr_country_flag = peace_disconnected_from_conf
+            clr_country_flag = ai_left_peace
+            clr_country_flag = peace_afk_skipped
+            clr_country_flag = peace_recall_requested
+            clr_country_flag = peace_recall_expired
+            clr_country_flag = peace_ui_open
+            clr_country_flag = peace_action_annex_selected
+            clr_country_flag = peace_action_puppet_selected
+            clr_country_flag = peace_action_demil_selected
+            clr_country_flag = peace_action_transfer_selected
+            clr_country_flag = peace_action_ideology_selected
+            clr_country_flag = peace_transfer_picker_open
+            clr_country_flag = peace_liberate_picker_open
+            clr_country_flag = peace_tab_navy
+            clr_country_flag = peace_tab_puppets
+            clr_country_flag = peace_drawer_navy
+            clr_country_flag = peace_drawer_reparations
+            clr_country_flag = peace_points_transfer_picker_open
+            clr_country_flag = peace_points_transfer_applied
+            clr_country_flag = peace_puppet_selection_active
+            clr_country_flag = peace_puppet_created_this_turn
+            clr_country_flag = peace_select_all_check
+            clr_country_flag = peace_hide_my_claims
+            clr_country_flag = peace_filter_all_selected
+            clr_country_flag = peace_filter_eur_selected
+            clr_country_flag = peace_filter_asia_selected
+            clr_country_flag = peace_filter_afr_selected
+            clr_country_flag = peace_filter_amer_selected
+            clr_country_flag = peace_temp_release_target
+            clr_country_flag = peace_transfer_target_selected
+            clr_country_flag = dme_liberation_order_queued
+            clr_country_flag = dme_liberation_batch_unaffordable
+            clr_country_flag = dme_liberation_no_regions
+            clr_country_flag = dme_liberation_insufficient_points
+            clr_country_flag = dme_liberation_batch_affordable
+            clr_country_flag = dme_liberation_order_affordable
+            clr_country_flag = dme_conference_split_puppet
+        clr_country_flag = liberated_in_this_conf
+            clear_array = my_selected_states
+            clear_array = my_filtered_states
+            clear_array = my_disputed_states
+            clear_array = peace_transfer_target
+            clear_array = peace_transfer_targets
+            clear_array = peace_liberatable_countries
+            clear_array = peace_liberate_targets_selected
+            clear_array = peace_liberation_release_orders
+            clear_array = peace_liberation_puppet_orders
+            clear_array = peace_liberation_batch_targets
+            clear_array = peace_liberation_cost_targets
+            clear_array = peace_liberation_preview_states
+            clear_array = peace_liberation_preview_selected_states
+            clear_array = peace_liberation_order_states
+            clear_array = peace_liberation_batch_states
+            clear_array = peace_cic_reparation_states
+            clear_array = peace_mic_reparation_states
+            clear_array = peace_points_transfer_target
+            set_variable = { peace_points = 0 }
+            set_variable = { peace_free_points = 0 }
+            set_variable = { next_turn_bonus = 0 }
+            set_variable = { peace_points_total = 0 }
+            set_variable = { peace_points_installment = 0 }
+            set_variable = { peace_points_final_installment = 0 }
+            set_variable = { turn_spent_points = 0 }
+            set_variable = { peace_wait_days = 0 }
+            set_variable = { peace_recall_days = 0 }
+            set_variable = { country_war_contrib = 0 }
+            set_variable = { peace_liberation_reserved_cost = 0 }
+            set_variable = { peace_liberation_actual_cost = 0 }
+            set_variable = { peace_liberation_target_cost = 0 }
+            set_variable = { peace_liberation_batch_cost = 0 }
+            set_country_flag = peace_filter_all_selected
+            set_country_flag = dme_conference_split_puppet
+            set_country_flag = puppeted_in_this_conf
+    set_country_flag = ai_left_peace
+    set_country_flag = peace_turn_done
+    if = { limit = { is_in_array = { global.peace_winners = THIS } } remove_from_array = { global.peace_winners = THIS } }
+    if = { limit = { is_in_array = { global.peace_active_players = THIS } } remove_from_array = { global.peace_active_players = THIS } }
+            set_country_flag = peace_puppet_created_this_turn
+        }
+        if = {
+            limit = {
+                event_target:dme_created_split_puppet = {
+                    exists = yes
+                    any_owned_state = { always = yes }
+                }
+                event_target:dme_split_selected_state = {
+                    is_owned_by = event_target:dme_created_split_puppet
+                    is_core_of = event_target:dme_created_split_puppet
+                }
+            }
+            event_target:claim_winner = {
+                puppet = {
+                    target = event_target:dme_created_split_puppet
+                    end_wars = no
+                    end_civil_wars = no
+                }
+            }
+            event_target:dme_created_split_puppet = {
+                reserve_dynamic_country = no
+                dme_register_conference_puppet = yes
+                clr_country_flag = peace_is_host
+                clr_country_flag = peace_daily_runner
+                clr_country_flag = peace_turn_done
+                clr_country_flag = peace_kicked
+                clr_country_flag = peace_ai_takeover
+                clr_country_flag = peace_left_human
+                clr_country_flag = peace_disconnected_from_conf
+                clr_country_flag = ai_left_peace
+                clr_country_flag = peace_afk_skipped
+                clr_country_flag = peace_recall_requested
+                clr_country_flag = peace_recall_expired
+                clr_country_flag = peace_ui_open
+                set_country_flag = dme_conference_split_puppet
+                if = {
+                    limit = { NOT = { is_in_array = { global.peace_winners = THIS } } }
+                    if = {
+                        limit = {
+                            OR = {
+                                tag = ROOT
+                                is_subject_of = ROOT
+                                any_country = {
+                                    is_in_array = { global.peace_losers = THIS }
+                                    PREV = { has_war_with = PREV }
+                                }
+                            }
+                        }
+                        add_to_array = { global.peace_winners = THIS }
+                    }
+                }
+            }
+            event_target:dme_split_puppet_source_country = {
+                if = {
+                    limit = {
+                        any_owned_state = { always = yes }
+                        capital_scope = { is_owned_by = event_target:dme_created_split_puppet }
+                    }
+                    random_owned_state = { save_global_event_target_as = dme_split_source_new_capital }
+                    set_capital = {
+                        state = event_target:dme_split_source_new_capital.id
+                        remember_old_capital = no
+                    }
+                }
+            }
+            clear_global_event_target = dme_split_source_new_capital
+            set_global_flag = dme_split_puppet_transfer_succeeded
+            log = "DME MP FIX24: split puppet created with only selected core, fresh conference flags, valid capital, and conference registration."
+        }
+        else = {
+            if = {
+                limit = { event_target:dme_created_split_puppet = { exists = yes } }
+                event_target:dme_created_split_puppet = { reserve_dynamic_country = no }
+            }
+            log = "DME MP FIX24 ERROR: split puppet failed state/core/capital validation; source state remains in conference."
+        }
+    }
+    if = {
+        limit = { has_global_flag = dme_split_puppet_transfer_succeeded }
+        event_target:dme_split_selected_state = {
+            clr_state_flag = available_in_peace_conf
+            clr_state_flag = selected_in_peace_conf
+            if = {
+                limit = { is_in_array = { global.peace_available_states = THIS } }
+                remove_from_array = { global.peace_available_states = THIS }
+            }
+        }
+        log = "DME MP FIX24: selected state retired after verified ownership transfer."
+    }
+    else = {
+        log = "DME MP FIX24 ERROR: failed transfer verification; selected state remains available."
+    }
+    clear_global_event_target = dme_existing_split_puppet
+    clear_global_event_target = dme_created_split_puppet
+    clear_global_event_target = dme_split_puppet_source_country
+    clr_global_flag = dme_split_puppet_found
+    clr_global_flag = dme_split_puppet_transfer_succeeded
+}
+apply_custom_peace_state_claim = {
+    save_global_event_target_as = dme_split_selected_state
+    set_variable = { global.dme_split_selected_state_id = id }
+    event_target:dme_split_selected_state = { set_variable = { dme_puppet_core_target_found = 0 } }
+    OWNER = { save_event_target_as = peace_state_previous_owner }
+    if = {
+        limit = { is_in_array = { state_demil_claimants = event_target:claim_winner } }
+        set_demilitarized_zone = yes
+        set_state_flag = peace_perm_demil
+        clr_state_flag = available_in_peace_conf
+        if = { limit = { is_in_array = { global.peace_available_states = THIS } } remove_from_array = { global.peace_available_states = THIS } }
+        OWNER = { set_country_flag = peace_keeps_demil_state }
+    }
+    else_if = {
+        limit = { is_in_array = { state_puppet_claimants = event_target:claim_winner } }
+        if = {
+            limit = {
+                OWNER = {
+                    is_in_array = { global.peace_losers = THIS }
+                    event_target:dme_split_selected_state = { is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } } }
+                }
+            }
+            OWNER = { dme_create_or_reuse_split_puppet_for_state_claim = yes }
+        }
+        else_if = {
+            limit = {
+                any_country = {
+                    is_in_array = { global.peace_losers = THIS }
+                    event_target:dme_split_selected_state = { is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } } }
+                }
+            }
+            set_variable = { dme_puppet_core_target_found = 0 }
+            for_each_scope_loop = {
+                array = global.peace_losers
+                if = {
+                    limit = {
+                        event_target:dme_split_selected_state = {
+                            check_variable = { dme_puppet_core_target_found = 0 }
+                            is_core_of = PREV OR = { has_state_flag = peace_original_loser_state NOT = { OWNER = { is_in_array = { global.peace_winners = THIS } } } }
+                        }
+                    }
+                    save_event_target_as = dme_puppet_core_target
+                    event_target:dme_split_selected_state = {
+                        set_variable = { dme_puppet_core_target_found = 1 }
+                    }
+                }
+            }
+            if = {
+                limit = { event_target:dme_split_selected_state = { check_variable = { dme_puppet_core_target_found = 1 } } }
+                event_target:dme_puppet_core_target = {
+                    dme_create_or_reuse_split_puppet_for_state_claim = yes
+                }
+            }
+            event_target:dme_split_selected_state = { set_variable = { dme_puppet_core_target_found = 0 } }
+        }
+        else_if = {
+            limit = {
+                OWNER = {
+                    NOT = { tag = event_target:claim_winner }
+                    NOT = { is_subject = yes }
+                    NOT = { is_in_array = { global.peace_winners = THIS } }
+                    NOT = { is_in_array = { global.peace_losers = THIS } }
+                }
+            }
+            OWNER = { dme_create_or_reuse_split_puppet_for_state_claim = yes }
+        }
+        else_if = {
+            limit = {
+                OWNER = { is_in_array = { global.peace_winners = THIS } }
+            }
+            event_target:dme_split_selected_state = {
+                dme_remove_released_state_from_peace = yes
+            }
+            log = "DME PUPPET SPLIT: ignored puppet claim on a state owned by another conference winner."
+        }
+        else = {
+            event_target:claim_winner = { transfer_state = event_target:dme_split_selected_state }
+            event_target:dme_split_selected_state = {
+                clr_state_flag = available_in_peace_conf
+                if = { limit = { is_in_array = { global.peace_available_states = THIS } } remove_from_array = { global.peace_available_states = THIS } }
+            }
+        }
+    }
+    else_if = {
+        limit = { is_in_array = { state_annex_claimants = event_target:claim_winner } }
+        event_target:claim_winner = { transfer_state = event_target:dme_split_selected_state }
+        clr_state_flag = available_in_peace_conf
+        if = { limit = { is_in_array = { global.peace_available_states = THIS } } remove_from_array = { global.peace_available_states = THIS } }
+    }
+    else_if = {
+        limit = { is_in_array = { state_transfer_claimants = event_target:claim_winner } }
+        event_target:claim_winner = {
+            clr_country_flag = dme_transfer_target_found
+            for_each_scope_loop = {
+                array = peace_transfer_target
+                if = {
+                    limit = {
+                        exists = yes
+                        NOT = { has_country_flag = peace_kicked }
+                    }
+                    save_event_target_as = dme_transfer_recipient
+                    PREV = { set_country_flag = dme_transfer_target_found }
+                }
+            }
+        }
+        if = {
+            limit = { event_target:claim_winner = { has_country_flag = dme_transfer_target_found } }
+            event_target:dme_transfer_recipient = { transfer_state = event_target:dme_split_selected_state }
+            clear_array = state_transfer_target
+            clr_state_flag = available_in_peace_conf
+            if = { limit = { is_in_array = { global.peace_available_states = THIS } } remove_from_array = { global.peace_available_states = THIS } }
+            log = "DME TRANSFER: state delivered to the explicitly selected recipient."
+        }
+        else = {
+            log = "DME TRANSFER ERROR: no valid selected recipient; state left available in the conference."
+            clear_array = state_transfer_target
+        }
+        event_target:claim_winner = { clr_country_flag = dme_transfer_target_found }
+    }
+    event_target:peace_state_previous_owner = { dme_cleanup_empty_conference_puppet = yes }
+    event_target:dme_split_selected_state = { set_variable = { dme_puppet_core_target_found = 0 } }
+    clear_global_event_target = dme_split_selected_state
+    set_variable = { global.dme_split_selected_state_id = 0 }
+}
+resolve_navy_class_auctions = {
+    if = {
+        limit = { check_variable = { global.peace_dd_claimants^num = 1 } }
+        if = {
+            limit = { check_variable = { global.peace_dd_count > 0 } }
+            random_country = { limit = { is_in_array = { global.peace_dd_claimants = THIS } } save_event_target_as = dd_winner }
+            event_target:dd_winner = {
+                subtract_from_variable = { peace_points = global.peace_dd_cost }
+                if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+            }
+            for_each_scope_loop = {
+                array = global.peace_losers
+                while_loop_effect = {
+                    limit = { has_navy_size = { type = screen_ship size > 0 } }
+                    transfer_ship = { type = screen_ship target = event_target:dd_winner }
+                }
+            }
+            set_global_flag = peace_dd_taken
+        for_each_scope_loop = {
+            array = global.peace_dd_claimants
+            if = {
+                limit = { NOT = { tag = event_target:navy_winner } }
+                subtract_from_variable = { turn_spent_points = global.peace_dd_cost }
+                if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+            }
+        }
+        }
+        clear_array = global.peace_dd_claimants
+    }
+    else_if = {
+        limit = { check_variable = { global.peace_dd_claimants^num > 1 } }
+        if = {
+            limit = { check_variable = { global.peace_dd_count > 0 } }
+            set_variable = { global.peace_auction_final_cost = global.peace_dd_cost }
+            multiply_variable = { global.peace_auction_final_cost = 1.25 }
+            round_variable = global.peace_auction_final_cost
+            set_variable = { global.peace_auction_min_req = global.peace_auction_final_cost }
+            subtract_from_variable = { global.peace_auction_min_req = 1 }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+            every_country = {
+                limit = {
+                    is_in_array = { global.peace_dd_claimants = THIS }
+                    check_variable = { peace_points > global.peace_auction_min_req }
+                }
+                add_to_variable = { global.peace_auction_eligible_count = 1 }
+            }
+            if = {
+                limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                random_country = {
+                    limit = {
+                        is_in_array = { global.peace_dd_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    save_event_target_as = dd_winner
+                }
+                event_target:dd_winner = {
+                    subtract_from_variable = { peace_points = global.peace_auction_final_cost }
+                    if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_losers
+                    while_loop_effect = {
+                        limit = { has_navy_size = { type = screen_ship size > 0 } }
+                        transfer_ship = { type = screen_ship target = event_target:dd_winner }
+                    }
+                }
+                set_global_flag = peace_dd_taken
+        for_each_scope_loop = {
+            array = global.peace_dd_claimants
+            if = {
+                limit = { NOT = { tag = event_target:navy_winner } }
+                subtract_from_variable = { turn_spent_points = global.peace_dd_cost }
+                if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+            }
+        }
+            }
+            else = {
+                set_variable = { global.peace_auction_min_req = global.peace_dd_cost }
+                subtract_from_variable = { global.peace_auction_min_req = 1 }
+                set_variable = { global.peace_auction_eligible_count = 0 }
+                every_country = {
+                    limit = {
+                        is_in_array = { global.peace_dd_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    add_to_variable = { global.peace_auction_eligible_count = 1 }
+                }
+                if = {
+                    limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                    random_country = {
+                        limit = {
+                            is_in_array = { global.peace_dd_claimants = THIS }
+                            check_variable = { peace_points > global.peace_auction_min_req }
+                        }
+                        save_event_target_as = dd_winner
+                    }
+                    event_target:dd_winner = {
+                        subtract_from_variable = { peace_points = global.peace_dd_cost }
+                        if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    }
+                    for_each_scope_loop = {
+                        array = global.peace_losers
+                        while_loop_effect = {
+                            limit = { has_navy_size = { type = screen_ship size > 0 } }
+                            transfer_ship = { type = screen_ship target = event_target:dd_winner }
+                        }
+                    }
+                    set_global_flag = peace_dd_taken
+        for_each_scope_loop = {
+            array = global.peace_dd_claimants
+            if = {
+                limit = { NOT = { tag = event_target:navy_winner } }
+                subtract_from_variable = { turn_spent_points = global.peace_dd_cost }
+                if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+            }
+        }
+                }
+            }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+        }
+        clear_array = global.peace_dd_claimants
+    }
+    if = {
+        limit = { check_variable = { global.peace_sub_claimants^num = 1 } }
+        if = {
+            limit = { check_variable = { global.peace_sub_count > 0 } }
+            random_country = { limit = { is_in_array = { global.peace_sub_claimants = THIS } } save_event_target_as = sub_winner }
+            event_target:sub_winner = {
+                subtract_from_variable = { peace_points = global.peace_sub_cost }
+                if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+            }
+            for_each_scope_loop = {
+                array = global.peace_losers
+                while_loop_effect = {
+                    limit = { has_navy_size = { type = submarine size > 0 } }
+                    transfer_ship = { type = submarine target = event_target:sub_winner }
+                }
+            }
+            set_global_flag = peace_sub_taken
+        }
+        clear_array = global.peace_sub_claimants
+    }
+    else_if = {
+        limit = { check_variable = { global.peace_sub_claimants^num > 1 } }
+        if = {
+            limit = { check_variable = { global.peace_sub_count > 0 } }
+            set_variable = { global.peace_auction_final_cost = global.peace_sub_cost }
+            multiply_variable = { global.peace_auction_final_cost = 1.25 }
+            round_variable = global.peace_auction_final_cost
+            set_variable = { global.peace_auction_min_req = global.peace_auction_final_cost }
+            subtract_from_variable = { global.peace_auction_min_req = 1 }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+            every_country = {
+                limit = {
+                    is_in_array = { global.peace_sub_claimants = THIS }
+                    check_variable = { peace_points > global.peace_auction_min_req }
+                }
+                add_to_variable = { global.peace_auction_eligible_count = 1 }
+            }
+            if = {
+                limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                random_country = {
+                    limit = {
+                        is_in_array = { global.peace_sub_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    save_event_target_as = sub_winner
+                }
+                event_target:sub_winner = {
+                    subtract_from_variable = { peace_points = global.peace_auction_final_cost }
+                    if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_losers
+                    while_loop_effect = {
+                        limit = { has_navy_size = { type = submarine size > 0 } }
+                        transfer_ship = { type = submarine target = event_target:sub_winner }
+                    }
+                }
+                set_global_flag = peace_sub_taken
+            }
+            else = {
+                set_variable = { global.peace_auction_min_req = global.peace_sub_cost }
+                subtract_from_variable = { global.peace_auction_min_req = 1 }
+                set_variable = { global.peace_auction_eligible_count = 0 }
+                every_country = {
+                    limit = {
+                        is_in_array = { global.peace_sub_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    add_to_variable = { global.peace_auction_eligible_count = 1 }
+                }
+                if = {
+                    limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                    random_country = {
+                        limit = {
+                            is_in_array = { global.peace_sub_claimants = THIS }
+                            check_variable = { peace_points > global.peace_auction_min_req }
+                        }
+                        save_event_target_as = sub_winner
+                    }
+                    event_target:sub_winner = {
+                        subtract_from_variable = { peace_points = global.peace_sub_cost }
+                        if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    }
+                    for_each_scope_loop = {
+                        array = global.peace_losers
+                        while_loop_effect = {
+                            limit = { has_navy_size = { type = submarine size > 0 } }
+                            transfer_ship = { type = submarine target = event_target:sub_winner }
+                        }
+                    }
+                    set_global_flag = peace_sub_taken
+                }
+            }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+        }
+        clear_array = global.peace_sub_claimants
+    }
+    if = {
+        limit = { check_variable = { global.peace_bb_claimants^num = 1 } }
+        if = {
+            limit = { check_variable = { global.peace_bb_count > 0 } }
+            random_country = { limit = { is_in_array = { global.peace_bb_claimants = THIS } } save_event_target_as = bb_winner }
+            event_target:bb_winner = {
+                subtract_from_variable = { peace_points = global.peace_bb_cost }
+                if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+            }
+            for_each_scope_loop = {
+                array = global.peace_losers
+                while_loop_effect = {
+                    limit = { has_navy_size = { type = capital_ship size > 0 } }
+                    transfer_ship = { type = capital_ship target = event_target:bb_winner }
+                }
+            }
+            set_global_flag = peace_bb_taken
+        }
+        clear_array = global.peace_bb_claimants
+    }
+    else_if = {
+        limit = { check_variable = { global.peace_bb_claimants^num > 1 } }
+        if = {
+            limit = { check_variable = { global.peace_bb_count > 0 } }
+            set_variable = { global.peace_auction_final_cost = global.peace_bb_cost }
+            multiply_variable = { global.peace_auction_final_cost = 1.25 }
+            round_variable = global.peace_auction_final_cost
+            set_variable = { global.peace_auction_min_req = global.peace_auction_final_cost }
+            subtract_from_variable = { global.peace_auction_min_req = 1 }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+            every_country = {
+                limit = {
+                    is_in_array = { global.peace_bb_claimants = THIS }
+                    check_variable = { peace_points > global.peace_auction_min_req }
+                }
+                add_to_variable = { global.peace_auction_eligible_count = 1 }
+            }
+            if = {
+                limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                random_country = {
+                    limit = {
+                        is_in_array = { global.peace_bb_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    save_event_target_as = bb_winner
+                }
+                event_target:bb_winner = {
+                    subtract_from_variable = { peace_points = global.peace_auction_final_cost }
+                    if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_losers
+                    while_loop_effect = {
+                        limit = { has_navy_size = { type = capital_ship size > 0 } }
+                        transfer_ship = { type = capital_ship target = event_target:bb_winner }
+                    }
+                }
+                set_global_flag = peace_bb_taken
+            }
+            else = {
+                set_variable = { global.peace_auction_min_req = global.peace_bb_cost }
+                subtract_from_variable = { global.peace_auction_min_req = 1 }
+                set_variable = { global.peace_auction_eligible_count = 0 }
+                every_country = {
+                    limit = {
+                        is_in_array = { global.peace_bb_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    add_to_variable = { global.peace_auction_eligible_count = 1 }
+                }
+                if = {
+                    limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                    random_country = {
+                        limit = {
+                            is_in_array = { global.peace_bb_claimants = THIS }
+                            check_variable = { peace_points > global.peace_auction_min_req }
+                        }
+                        save_event_target_as = bb_winner
+                    }
+                    event_target:bb_winner = {
+                        subtract_from_variable = { peace_points = global.peace_bb_cost }
+                        if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    }
+                    for_each_scope_loop = {
+                        array = global.peace_losers
+                        while_loop_effect = {
+                            limit = { has_navy_size = { type = capital_ship size > 0 } }
+                            transfer_ship = { type = capital_ship target = event_target:bb_winner }
+                        }
+                    }
+                    set_global_flag = peace_bb_taken
+                }
+            }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+        }
+        clear_array = global.peace_bb_claimants
+    }
+    if = {
+        limit = { check_variable = { global.peace_cv_claimants^num = 1 } }
+        if = {
+            limit = { check_variable = { global.peace_cv_count > 0 } }
+            random_country = { limit = { is_in_array = { global.peace_cv_claimants = THIS } } save_event_target_as = cv_winner }
+            event_target:cv_winner = {
+                subtract_from_variable = { peace_points = global.peace_cv_cost }
+                if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+            }
+            for_each_scope_loop = {
+                array = global.peace_losers
+                while_loop_effect = {
+                    limit = { has_navy_size = { type = carrier size > 0 } }
+                    transfer_ship = { type = carrier target = event_target:cv_winner }
+                }
+            }
+            set_global_flag = peace_cv_taken
+        }
+        clear_array = global.peace_cv_claimants
+    }
+    else_if = {
+        limit = { check_variable = { global.peace_cv_claimants^num > 1 } }
+        if = {
+            limit = { check_variable = { global.peace_cv_count > 0 } }
+            set_variable = { global.peace_auction_final_cost = global.peace_cv_cost }
+            multiply_variable = { global.peace_auction_final_cost = 1.25 }
+            round_variable = global.peace_auction_final_cost
+            set_variable = { global.peace_auction_min_req = global.peace_auction_final_cost }
+            subtract_from_variable = { global.peace_auction_min_req = 1 }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+            every_country = {
+                limit = {
+                    is_in_array = { global.peace_cv_claimants = THIS }
+                    check_variable = { peace_points > global.peace_auction_min_req }
+                }
+                add_to_variable = { global.peace_auction_eligible_count = 1 }
+            }
+            if = {
+                limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                random_country = {
+                    limit = {
+                        is_in_array = { global.peace_cv_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    save_event_target_as = cv_winner
+                }
+                event_target:cv_winner = {
+                    subtract_from_variable = { peace_points = global.peace_auction_final_cost }
+                    if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                }
+                for_each_scope_loop = {
+                    array = global.peace_losers
+                    while_loop_effect = {
+                        limit = { has_navy_size = { type = carrier size > 0 } }
+                        transfer_ship = { type = carrier target = event_target:cv_winner }
+                    }
+                }
+                set_global_flag = peace_cv_taken
+            }
+            else = {
+                set_variable = { global.peace_auction_min_req = global.peace_cv_cost }
+                subtract_from_variable = { global.peace_auction_min_req = 1 }
+                set_variable = { global.peace_auction_eligible_count = 0 }
+                every_country = {
+                    limit = {
+                        is_in_array = { global.peace_cv_claimants = THIS }
+                        check_variable = { peace_points > global.peace_auction_min_req }
+                    }
+                    add_to_variable = { global.peace_auction_eligible_count = 1 }
+                }
+                if = {
+                    limit = { check_variable = { global.peace_auction_eligible_count > 0 } }
+                    random_country = {
+                        limit = {
+                            is_in_array = { global.peace_cv_claimants = THIS }
+                            check_variable = { peace_points > global.peace_auction_min_req }
+                        }
+                        save_event_target_as = cv_winner
+                    }
+                    event_target:cv_winner = {
+                        subtract_from_variable = { peace_points = global.peace_cv_cost }
+                        if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    }
+                    for_each_scope_loop = {
+                        array = global.peace_losers
+                        while_loop_effect = {
+                            limit = { has_navy_size = { type = carrier size > 0 } }
+                            transfer_ship = { type = carrier target = event_target:cv_winner }
+                        }
+                    }
+                    set_global_flag = peace_cv_taken
+                }
+            }
+            set_variable = { global.peace_auction_eligible_count = 0 }
+        }
+        clear_array = global.peace_cv_claimants
+    }
+}
+try_resolve_peace_turn = {
+    if = {
+        limit = {
+            has_global_flag = custom_peace_active
+            AND = {
+                NOT = { any_country = { is_in_array = { global.peace_winners = THIS } is_ai = no NOT = { has_country_flag = peace_turn_done } NOT = { has_country_flag = peace_ai_takeover } } }
+                NOT = {
+                    any_country = {
+                        is_in_array = { global.peace_active_players = THIS }
+                        NOT = { has_country_flag = peace_turn_done }
+                    }
+                }
+            }
+        }
+        every_country = { clr_country_flag = peace_puppet_created_this_turn }
+        ai_make_peace_bids = yes
+        every_state = {
+            limit = {
+                has_state_flag = state_is_contested
+                NOT = { has_state_flag = peace_defense_pending }
+                check_variable = { state_claimants^num = 0 }
+            }
+            clr_state_flag = state_is_contested
+        }
+        every_state = {
+            limit = { has_state_flag = available_in_peace_conf check_variable = { state_claimants^num > 0 } }
+            if = {
+                limit = { always = yes }
+                save_event_target_as = bidded_state
+                save_event_target_as = resolved_state
+                if = {
+                    limit = {
+                        NOT = { has_state_flag = peace_defense_pending }
+                        OWNER = {
+                            is_in_array = { global.peace_left_players = THIS }
+                            is_ai = yes
+                            OR = {
+                                has_country_flag = peace_disconnected_from_conf
+                                has_country_flag = peace_left_human
+                            }
+                            NOT = { has_country_flag = peace_kicked }
+                            NOT = { has_country_flag = peace_recall_expired }
+                        }
+                    }
+                    OWNER = {
+                        if = { limit = { NOT = { is_in_array = { global.peace_winners = THIS } } } if = {
+                        limit = {
+                            OR = {
+                                tag = ROOT
+                                is_subject_of = ROOT
+                                any_country = {
+                                    is_in_array = { global.peace_losers = THIS }
+                                    PREV = { has_war_with = PREV }
+                                }
+                            }
+                        }
+                        add_to_array = { global.peace_winners = THIS }
+                    } }
+                        if = {
+                            limit = { NOT = { has_country_flag = peace_recall_requested } }
+                            set_country_flag = peace_recall_requested
+                            set_variable = { peace_recall_days = 0 }
+                        }
+                        if = {
+                            limit = { NOT = { has_country_flag = peace_ai_takeover } }
+                            set_country_flag = ai_left_peace
+                        }
+                        set_country_flag = peace_disconnected_from_conf
+                        set_country_flag = peace_left_human
+                    }
+                    clr_state_flag = peace_defense_pending
+                    set_state_flag = state_is_contested
+                    set_state_flag = peace_defense_pending
+                    set_variable = { state_peace_defense_round = global.peace_turn_number }
+                    add_to_variable = { state_peace_defense_round = 1 }
+                    clear_array = state_defenders
+                }
+                else_if = {
+                    limit = {
+                        NOT = { has_state_flag = peace_defense_pending }
+                        OWNER = {
+                            is_in_array = { global.peace_left_players = THIS }
+                            is_ai = no
+                            NOT = { has_country_flag = peace_kicked }
+                        }
+                    }
+                    OWNER = {
+                        if = { limit = { is_in_array = { global.peace_left_players = THIS } } remove_from_array = { global.peace_left_players = THIS } }
+                        if = { limit = { NOT = { is_in_array = { global.peace_winners = THIS } } } if = {
+                        limit = {
+                            OR = {
+                                tag = ROOT
+                                is_subject_of = ROOT
+                                any_country = {
+                                    is_in_array = { global.peace_losers = THIS }
+                                    PREV = { has_war_with = PREV }
+                                }
+                            }
+                        }
+                        add_to_array = { global.peace_winners = THIS }
+                    } }
+                        if = { limit = { NOT = { is_in_array = { global.peace_active_players = THIS } } } add_to_array = { global.peace_active_players = THIS } }
+                        clr_country_flag = peace_turn_done
+                        clr_country_flag = peace_left_human
+                        clr_country_flag = peace_ai_takeover
+                        clr_country_flag = ai_left_peace
+                    }
+                    clr_state_flag = peace_defense_pending
+                    set_state_flag = state_is_contested
+                    set_state_flag = peace_defense_pending
+                    set_variable = { state_peace_defense_round = global.peace_turn_number }
+                    add_to_variable = { state_peace_defense_round = 1 }
+                    clear_array = state_defenders
+                }
+                else_if = {
+                    limit = {
+                        NOT = { has_state_flag = peace_defense_pending }
+                        OWNER = {
+                            is_in_array = { global.peace_winners = THIS }
+                            is_ai = no
+                            NOT = { has_country_flag = peace_kicked }
+                        }
+                    }
+                    clr_state_flag = peace_defense_pending
+                    set_state_flag = state_is_contested
+                    set_state_flag = peace_defense_pending
+                    set_variable = { state_peace_defense_round = global.peace_turn_number }
+                    add_to_variable = { state_peace_defense_round = 1 }
+                    clear_array = state_defenders
+                }
+                else_if = {
+                    limit = { is_in_array = { state_defenders = OWNER } }
+                    every_country = {
+                        limit = { is_in_array = { event_target:bidded_state.state_claimants = THIS } }
+                        subtract_from_variable = { turn_spent_points = event_target:bidded_state.state_exact_cost }
+                        if = { limit = { check_variable = { turn_spent_points < 0 } } set_variable = { turn_spent_points = 0 } }
+                    }
+                    clear_array = state_claimants
+                    clear_array = state_annex_claimants
+                    clear_array = state_puppet_claimants
+                    clear_array = state_demil_claimants
+                    clear_array = state_transfer_claimants
+            clear_array = state_transfer_target
+                    clear_array = state_defenders
+                    set_variable = { state_claim_type = 0 }
+                    clr_state_flag = peace_defense_pending
+                    clr_state_flag = peace_owner_returned_this_turn
+                    clr_state_flag = state_is_contested
+                }
+                else_if = {
+                    limit = {
+                        has_state_flag = peace_defense_pending
+                        OWNER = { is_ai = yes has_country_flag = peace_recall_requested }
+                    }
+                }
+                else_if = {
+                    limit = {
+                        has_state_flag = peace_defense_pending
+                        check_variable = { global.peace_turn_number < state_peace_defense_round }
+                    }
+                }
+                else = {
+                    every_country = {
+                        limit = { is_in_array = { event_target:bidded_state.state_claimants = THIS } }
+                        #
+                        if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    }
+                    if = {
+                        limit = { check_variable = { state_claimants^num = 1 } }
+                        save_event_target_as = resolved_state
+                        random_country = {
+                            limit = { is_in_array = { event_target:resolved_state.state_claimants = THIS } }
+                            save_event_target_as = claim_winner
+                        }
+                        apply_custom_peace_state_claim = yes
+                        clr_state_flag = state_is_contested
+                        clr_state_flag = peace_defense_pending
+                        clr_state_flag = peace_owner_returned_this_turn
+                        set_variable = { state_min_req = state_exact_cost }
+                        subtract_from_variable = { state_min_req = 1 }
+                    }
+                    else_if = {
+                        limit = { check_variable = { state_claimants^num > 1 } }
+                        save_event_target_as = contested_state
+                        set_variable = { state_min_req = state_exact_cost }
+                        subtract_from_variable = { state_min_req = 1 }
+                        set_variable = { global.peace_auction_eligible_count = 0 }
+                        every_country = {
+                            limit = {
+                                is_in_array = { event_target:contested_state.state_claimants = THIS }
+                                check_variable = { peace_points > event_target:contested_state.state_min_req }
+                            }
+                            add_to_variable = { global.peace_auction_eligible_count = 1 }
+                        }
+                        if = {
+                            limit = { check_variable = { global.peace_auction_eligible_count = 1 } }
+                            random_country = {
+                                limit = {
+                                    is_in_array = { event_target:contested_state.state_claimants = THIS }
+                                    check_variable = { peace_points > event_target:contested_state.state_min_req }
+                                }
+                                save_event_target_as = claim_winner
+                                #
+                                if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                            }
+                            event_target:contested_state = { apply_custom_peace_state_claim = yes }
+                            clr_state_flag = state_is_contested
+                            clr_state_flag = peace_defense_pending
+                            clr_state_flag = peace_owner_returned_this_turn
+                        }
+                        else_if = {
+                            limit = { check_variable = { global.peace_auction_eligible_count = 0 } }
+                            random_country = {
+                                limit = { is_in_array = { event_target:contested_state.state_claimants = THIS } }
+                                save_event_target_as = claim_winner
+                                #
+                                if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                            }
+                            event_target:contested_state = { apply_custom_peace_state_claim = yes }
+                            clr_state_flag = state_is_contested
+                            clr_state_flag = peace_defense_pending
+                            clr_state_flag = peace_owner_returned_this_turn
+                        }
+                        else = {
+                            for_each_scope_loop = {
+                                array = event_target:contested_state.state_claimants
+                                if = {
+                                    limit = {
+                                        is_ai = no
+                                        check_variable = { peace_points > event_target:contested_state.state_min_req }
+                                    }
+                                    add_to_array = { my_disputed_states = event_target:contested_state }
+                                }
+                            }
+                            set_state_flag = state_is_contested
+                        }
+                        set_variable = { global.peace_auction_eligible_count = 0 }
+                    }
+                    clear_array = state_claimants
+                    clear_array = state_annex_claimants
+                    clear_array = state_puppet_claimants
+                    clear_array = state_demil_claimants
+                    clear_array = state_transfer_claimants
+            clear_array = state_transfer_target
+                    clear_array = state_defenders
+                    clr_state_flag = peace_owner_returned_this_turn
+                    set_variable = { state_claim_type = 0 }
+                }
+            }
+        }
+        log = "DME LIBERATION TRACE: turn resolution reached liberation orders."
+        resolve_custom_peace_liberation_orders = yes
+        every_state = {
+            limit = {
+                has_state_flag = available_in_peace_conf
+                NOT = { has_state_flag = peace_perm_demil }
+                NOT = { has_state_flag = peace_defense_pending }
+                NOT = { has_state_flag = dme_liberation_price_locked }
+                check_variable = { state_claimants^num = 0 }
+            }
+            multiply_variable = { state_exact_cost = 1.25 }
+            round_variable = state_exact_cost
+            set_variable = { state_min_req = state_exact_cost }
+            subtract_from_variable = { state_min_req = 1 }
+        }
+        for_each_scope_loop = {
+            array = global.peace_active_players
+            every_state = {
+            limit = { has_state_flag = available_in_peace_conf }
+            every_country = {
+                limit = {
+                    is_in_array = { PREV.state_claimants = THIS }
+                    OR = {
+                        is_subject = yes
+                        has_country_flag = peace_kicked
+                        has_country_flag = ai_left_peace
+                        has_country_flag = puppeted_in_this_conf
+                        is_in_array = { global.peace_left_players = THIS }
+                        NOT = { is_in_array = { global.peace_winners = THIS } }
+                    }
+                }
+                remove_from_array = { PREV.state_claimants = THIS }
+                if = { limit = { is_in_array = { PREV.state_annex_claimants = THIS } } remove_from_array = { PREV.state_annex_claimants = THIS } }
+                if = { limit = { is_in_array = { PREV.state_puppet_claimants = THIS } } remove_from_array = { PREV.state_puppet_claimants = THIS } }
+                if = { limit = { is_in_array = { PREV.state_demil_claimants = THIS } } remove_from_array = { PREV.state_demil_claimants = THIS } }
+                if = { limit = { is_in_array = { PREV.state_transfer_claimants = THIS } } remove_from_array = { PREV.state_transfer_claimants = THIS } }
+            }
+            if = {
+                limit = { check_variable = { state_claimants^num < 2 } }
+                clr_state_flag = state_is_contested
+                clr_state_flag = peace_defense_pending
+            }
+        }
+        save_event_target_as = peace_reparation_player
+            if = {
+                limit = { has_country_flag = cic_reparations_claimed }
+                if = {
+                    limit = { check_variable = { peace_cic_reparation_states^num = 0 } }
+                    every_state = {
+                        limit = {
+                            has_state_flag = peace_original_loser_state
+                            OWNER = { has_country_flag = puppeted_in_this_conf is_subject_of = event_target:peace_reparation_player }
+                        }
+                        event_target:peace_reparation_player = { add_to_array = { peace_cic_reparation_states = PREV } }
+                    }
+                }
+                set_variable = { peace_reparations_cic_remaining = peace_reparations_cic_amount }
+                set_variable = { peace_reparations_cic_actual = 0 }
+                for_each_scope_loop = {
+                    array = peace_cic_reparation_states
+                    if = {
+                        limit = {
+                            OWNER = {
+                                has_country_flag = puppeted_in_this_conf
+                                is_subject_of = event_target:peace_reparation_player
+                            }
+                        }
+                        while_loop_effect = {
+                            limit = {
+                                check_variable = { event_target:peace_reparation_player.peace_reparations_cic_remaining > 0 }
+                                industrial_complex > 0
+                            }
+                            remove_building = { type = industrial_complex level = 1 }
+                            event_target:peace_reparation_player = {
+                                subtract_from_variable = { peace_reparations_cic_remaining = 1 }
+                                add_to_variable = { peace_reparations_cic_actual = 1 }
+                                add_offsite_building = { type = industrial_complex level = 1 }
+                                add_to_variable = { peace_cic_reparations_expire_amount = 1 }
+                            }
+                        }
+                    }
+                }
+                if = {
+                    limit = { check_variable = { peace_reparations_cic_actual > 0 } }
+                    set_temp_variable = { peace_reparations_actual_cost = peace_reparations_cic_actual }
+                    multiply_temp_variable = { peace_reparations_actual_cost = 20 }
+                    subtract_from_variable = { peace_points = peace_reparations_actual_cost }
+                    if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    set_country_flag = peace_cic_reparations_contract_active
+                    set_country_flag = cic_reparations_taken
+                    country_event = { id = custom_peace_evt.10 days = 1095 }
+                }
+                clr_country_flag = cic_reparations_claimed
+                set_variable = { peace_reparations_cic_reserved_cost = 0 }
+                clear_array = peace_cic_reparation_states
+            }
+            if = {
+                limit = { has_country_flag = mic_reparations_claimed }
+                if = {
+                    limit = { check_variable = { peace_mic_reparation_states^num = 0 } }
+                    every_state = {
+                        limit = {
+                            has_state_flag = peace_original_loser_state
+                            OWNER = { has_country_flag = puppeted_in_this_conf is_subject_of = event_target:peace_reparation_player }
+                        }
+                        event_target:peace_reparation_player = { add_to_array = { peace_mic_reparation_states = PREV } }
+                    }
+                }
+                set_variable = { peace_reparations_mic_remaining = peace_reparations_mic_amount }
+                set_variable = { peace_reparations_mic_actual = 0 }
+                for_each_scope_loop = {
+                    array = peace_mic_reparation_states
+                    if = {
+                        limit = {
+                            OWNER = {
+                                has_country_flag = puppeted_in_this_conf
+                                is_subject_of = event_target:peace_reparation_player
+                            }
+                        }
+                        while_loop_effect = {
+                            limit = {
+                                check_variable = { event_target:peace_reparation_player.peace_reparations_mic_remaining > 0 }
+                                arms_factory > 0
+                            }
+                            remove_building = { type = arms_factory level = 1 }
+                            event_target:peace_reparation_player = {
+                                subtract_from_variable = { peace_reparations_mic_remaining = 1 }
+                                add_to_variable = { peace_reparations_mic_actual = 1 }
+                                add_offsite_building = { type = arms_factory level = 1 }
+                                add_to_variable = { peace_mic_reparations_expire_amount = 1 }
+                            }
+                        }
+                    }
+                }
+                if = {
+                    limit = { check_variable = { peace_reparations_mic_actual > 0 } }
+                    set_temp_variable = { peace_reparations_actual_cost = peace_reparations_mic_actual }
+                    multiply_temp_variable = { peace_reparations_actual_cost = 20 }
+                    subtract_from_variable = { peace_points = peace_reparations_actual_cost }
+                    if = { limit = { check_variable = { peace_points < 0 } } set_variable = { peace_points = 0 } }
+                    set_country_flag = peace_mic_reparations_contract_active
+                    set_country_flag = mic_reparations_taken
+                    country_event = { id = custom_peace_evt.11 days = 1095 }
+                }
+                clr_country_flag = mic_reparations_claimed
+                set_variable = { peace_reparations_mic_reserved_cost = 0 }
+                clear_array = peace_mic_reparation_states
+            }
+        }
+        resolve_navy_class_auctions = yes
+        every_country = {
+            limit = {
+                is_in_array = { global.peace_winners = THIS }
+                NOT = { is_in_array = { global.peace_active_players = THIS } }
+            }
+            clear_array = peace_transfer_target
+            clear_array = peace_transfer_targets
+        clear_array = peace_liberatable_countries
+        clear_array = peace_liberate_targets_selected
+        clr_country_flag = peace_liberate_picker_open
+            clr_country_flag = peace_action_transfer_selected
+            clr_country_flag = peace_transfer_picker_open
+        clr_country_flag = peace_liberate_picker_open
+            clr_country_flag = peace_transfer_target_selected
+        }
+        if = {
+            limit = { check_variable = { global.peace_bonus_turns_left > 0 } }
+            every_country = {
+                limit = { is_in_array = { global.peace_winners = THIS } }
+                if = {
+                    limit = { check_variable = { global.peace_bonus_turns_left = 1 } }
+                    add_to_variable = { peace_points = peace_points_final_installment }
+                }
+                else = {
+                    add_to_variable = { peace_points = peace_points_installment }
+                }
+            }
+            subtract_from_variable = { global.peace_bonus_turns_left = 1 }
+        }
+        add_to_variable = { global.peace_turn_number = 1 }
+        every_state = {
+            limit = {
+                has_state_flag = peace_defense_pending
+                check_variable = { state_claimants^num = 0 }
+                check_variable = { var = state_peace_defense_round value = global.peace_turn_number compare = less_than_or_equals }
+            }
+            clear_array = state_defenders
+            clr_state_flag = peace_defense_pending
+            clr_state_flag = peace_owner_returned_this_turn
+            clr_state_flag = state_is_contested
+        }
+        every_country = {
+            limit = { is_in_array = { global.peace_winners = THIS } }
+            set_variable = { turn_spent_points = 0 }
+        }
+        for_each_scope_loop = {
+            array = global.peace_available_states
+            if = {
+                limit = {
+                    has_state_flag = peace_defense_pending
+                    check_variable = { state_claimants^num > 0 }
+                }
+                save_event_target_as = peace_pending_reservation_state
+                every_country = {
+                    limit = { is_in_array = { event_target:peace_pending_reservation_state.state_claimants = THIS } }
+                    add_to_variable = { turn_spent_points = event_target:peace_pending_reservation_state.state_exact_cost }
+                }
+            }
+        }
+        update_turn_bonus_preview = yes
+        every_country = {
+            limit = { is_in_array = { global.peace_active_players = THIS } }
+            clr_country_flag = peace_turn_done
+            set_variable = { peace_wait_days = 0 }
+            clear_array = my_selected_states
+            clear_array = my_filtered_states
+            set_variable = { peace_select_all_budget = 0 }
+            clr_country_flag = peace_filter_eur_selected
+            clr_country_flag = peace_filter_asia_selected
+            clr_country_flag = peace_filter_afr_selected
+            clr_country_flag = peace_filter_amer_selected
+            set_country_flag = peace_filter_all_selected
+            clear_array = peace_transfer_targets
+        clear_array = peace_liberatable_countries
+        clear_array = peace_liberate_targets_selected
+        clr_country_flag = peace_liberate_picker_open
+            clr_country_flag = peace_transfer_picker_open
+        clr_country_flag = peace_liberate_picker_open
+            for_each_scope_loop = {
+                array = global.peace_available_states
+                if = {
+                    limit = {
+                        NOT = { has_state_flag = peace_perm_demil }
+                        NOT = { has_state_flag = peace_defense_pending }
+                        PREV = { has_country_flag = peace_hide_my_claims }
+                        NOT = { is_in_array = { state_claimants = PREV } }
+                        NOT = { is_in_array = { state_defenders = PREV } }
+                    }
+                    add_to_array = { PREV.my_filtered_states = THIS }
+                }
+                else_if = {
+                    limit = {
+                        NOT = { has_state_flag = peace_perm_demil }
+                        NOT = { has_state_flag = peace_defense_pending }
+                        PREV = { NOT = { has_country_flag = peace_hide_my_claims } }
+                    }
+                    add_to_array = { PREV.my_filtered_states = THIS }
+                }
+            }
+        }
+        refresh_custom_peace_selected_state_flags = yes
+        if = {
+            limit = { check_variable = { global.peace_turn_number > 15 } }
+            finish_custom_peace_conference = yes
+        }
+    }
+}

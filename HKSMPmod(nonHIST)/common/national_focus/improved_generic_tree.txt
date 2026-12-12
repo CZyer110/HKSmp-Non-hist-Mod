@@ -1,4 +1,4 @@
-focus_tree = {
+﻿focus_tree = {
 	#Unique id for mod compatibility: Road to 56 (and other overhauls) define their
 	#own focus_tree with the vanilla id generic_focus, and only one definition of an
 	#id survives - which one depended on load order. With a unique id this tree
@@ -10,7 +10,7 @@ focus_tree = {
 	continuous_focus_position = { x = 50 y = 1750 }
 	reset_on_civilwar = no
 
-#Focus for Political Change
+	#Focus for Political Change
 	focus = {
 		id = RCP_political_change
 		icon = GFX_goal_generic_demand_territory
@@ -20,7 +20,7 @@ focus_tree = {
 		ai_will_do = { factor = 1.5 }
 		available_if_capitulated = yes
 		completion_reward = {
-		add_political_power = 100
+			add_political_power = 100
 		}
 	}
 
@@ -36,9 +36,8 @@ focus_tree = {
 		ai_will_do = { factor = 1 }
 		available_if_capitulated = yes
 		completion_reward = {
-			
-army_experience = 50
-add_manpower = 20000
+			army_experience = 50
+			add_manpower = 20000
 			add_doctrine_cost_reduction = {
 				name = land_doc_bonus
 				cost_reduction = 0.5
@@ -47,8 +46,8 @@ add_manpower = 20000
 			}
 		}
 	}
-	
-		#Focus for Industrial Effort
+
+	#Focus for Industrial Effort
 	focus = {
 		id = RCP_industrial_effort
 		icon = GFX_goal_generic_production
@@ -58,17 +57,15 @@ add_manpower = 20000
 		ai_will_do = { factor = 2 }
 		available_if_capitulated = yes
 		completion_reward = {
-			
-add_tech_bonus = {
-name = industrial_bonus
-bonus = 1.50
-uses = 3
-category = industry
-}
-
+			add_tech_bonus = {
+				name = industrial_bonus
+				bonus = 1.50
+				uses = 3
+				category = industry
+			}
 		}
 	}
-	
+
 	#Focus for Misc Political Actions
 	focus = {
 		id = RCP_misc_political_actions
@@ -82,14 +79,14 @@ category = industry
 			factor = 1
 		}
 		available = {
-		date > 1937.1.1
-		is_ai = no
+			date > 1937.1.1
+			is_ai = no
 		}
 		completion_reward = {
-		add_political_power = 50
+			add_political_power = 50
 		}
 	}
-		#Focus for Collectivist Ethos
+	#Focus for Collectivist Ethos
 	focus = {
 		id = RCP_collectivist_ethos
 		icon = GFX_goal_generic_national_unity
@@ -112,15 +109,15 @@ category = industry
 				}
 			}
 		}
-		mutually_exclusive = { 
-			focus = RCP_individualist_ethos 
+		mutually_exclusive = {
+			focus = RCP_individualist_ethos
 		}
 		completion_reward = {
 			add_timed_idea = { idea = collectivist_ethos_focus days = 1095 }
 		}
 	}
-	
-		#Focus for Individualist Ethos
+
+	#Focus for Individualist Ethos
 	focus = {
 		id = RCP_individualist_ethos
 		icon = GFX_focus_generic_treaty
@@ -147,7 +144,7 @@ category = industry
 		}
 	}
 
-		#Focus for Modernization of the Army
+	#Focus for Modernization of the Army
 	focus = {
 		id = RCP_modernization_of_the_army
 		icon = GFX_focus_chi_army_reform
@@ -163,110 +160,68 @@ category = industry
 			army_experience = 30
 		}
 	}
-		#Focus for Defence of the Nation
-	focus = {
-		id = RCP_defence_of_the_nation
-		icon = GFX_goal_generic_fortify_city
-		x = 9
-		y = 2
-		cost = 7
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_army_effort }
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-			OR = {
-			has_war_support > 0.55
-		has_defensive_war = yes 
-		}
-		}
-		
-		
-		completion_reward = {
-			add_ideas = rcp_def_nation
-		}
-	}
-	
-#Focus for Military Research
-	focus = {
-		id = RCP_military_research
-		icon = GFX_focus_research2
-		x = 12
-		y = 2
-		cost = 10
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_army_effort }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_research_slot = 1
-		}
-	}	
-	
-		#Focus for War Propoganda
-	focus = {
-		id = RCP_war_propoganda
-		icon = GFX_goal_generic_propaganda
-		x = 17
-		y = 2
-		cost = 5
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_army_effort }
-		completion_reward = {
-			add_war_support = 0.1
-		}
-	}
-	
-#Focus for Special Forces
+
+	#Focus for Special Forces
 	focus = {
 		id = RCP_special_forces
 		icon = GFX_goal_generic_special_forces
-		x = 20
-		y = 2
+		x = 9
+		y = 3
 		cost = 4
 		available_if_capitulated = yes
-		prerequisite = { focus = RCP_army_effort }
+		prerequisite = { focus = RCP_modernization_of_the_army }
 		completion_reward = {
-			add_ideas = special_forces
-add_tech_bonus = {
-name = special_forces_bonus
-bonus = 1.0
-uses = 1
-technology = paratroopers
-technology = paratroopers2
-technology = marines
-technology = marines2
-technology = tech_mountaineers
-technology = tech_mountaineers2
-}
-		}
-	}	
-	
-	
-
-	#Focus for A Useful Puppet
-	focus = {
-		id = RCP_a_useful_puppet
-		icon = GFX_focus_CZE_german_puppet
-		x = 22
-		y = 2
-		cost = 5
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_army_effort }
-		ai_will_do = {
-			factor = 3
-		}
-		available = {
-			is_puppet = yes
-		}
-		completion_reward = {
-			add_ideas = puppet_yes
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_specura_base_percent
+						option = base_percent_sp_10
+					}
+				}
+				add_ideas = special_forces_base_percent_sp_10
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_specura_base_percent
+						option = base_percent_sp_5
+					}
+				}
+				add_ideas = special_forces_base_percent_sp_5
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_specura_base_percent
+						option = base_percent_sp_2_5
+					}
+				}
+				add_ideas = special_forces_base_percent_sp_2_5
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_specura_base_percent
+						option = base_percent_sp_1
+					}
+				}
+				add_ideas = special_forces_base_percent_sp_1
+			}
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 1
+				technology = paratroopers
+				technology = paratroopers2
+				technology = marines
+				technology = marines2
+				technology = tech_mountaineers
+				technology = tech_mountaineers2
+			}
 		}
 	}
-	
-		#Focus for Aviation Effort
+
+	#Focus for Aviation Effort
 	focus = {
 		id = RCP_aviation_effort
 		icon = GFX_goal_generic_build_airforce
@@ -277,59 +232,59 @@ technology = tech_mountaineers2
 		prerequisite = { focus = RCP_army_effort }
 		completion_reward = {
 			air_experience = 25
-if = {
-limit = {
-capital_scope = {
-NOT = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-}
-}
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-add_building_construction = {
-type = air_base
-level = 2
-instant_build = yes
-}
-ROOT = { set_country_flag = aviation_effort_AB }
-}
-}
-if = {
-limit = {
-capital_scope = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-}
-capital_scope = {
-add_building_construction = {
-type = air_base
-level = 2
-instant_build = yes
-}
-ROOT = { set_country_flag = aviation_effort_AB }
-}
-}
+			if = {
+				limit = {
+					capital_scope = {
+						NOT = {
+							free_building_slots = {
+								building = air_base
+								size > 1
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_AB }
+				}
+			}
 			add_doctrine_cost_reduction = {
 				name = air_doc_bonus
 				cost_reduction = 0.5
 				uses = 1
 				category = air_doctrine
-			}	
+			}
 		}
 	}
-	
+
 	#Focus for Naval Effort
 	focus = {
 		id = RCP_naval_effort
@@ -341,110 +296,110 @@ ROOT = { set_country_flag = aviation_effort_AB }
 		prerequisite = { focus = RCP_army_effort }
 		available = {
 			any_state = {
-is_coastal = yes
-is_controlled_by = ROOT
-}
+				is_coastal = yes
+				is_controlled_by = ROOT
+			}
 		}
 		completion_reward = {
 			navy_experience = 30
-if = {
-limit = {
-NOT = {
-any_owned_state = {
-dockyard > 0
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-}
-any_owned_state = {
-is_coastal = yes
-}
-}
-random_owned_controlled_state = {
-limit = {
-is_coastal = yes
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = dockyard
-level = 2
-instant_build = yes
-}
-}
-set_country_flag = naval_effort_built
-}
-if = {
-limit = {
-NOT = { has_country_flag = naval_effort_built }
-any_owned_state = {
-dockyard > 0
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-}
-random_owned_controlled_state = {
-limit = {
-dockyard > 0
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = dockyard
-level = 3
-instant_build = yes
-}
-}
-set_country_flag = naval_effort_built
-}
-if = {
-limit = {
-NOT = { has_country_flag = naval_effort_built }
-NOT = {
-any_owned_state = {
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-}
-}
-random_state = {
-limit = {
-controller = { tag = ROOT }
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = dockyard
-level = 3
-instant_build = yes
-}
-}
-}
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							dockyard > 0
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+					any_owned_state = {
+						is_coastal = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 2
+					add_building_construction = {
+						type = dockyard
+						level = 2
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					any_owned_state = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = naval_effort_built }
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						controller = { tag = ROOT }
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
 		}
 	}
-	
-	
+
+
 	#Focus for Armament Effort
 	focus = {
 		id = RCP_armament_effort
@@ -453,58 +408,58 @@ instant_build = yes
 		y = 2
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_industrial_effort 
+		prerequisite = {
+			focus = RCP_industrial_effort
 		}
-		prerequisite = { 
-			focus = RCP_army_effort 
+		prerequisite = {
+			focus = RCP_army_effort
 		}
 		bypass = {
 			custom_trigger_tooltip = {
-tooltip = production_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = arms_factory
-size < 1
-include_locked = yes
-}
-}
-}
+				tooltip = production_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = arms_factory
+						size < 1
+						include_locked = yes
+					}
+				}
+			}
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
-	
+
 	#Focus for Infrastructure Effort
 	focus = {
 		id = RCP_infrastructure_effort
@@ -515,78 +470,74 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_industrial_effort }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = infrastructure_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = infrastructure
-size < 1
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = infrastructure_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = infrastructure
+						size < 1
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = infrastructure
-size > 0
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = infrastructure
-size > 0
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_building_construction = {
-type = infrastructure
-level = 1
-instant_build = yes
-}
-}
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = infrastructure
-size > 1
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = infrastructure
-size > 1
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_building_construction = {
-type = infrastructure
-level = 2
-instant_build = yes
-}
-}
-
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 0
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 1
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 1
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
-	}	
-	
+	}
+
 	#Focus for Major Power
 	focus = {
 		id = RCP_major_power
@@ -600,17 +551,15 @@ instant_build = yes
 			factor = 1
 		}
 		available = {
-			is_major = yes 
-date > 1937.1.1
+			has_country_flag = custom_status_major
+			date > 1939.1.1
 		}
 		completion_reward = {
-			
 			country_event = { days = 1 id = rcpnew.1 }
 		}
-		
 	}
-	
-		#Focus for Gain Autonomy
+
+	#Focus for Gain Autonomy
 	focus = {
 		id = RCP_gain_autonomy
 		icon = GFX_goal_continuous_increase_nu
@@ -629,7 +578,7 @@ date > 1937.1.1
 			add_ideas = rcp_autonomy
 		}
 	}
-	
+
 	#Focus for A New Leader?
 	focus = {
 		id = RCP_a_new_leader
@@ -644,45 +593,21 @@ date > 1937.1.1
 		}
 		available = {
 			AND = {
-NOT = {
-has_completed_focus = RCP_anarchism
-}
-NOT = {
-has_completed_focus = RCP_centrism_gang
-}
-
-}
+				NOT = {
+					has_completed_focus = RCP_anarchism
+				}
+				NOT = {
+					has_completed_focus = RCP_centrism_gang
+				}
+			}
 		}
 		completion_reward = {
 			retire_country_leader = yes
 			add_political_power = 25
 		}
 	}
-	
-	#Focus for The Road to War
-	focus = {
-		id = RCP_the_road_to_war
-		icon = GFX_focus_generic_strike_at_democracy1
-		x = 54
-		y = 2
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_collectivist_ethos 
-			focus = RCP_misc_political_actions 
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-			has_war_support > 0.35
-		}
-		completion_reward = {
-			add_war_support = 0.05
-		}
-	}
-	
-		#Focus for Espionage Agency Developments
+
+	#Focus for Espionage Agency Developments
 	focus = {
 		id = RCP_espionage_agency_developments
 		icon = GFX_focus_usa_build_the_pentagon
@@ -690,9 +615,9 @@ has_completed_focus = RCP_centrism_gang
 		y = 2
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_collectivist_ethos 
-			focus = RCP_individualist_ethos 
+		prerequisite = {
+			focus = RCP_collectivist_ethos
+			focus = RCP_individualist_ethos
 		}
 		ai_will_do = {
 			factor = 1
@@ -704,8 +629,8 @@ has_completed_focus = RCP_centrism_gang
 			add_political_power = 25
 		}
 	}
-	
-	
+
+
 	#Focus for Democratic Focus
 	focus = {
 		id = RCP_democratic_focus
@@ -744,10 +669,10 @@ has_completed_focus = RCP_centrism_gang
 		}
 		completion_reward = {
 			add_ideas = rcp_train_school
-every_army_leader = {
-add_planning = 1
-add_logistics = 1
-}
+			every_army_leader = {
+				add_planning = 1
+				add_logistics = 1
+			}
 		}
 	}
 
@@ -759,15 +684,15 @@ add_logistics = 1
 		y = 3
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { focus = RCP_military_research }
+		prerequisite = { focus = RCP_modernization_of_the_army }
 		completion_reward = {
 			add_tech_bonus = {
-name = infantry_artillery_bonus
-bonus = 1.0
-uses = 1
-category = infantry_weapons
-category = artillery
-}
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
 		}
 	}
 	#Focus for Doctrine Effort
@@ -778,10 +703,10 @@ category = artillery
 		y = 3
 		cost = 4
 		available_if_capitulated = yes
-		prerequisite = { focus = RCP_military_research }
+		prerequisite = { focus = RCP_modernization_of_the_army }
 		completion_reward = {
 			army_experience = 10
-add_doctrine_cost_reduction = {
+			add_doctrine_cost_reduction = {
 				name = land_doc_bonus
 				cost_reduction = 0.5
 				uses = 1
@@ -789,61 +714,7 @@ add_doctrine_cost_reduction = {
 			}
 		}
 	}
-	#Focus for Immediate Conscription
-	focus = {
-		id = RCP_immediate_conscription
-		icon = GFX_goal_generic_military_sphere
-		x = 15
-		y = 3
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_war_propoganda }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_ideas = rcp_insta_con
-		}
-	}
-	
-	#Focus for Purchasing Equipment
-	focus = {
-		id = RCP_purchasing_equipment
-		icon = GFX_focus_mex_privatisation
-		x = 19
-		y = 3
-		cost = 2
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_war_propoganda }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_timed_idea = {
-idea = rcp_buy
-days = 15
-}
-		}
-	}
-	
-	
-	#Focus for Complacent Subjects
-	focus = {
-		id = RCP_complacent_subjects
-		icon = GFX_goal_generic_political_pressure
-		x = 24
-		y = 3
-		cost = 5
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_army_effort }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_ideas = rcp_compl
-		}
-	}
-	
+
 	#Focus for Fighter Focus
 	focus = {
 		id = RCP_fighter_focus
@@ -855,26 +726,16 @@ days = 15
 		prerequisite = { focus = RCP_aviation_effort }
 		mutually_exclusive = { focus = RCP_bomber_focus }
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = fighter_bonus
-bonus = 1.0
-uses = 2
-technology = early_fighter
-technology = fighter1
-technology = fighter2
-technology = fighter3
-technology = heavy_fighter1
-technology = heavy_fighter2
-technology = heavy_fighter3
-}
-
-
+			add_tech_bonus = {
+				name = fighter_bonus
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_all_light_aircraft_and_modules  
+			}
 		}
 	}
-	
-		#Focus for Bomber Focus
+
+	#Focus for Bomber Focus
 	focus = {
 		id = RCP_bomber_focus
 		icon = GFX_goal_generic_air_bomber
@@ -885,22 +746,15 @@ technology = heavy_fighter3
 		prerequisite = { focus = RCP_aviation_effort }
 		mutually_exclusive = { focus = RCP_fighter_focus }
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = bomber_bonus
-bonus = 1.0
-uses = 2
-technology = strategic_bomber1
-technology = strategic_bomber2
-technology = strategic_bomber3
-category = tactical_bomber
-}
-
-
+			add_tech_bonus = {
+				name = bomber_bonus
+				bonus = 0.5
+				uses = 2
+				category = mio_cat_all_heavy_aircraft_and_modules  
+			}
 		}
 	}
-	
+
 	#Focus for Flexible Navy
 	focus = {
 		id = RCP_flexible_navy
@@ -936,8 +790,8 @@ category = tactical_bomber
 			}
 		}
 	}
-	
-	
+
+
 	#Focus for Large Navy
 	focus = {
 		id = RCP_large_navy
@@ -983,55 +837,51 @@ category = tactical_bomber
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_armament_effort }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = production_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = arms_factory
-size < 1
-include_locked = yes
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = production_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = arms_factory
+						size < 1
+						include_locked = yes
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
-	
+
 	#Focus for Construction Effort
 	focus = {
 		id = RCP_construction_effort
@@ -1042,52 +892,48 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_infrastructure_effort }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = construction_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size < 1
-include_locked = yes
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = construction_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = industrial_complex
+						size < 1
+						include_locked = yes
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
-
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -1104,8 +950,8 @@ instant_build = yes
 			add_ideas = dig_1
 		}
 	}
-	
-		#Focus for Industrial Superpower
+
+	#Focus for Industrial Superpower
 	focus = {
 		id = RCP_industrial_superpower
 		icon = GFX_goal_continuous_non_factory_construct
@@ -1124,71 +970,9 @@ instant_build = yes
 			swap_ideas = { remove_idea = build_good add_idea = build_good_2 }
 		}
 	}
-	
-	#Focus for The Most Loyal Subjects
-	focus = {
-		id = RCP_the_most_loyal_subjects
-		icon = GFX_goal_continuous_restrict_freedom
-		x = 45
-		y = 3
-		cost = 5
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_major_power }
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-			has_idea = rcp_compl
-		}
-		completion_reward = {
-			swap_ideas = { remove_idea = rcp_compl add_idea = rcp_comp2 }
-		}
-	}
-	
-	
-	
-	#Focus for Supreme Leader
-	focus = {
-		id = RCP_supreme_leader
-		icon = GFX_focus_spa_strengthen_the_supreme_reality_of_spain
-		x = 47
-		y = 3
-		cost = 8
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_major_power }
-		mutually_exclusive = { focus = RCP_a_true_kakistocracy }
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-			has_completed_focus = RCP_ideological_fanaticism
-			NOT = { has_completed_focus = RCP_anarchism }
-		}
-		completion_reward = { 
-			add_country_leader_trait = rcp_supreme
-		}
-	} 
-	 
-		#Focus for A True Kakistocracy
-	focus = {
-		id = RCP_a_true_kakistocracy
-		icon = GFX_focus_smiling_buddha
-		x = 50
-		y = 3
-		cost = 3
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_a_new_leader }
-		mutually_exclusive = { focus = RCP_supreme_leader }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_political_power = 500
-add_country_leader_trait = rcp_kek
-		}
-	}
-	
-		#Focus for Dismantle the Constitution
+
+
+	#Focus for Dismantle the Constitution
 	focus = {
 		id = RCP_dismantle_the_constitution
 		icon = GFX_focus_renounce_the_treaty_of_trianon
@@ -1202,16 +986,16 @@ add_country_leader_trait = rcp_kek
 		}
 		bypass = {
 			OR = {
-has_government = fascism
-has_government = communism 
-}
+				has_government = fascism
+				has_government = communism
+			}
 		}
 		completion_reward = {
-		add_political_power = 50
+			add_political_power = 50
 		}
 	}
-	
-	
+
+
 	#Focus for Expand Operative Capacity I
 	focus = {
 		id = RCP_expand_operative_capacity_i
@@ -1268,8 +1052,8 @@ has_government = communism
 			swap_ideas = { remove_idea = rcp_spy_2 add_idea = rcp_spy_3 }
 		}
 	}
-	
-		#Focus for Fund Partisans
+
+	#Focus for Fund Partisans
 	focus = {
 		id = RCP_fund_partisans
 		icon = GFX_focus_prc_infiltration
@@ -1285,7 +1069,7 @@ has_government = communism
 			add_ideas = rcp_fund_p
 		}
 	}
-	
+
 	#Focus for Expand Counter Intelligence
 	focus = {
 		id = RCP_expand_counter_intelligence
@@ -1338,7 +1122,7 @@ has_government = communism
 			add_manpower = 40000
 		}
 	}
-	
+
 	#Focus for Quality
 	focus = {
 		id = RCP_quality
@@ -1356,8 +1140,8 @@ has_government = communism
 			army_experience = 40
 		}
 	}
-	
-	
+
+
 	#Focus for Firearm Production
 	focus = {
 		id = RCP_firearm_production
@@ -1374,7 +1158,7 @@ has_government = communism
 			add_ideas = rcp_more_gun
 		}
 	}
-	
+
 	#Focus for Firearm Factories
 	focus = {
 		id = RCP_firearm_factories
@@ -1389,118 +1173,45 @@ has_government = communism
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-		}
-	}
-	
-		#Focus for Misc, Equipment Purchase
-	focus = {
-		id = RCP_misc_equipment_purchase
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 17
-		y = 4
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_purchasing_equipment }
-		ai_will_do = {
-			factor = 0.8
-		}
-		completion_reward = {
-			add_timed_idea = {
-idea = rcp_buy
-days = 210
-}
-add_equipment_to_stockpile = {
-				type = artillery_equipment
-				amount = 1000
-				producer = ROOT
-			}
-add_equipment_to_stockpile = {
-				type = support_equipment_1
-				amount = 1000
-				producer = ROOT
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
 			}
 		}
 	}
-	
-	
-	#Focus for Purchase Motorized
-	focus = {
-		id = RCP_purchase_motorized
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 19
-		y = 4
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_purchasing_equipment }
-		ai_will_do = {
-			factor = 0.8
-		}
-		completion_reward = {
-			add_timed_idea = {
-idea = rcp_buy
-days = 120
-}
-add_equipment_to_stockpile = {
-				type = motorized_equipment
-				amount = 800
-				producer = ROOT
-			}
-		}
-	}
-	
-		#Focus for Even more usefull
-	focus = {
-		id = RCP_even_more_usefull
-		icon = GFX_focus_generic_military_mission
-		x = 22
-		y = 4
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_a_useful_puppet }
-		ai_will_do = {
-			factor = 100
-		}
-		completion_reward = {
-			swap_ideas = { remove_idea = puppet_yes add_idea = puppet_yes_2 }
-		}
-	}
-	
-		#Focus for Fighter Production
+
+	#Focus for Fighter Production
 	focus = {
 		id = RCP_fighter_production
 		icon = GFX_goal_poland_goal
 		x = 25
 		y = 4
-		cost = 5
+		cost = 10
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_fighter_focus }
 		ai_will_do = {
@@ -1510,7 +1221,7 @@ add_equipment_to_stockpile = {
 			add_ideas = rcp_more_planes
 		}
 	}
-	
+
 	#Focus for Aviation Effort II
 	focus = {
 		id = RCP_aviation_effort_ii
@@ -1519,72 +1230,70 @@ add_equipment_to_stockpile = {
 		y = 4
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_bomber_focus 
-			focus = RCP_fighter_focus 
+		prerequisite = {
+			focus = RCP_bomber_focus
+			focus = RCP_fighter_focus
 		}
 		completion_reward = {
-air_experience = 30
-if = {
-limit = {
-capital_scope = {
-OR = {
-NOT = { is_controlled_by = ROOT }
-NOT = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-}
-}
-}
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-add_building_construction = {
-type = air_base
-level = 2
-instant_build = yes
-}
-ROOT = { set_country_flag = aviation_effort_2_AB }
-}
-}
-if = {
-limit = {
-capital_scope = {
-is_controlled_by = ROOT
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-}
-capital_scope = {
-add_building_construction = {
-type = air_base
-level = 2
-instant_build = yes
-}
-ROOT = { set_country_flag = aviation_effort_2_AB }
-}
-}
+			air_experience = 30
+			if = {
+				limit = {
+					capital_scope = {
+						OR = {
+							NOT = { is_controlled_by = ROOT }
+							NOT = {
+								free_building_slots = {
+									building = air_base
+									size > 1
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
 			add_doctrine_cost_reduction = {
 				name = air_doc_bonus
 				cost_reduction = 0.5
 				uses = 1
 				category = air_doctrine
-			}		
-
-
+			}
 		}
 	}
-	
-	
+
+
 	#Focus for Submarine Effort
 	focus = {
 		id = RCP_submarine_effort
@@ -1593,26 +1302,22 @@ ROOT = { set_country_flag = aviation_effort_2_AB }
 		y = 4
 		cost = 4
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_flexible_navy 
-			focus = RCP_large_navy 
+		prerequisite = {
+			focus = RCP_flexible_navy
+			focus = RCP_large_navy
 		}
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = ss_bonus
-bonus = 1.0
-ahead_reduction = 2
-uses = 1
-category = ss_tech
-}
-
-
+			add_tech_bonus = {
+				name = ss_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ss_tech
+			}
 		}
 	}
-	
-	
+
+
 	#Focus for Cruiser Effort
 	focus = {
 		id = RCP_cruiser_effort
@@ -1621,25 +1326,21 @@ category = ss_tech
 		y = 4
 		cost = 4
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_large_navy 
-			focus = RCP_flexible_navy 
+		prerequisite = {
+			focus = RCP_large_navy
+			focus = RCP_flexible_navy
 		}
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = cr_bonus
-bonus = 1.0
-ahead_reduction = 2
-uses = 1
-category = ca_tech
-}
-
-
+			add_tech_bonus = {
+				name = cr_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = ca_tech
+			}
 		}
 	}
-	
+
 	#Focus for Military Industry Focus
 	focus = {
 		id = RCP_military_industry_focus
@@ -1655,8 +1356,8 @@ category = ca_tech
 		completion_reward = {
 			add_ideas = rcp_mils
 		}
-	}	
-	
+	}
+
 	#Focus for Infrastructure Effort II
 	focus = {
 		id = RCP_infrastructure_effort_ii
@@ -1667,78 +1368,75 @@ category = ca_tech
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_construction_effort }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = infrastructure_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = infrastructure
-size < 1
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = infrastructure_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = infrastructure
+						size < 1
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = infrastructure
-size > 0
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = infrastructure
-size > 0
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_building_construction = {
-type = infrastructure
-level = 2
-instant_build = yes
-}
-}
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = infrastructure
-size > 1
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = infrastructure
-size > 1
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_building_construction = {
-type = infrastructure
-level = 2
-instant_build = yes
-}
-}
-}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 0
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 0
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = infrastructure
+						size > 1
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = infrastructure
+										size > 1
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
 	}
-	
-	
+
+
 	#Focus for Metal Excavation
 	focus = {
 		id = RCP_metal_excavation
@@ -1749,18 +1447,16 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_resource_excavation }
 		completion_reward = {
-			
-random_owned_controlled_state = {
-add_resource= { 
-type = steel
-amount = 15
-}
-}
-
+			random_owned_controlled_state = {
+				add_resource= {
+					type = steel
+					amount = 15
+				}
+			}
 		}
 	}
-	
-		#Focus for The Greatest Minds
+
+	#Focus for The Greatest Minds
 	focus = {
 		id = RCP_the_greatest_minds
 		icon = GFX_focus_research2
@@ -1779,8 +1475,8 @@ amount = 15
 			swap_ideas = { remove_idea = rcp_fund_2 add_idea = rcp_fund_max }
 		}
 	}
-	
-		#Focus for Grand Army
+
+	#Focus for Grand Army
 	focus = {
 		id = RCP_grand_army
 		icon = GFX_focus_generic_manpower
@@ -1799,8 +1495,8 @@ amount = 15
 			add_ideas = rcp_grand_army
 		}
 	}
-	
-		#Focus for Right-Wing Politics
+
+	#Focus for Right-Wing Politics
 	focus = {
 		id = RCP_rightwing_politics
 		icon = GFX_goal_support_fascism
@@ -1809,15 +1505,14 @@ amount = 15
 		cost = 4
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_dismantle_the_constitution }
-		mutually_exclusive = { 
-			focus = RCP_leftwing_politics 
-			focus = RCP_revanchism 
+		mutually_exclusive = {
+			focus = RCP_leftwing_politics
+			focus = RCP_revanchism
 		}
-#		mutually_exclusive = { 
-#			focus = RCP_ 
-#		}
+		#		mutually_exclusive = {
+		#			focus = RCP_
+		#		}
 		available = {
-
 		}
 		ai_will_do = {
 			factor = 1
@@ -1829,15 +1524,15 @@ amount = 15
 			}
 		}
 		completion_reward = {
-	add_popularity = { ideology = fascism popularity = 0.15 }
+			add_popularity = { ideology = fascism popularity = 0.15 }
 			add_timed_idea = {
-idea = nationalism
-days = 850
-}
+				idea = nationalism
+				days = 850
+			}
 		}
 	}
-	 
-		#Focus for Left-Wing Politics
+
+	#Focus for Left-Wing Politics
 	focus = {
 		id = RCP_leftwing_politics
 		icon = GFX_goal_support_communism
@@ -1846,11 +1541,11 @@ days = 850
 		cost = 4
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_dismantle_the_constitution }
-		mutually_exclusive = { 
-			focus = RCP_rightwing_politics 
+		mutually_exclusive = {
+			focus = RCP_rightwing_politics
 		}
-		mutually_exclusive = { 
-			focus = RCP_revanchism 
+		mutually_exclusive = {
+			focus = RCP_revanchism
 		}
 		available = {
 		}
@@ -1866,12 +1561,12 @@ days = 850
 		completion_reward = {
 			add_popularity = { ideology = communism popularity = 0.1 }
 			add_timed_idea = {
-idea = internationalism
-days = 1000
-}
+				idea = internationalism
+				days = 1000
+			}
 		}
 	}
-		
+
 	#Focus for Revanchism
 	focus = {
 		id = RCP_revanchism
@@ -1881,9 +1576,9 @@ days = 1000
 		cost = 4
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_dismantle_the_constitution }
-		mutually_exclusive = { 
-			focus = RCP_leftwing_politics 
-			focus = RCP_rightwing_politics 
+		mutually_exclusive = {
+			focus = RCP_leftwing_politics
+			focus = RCP_rightwing_politics
 		}
 		ai_will_do = {
 			factor = 1.25
@@ -1897,13 +1592,13 @@ days = 1000
 		completion_reward = {
 			add_popularity = { ideology = neutrality popularity = 0.1 }
 			add_timed_idea = {
-idea = unaligned
-days = 1000
-}
+				idea = unaligned
+				days = 1000
+			}
 		}
 	}
-	
-		#Focus for Partisan Defence
+
+	#Focus for Partisan Defence
 	focus = {
 		id = RCP_partisan_defence
 		icon = GFX_focus_eng_move_to_secure_the_dominions
@@ -1911,9 +1606,9 @@ days = 1000
 		y = 4
 		cost = 10
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_expand_decryption_capabilities 
-			focus = RCP_expand_counter_intelligence 
+		prerequisite = {
+			focus = RCP_expand_decryption_capabilities
+			focus = RCP_expand_counter_intelligence
 		}
 		ai_will_do = {
 			factor = 1
@@ -1922,8 +1617,8 @@ days = 1000
 			add_ideas = rcp_partisan_def
 		}
 	}
-	
-	
+
+
 	#Focus for Centrism Gang
 	focus = {
 		id = RCP_centrism_gang
@@ -1933,27 +1628,27 @@ days = 1000
 		cost = 8
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_individualist_ethos }
-		mutually_exclusive = { 
-			focus = RCP_liberalism 
+		mutually_exclusive = {
+			focus = RCP_liberalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_conservatism 
+		mutually_exclusive = {
+			focus = RCP_conservatism
 		}
 		ai_will_do = {
 			factor = 0.5
 		}
 		available = {
 			NOT = {
-has_completed_focus = RCP_democratic_focus
-}
+				has_completed_focus = RCP_democratic_focus
+			}
 		}
 		completion_reward = {
 			add_stability = 0.2
-remove_ideas = liberty_ethos_focus
+			remove_ideas = liberty_ethos_focus
 		}
 	}
-	
-		#Focus for Liberalism
+
+	#Focus for Liberalism
 	focus = {
 		id = RCP_liberalism
 		icon = GFX_goal_generic_improve_relations
@@ -1962,11 +1657,11 @@ remove_ideas = liberty_ethos_focus
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_democratic_focus }
-		mutually_exclusive = { 
-			focus = RCP_conservatism 
+		mutually_exclusive = {
+			focus = RCP_conservatism
 		}
-		mutually_exclusive = { 
-			focus = RCP_centrism_gang 
+		mutually_exclusive = {
+			focus = RCP_centrism_gang
 		}
 		ai_will_do = {
 			factor = 1
@@ -1979,13 +1674,12 @@ remove_ideas = liberty_ethos_focus
 		}
 		completion_reward = {
 			add_political_power = 50
-add_stability = -0.075
-set_politics = { ruling_party = democratic elections_allowed = yes}
+			set_politics = { ruling_party = democratic elections_allowed = yes}
 		}
 	}
-	
-	
-		#Focus for Conservatism
+
+
+	#Focus for Conservatism
 	focus = {
 		id = RCP_conservatism
 		icon = GFX_goal_generic_intelligence_exchange
@@ -1994,11 +1688,11 @@ set_politics = { ruling_party = democratic elections_allowed = yes}
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_democratic_focus }
-		mutually_exclusive = { 
-			focus = RCP_liberalism 
+		mutually_exclusive = {
+			focus = RCP_liberalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_centrism_gang 
+		mutually_exclusive = {
+			focus = RCP_centrism_gang
 		}
 		ai_will_do = {
 			factor = 1
@@ -2011,12 +1705,12 @@ set_politics = { ruling_party = democratic elections_allowed = yes}
 		}
 		completion_reward = {
 			set_politics = { ruling_party = democratic elections_allowed = yes}
-add_stability = 0.1
-add_political_power = 25
+			add_stability = 0.1
+			add_political_power = 25
 		}
 	}
-	
-		#Focus for Bicycle Effort
+
+	#Focus for Bicycle Effort
 	focus = {
 		id = RCP_bicycle_effort
 		icon = GFX_goal_generic_production2
@@ -2024,16 +1718,16 @@ add_political_power = 25
 		y = 5
 		cost = 4
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_quality 
-			focus = RCP_quantity 
+		prerequisite = {
+			focus = RCP_quality
+			focus = RCP_quantity
 		}
 		completion_reward = {
 			set_technology = { bicycle_infantry = 1 }
 		}
 	}
-	
-		#Focus for Equipment Effort II
+
+	#Focus for Equipment Effort II
 	focus = {
 		id = RCP_equipment_effort_ii
 		icon = GFX_goal_generic_army_artillery2
@@ -2043,21 +1737,17 @@ add_political_power = 25
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_equipment_effort }
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = infantry_artillery_bonus
-bonus = 1.0
-uses = 1
-category = infantry_weapons
-category = artillery
-}
-
-
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				bonus = 1.0
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
 		}
 	}
-	
-		#Focus for Doctrine Effort II
+
+	#Focus for Doctrine Effort II
 	focus = {
 		id = RCP_doctrine_effort_ii
 		icon = GFX_goal_generic_army_doctrines
@@ -2067,98 +1757,17 @@ category = artillery
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_doctrine_effort }
 		completion_reward = {
-			
-
-army_experience = 20
-add_doctrine_cost_reduction = {
+			army_experience = 20
+			add_doctrine_cost_reduction = {
 				name = land_doc_bonus
 				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
-
-
 		}
 	}
-	
-		#Focus for Military Youth
-	focus = {
-		id = RCP_military_youth
-		icon = GFX_goal_generic_more_territorial_claims
-		x = 15
-		y = 5
-		cost = 5
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_immediate_conscription }
-		completion_reward = {
-			add_ideas = military_youth_focus
-		}
-	}
-	 
-	
-		#Focus for Tank Purchase
-	focus = {
-		id = RCP_tank_purchase
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 18
-		y = 5
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_purchasing_equipment }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_timed_idea = {
-idea = rcp_buy
-days = 300
-}
-			add_equipment_to_stockpile = {
-				type = light_tank_chassis
-				amount = 1000
-				producer = ROOT
-			}
 
-			add_equipment_to_stockpile = {
-				type = medium_tank_chassis
-				amount = 500
-				producer = ROOT
-			}
-
-			add_equipment_to_stockpile = {
-				type = heavy_tank_chassis
-				amount = 250
-				producer = ROOT
-			}
-		}
-	}
-	
-		#Focus for Purchase Guns
-	focus = {
-		id = RCP_purchase_guns
-		icon = GFX_goal_generic_intelligence_exchange
-		x = 20
-		y = 5
-		cost = 4
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_purchasing_equipment }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_equipment_to_stockpile = {
-				type = infantry_equipment_0
-				amount = 6500
-				producer = ROOT
-			}
-add_timed_idea = {
-idea = rcp_buy
-days = 60
-}
-		}
-	}
-	
-		#Focus for CAS Effort
+	#Focus for CAS Effort
 	focus = {
 		id = RCP_cas_effort
 		icon = GFX_goal_generic_CAS
@@ -2169,12 +1778,12 @@ days = 60
 		prerequisite = { focus = RCP_aviation_effort_ii }
 		completion_reward = {
 			add_tech_bonus = {
-name = CAS_bonus
-bonus = 1.0
-ahead_reduction = 2
-uses = 1
-category = cas_bomber
-}
+				name = CAS_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = cas_bomber
+			}
 		}
 	}
 	#Focus for NAV Effort
@@ -2188,16 +1797,16 @@ category = cas_bomber
 		prerequisite = { focus = RCP_aviation_effort_ii }
 		completion_reward = {
 			add_tech_bonus = {
-name = nav_bomber_bonus
-bonus = 1.0
-ahead_reduction = 2
-uses = 1
-category = naval_bomber
-}
+				name = nav_bomber_bonus
+				bonus = 1.0
+				ahead_reduction = 1
+				uses = 1
+				category = naval_bomber
+			}
 		}
 	}
-	
-		#Focus for Destroyer Effort
+
+	#Focus for Destroyer Effort
 	focus = {
 		id = RCP_destroyer_effort
 		icon = GFX_goal_generic_wolf_pack
@@ -2207,20 +1816,16 @@ category = naval_bomber
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_submarine_effort }
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = dd_bonus
-bonus = 1.0
-ahead_reduction = 2
-uses = 1
-category = dd_tech
-}
-
-
+			add_tech_bonus = {
+				name = dd_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = dd_tech
+			}
 		}
 	}
-	
+
 	#Focus for Capital Ship Effort
 	focus = {
 		id = RCP_capital_ship_effort
@@ -2231,23 +1836,19 @@ category = dd_tech
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_cruiser_effort }
 		completion_reward = {
-			
-
-navy_experience = 25
-add_tech_bonus = {
-name = capital_ships_bonus
-bonus = 1.0
-ahead_reduction = 2
-uses = 1
-category = bc_tech
-category = bb_tech
-category = cv_tech
-}
-
-
+			navy_experience = 25
+			add_tech_bonus = {
+				name = capital_ships_bonus
+				bonus = 1.0
+				ahead_reduction = 2
+				uses = 1
+				category = bc_tech
+				category = bb_tech
+				category = cv_tech
+			}
 		}
 	}
-	
+
 	#Focus for Armament Effort III
 	focus = {
 		id = RCP_armament_effort_iii
@@ -2258,56 +1859,52 @@ category = cv_tech
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_armament_effort_ii }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = production_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = arms_factory
-size < 1
-include_locked = yes
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = production_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = arms_factory
+						size < 1
+						include_locked = yes
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
-	
-	
+
+
 	#Focus for Road Effort
 	focus = {
 		id = RCP_road_effort
@@ -2321,11 +1918,11 @@ instant_build = yes
 			factor = 1
 		}
 		completion_reward = {
-		add_ideas = rcp_road
+			add_ideas = rcp_road
 		}
 	}
- 
-		#Focus for Construction Effort II
+
+	#Focus for Construction Effort II
 	focus = {
 		id = RCP_construction_effort_ii
 		icon = GFX_goal_generic_construct_civ_factory
@@ -2335,56 +1932,52 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_infrastructure_effort_ii }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = construction_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size < 1
-include_locked = yes
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = construction_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = industrial_complex
+						size < 1
+						include_locked = yes
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
-
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
-	
+
 	#Focus for Rare Metals Excavation
 	focus = {
 		id = RCP_rare_metals_excavation
@@ -2395,25 +1988,23 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_metal_excavation }
 		completion_reward = {
-			
-random_owned_controlled_state = {
-add_resource= { 
-type = chromium
-amount = 6 
-}
-add_resource= { 
-type = aluminium 
-amount = 12 
-}
-add_resource= { 
-type = tungsten
-amount = 8 
-}
-}
-
+			random_owned_controlled_state = {
+				add_resource= {
+					type = chromium
+					amount = 6
+				}
+				add_resource= {
+					type = aluminium
+					amount = 12
+				}
+				add_resource= {
+					type = tungsten
+					amount = 8
+				}
+			}
 		}
 	}
-#Focus for Nationalism
+	#Focus for Nationalism
 	focus = {
 		id = RCP_nationalism
 		icon = GFX_focus_spr_the_anti_fascist_workers_revolution
@@ -2422,19 +2013,18 @@ amount = 8
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_rightwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_fascism 
+		mutually_exclusive = {
+			focus = RCP_fascism
 		}
-		mutually_exclusive = { 
-			focus = RCP_neoimperialism 
+		mutually_exclusive = {
+			focus = RCP_neoimperialism
 		}
-		mutually_exclusive = { 
-			focus = RCP_hyperconservative_populism 
+		mutually_exclusive = {
+			focus = RCP_hyperconservative_populism
 		}
 		completion_reward = {
-			
-set_politics = { ruling_party = fascism elections_allowed = no}
-add_country_leader_trait = nationalist_symbol
+			set_politics = { ruling_party = fascism elections_allowed = no}
+			add_country_leader_trait = nationalist_symbol
 		}
 	}
 
@@ -2447,22 +2037,22 @@ add_country_leader_trait = nationalist_symbol
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_rightwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_nationalism 
+		mutually_exclusive = {
+			focus = RCP_nationalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_neoimperialism 
+		mutually_exclusive = {
+			focus = RCP_neoimperialism
 		}
-		mutually_exclusive = { 
-			focus = RCP_hyperconservative_populism 
+		mutually_exclusive = {
+			focus = RCP_hyperconservative_populism
 		}
 		completion_reward = {
 			add_ideas = fasc_1
-set_politics = { ruling_party = fascism elections_allowed = no}
+			set_politics = { ruling_party = fascism elections_allowed = no}
 		}
 	}
 
-#Focus for Neo-Imperialism
+	#Focus for Neo-Imperialism
 	focus = {
 		id = RCP_neoimperialism
 		icon = GFX_focus_ger_return_of_the_kaiser
@@ -2471,14 +2061,14 @@ set_politics = { ruling_party = fascism elections_allowed = no}
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_rightwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_nationalism 
+		mutually_exclusive = {
+			focus = RCP_nationalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_fascism 
+		mutually_exclusive = {
+			focus = RCP_fascism
 		}
-		mutually_exclusive = { 
-			focus = RCP_hyperconservative_populism 
+		mutually_exclusive = {
+			focus = RCP_hyperconservative_populism
 		}
 		ai_will_do = {
 			factor = 1
@@ -2490,7 +2080,7 @@ set_politics = { ruling_party = fascism elections_allowed = no}
 		}
 	}
 
-#Focus for Hyper-Conservative Populism
+	#Focus for Hyper-Conservative Populism
 	focus = {
 		id = RCP_hyperconservative_populism
 		icon = GFX_focus_generic_strike_at_democracy2
@@ -2499,14 +2089,14 @@ set_politics = { ruling_party = fascism elections_allowed = no}
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_rightwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_nationalism 
+		mutually_exclusive = {
+			focus = RCP_nationalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_fascism 
+		mutually_exclusive = {
+			focus = RCP_fascism
 		}
-		mutually_exclusive = { 
-			focus = RCP_neoimperialism 
+		mutually_exclusive = {
+			focus = RCP_neoimperialism
 		}
 		ai_will_do = {
 			factor = 1
@@ -2527,21 +2117,21 @@ set_politics = { ruling_party = fascism elections_allowed = no}
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_leftwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_internationalism 
+		mutually_exclusive = {
+			focus = RCP_internationalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_socialism_in_one_country 
+		mutually_exclusive = {
+			focus = RCP_socialism_in_one_country
 		}
-		mutually_exclusive = { 
-			focus = RCP_anarchism 
+		mutually_exclusive = {
+			focus = RCP_anarchism
 		}
 		ai_will_do = {
 			factor = 1
 		}
 		completion_reward = {
 			set_politics = { ruling_party = communism elections_allowed = no}
-add_popularity = { ideology = communism popularity = 0.20 }
+			add_popularity = { ideology = communism popularity = 0.20 }
 		}
 	}
 
@@ -2554,26 +2144,26 @@ add_popularity = { ideology = communism popularity = 0.20 }
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_leftwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_internationalism 
+		mutually_exclusive = {
+			focus = RCP_internationalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_socialism_in_one_country 
+		mutually_exclusive = {
+			focus = RCP_socialism_in_one_country
 		}
-		mutually_exclusive = { 
-			focus = RCP_syndicalism 
+		mutually_exclusive = {
+			focus = RCP_syndicalism
 		}
 		ai_will_do = {
 			factor = 1
 		}
 		completion_reward = {
 			set_politics = { ruling_party = communism elections_allowed = no}
-add_popularity = { ideology = communism popularity = 0.20 }
-add_stability = -0.35
+			add_popularity = { ideology = communism popularity = 0.20 }
+			add_stability = -0.35
 		}
 	}
-	
-	
+
+
 	#Focus for Socialism in One Country
 	focus = {
 		id = RCP_socialism_in_one_country
@@ -2583,19 +2173,19 @@ add_stability = -0.35
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_leftwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_internationalism 
+		mutually_exclusive = {
+			focus = RCP_internationalism
 		}
-		mutually_exclusive = { 
-			focus = RCP_anarchism 
+		mutually_exclusive = {
+			focus = RCP_anarchism
 		}
-		mutually_exclusive = { 
-			focus = RCP_syndicalism 
+		mutually_exclusive = {
+			focus = RCP_syndicalism
 		}
 		completion_reward = {
 			add_ideas = commie_1
-set_politics = { ruling_party = communism elections_allowed = no}
-add_popularity = { ideology = communism popularity = 0.20 }
+			set_politics = { ruling_party = communism elections_allowed = no}
+			add_popularity = { ideology = communism popularity = 0.20 }
 		}
 	}
 
@@ -2608,24 +2198,23 @@ add_popularity = { ideology = communism popularity = 0.20 }
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_leftwing_politics }
-		mutually_exclusive = { 
-			focus = RCP_socialism_in_one_country 
+		mutually_exclusive = {
+			focus = RCP_socialism_in_one_country
 		}
-		mutually_exclusive = { 
-			focus = RCP_anarchism 
+		mutually_exclusive = {
+			focus = RCP_anarchism
 		}
-		mutually_exclusive = { 
-			focus = RCP_syndicalism 
+		mutually_exclusive = {
+			focus = RCP_syndicalism
 		}
 		completion_reward = {
-			
-set_politics = { ruling_party = communism elections_allowed = no}
-add_popularity = { ideology = communism popularity = 0.20 }
-add_country_leader_trait = permanent_revolutionary
+			set_politics = { ruling_party = communism elections_allowed = no}
+			add_popularity = { ideology = communism popularity = 0.20 }
+			add_country_leader_trait = permanent_revolutionary
 		}
 	}
-	
-		#Focus for Kleptocratic Corporatism
+
+	#Focus for Kleptocratic Corporatism
 	focus = {
 		id = RCP_kleptocratic_corporatism
 		icon = GFX_focus_mex_privatisation
@@ -2634,11 +2223,11 @@ add_country_leader_trait = permanent_revolutionary
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_revanchism }
-		mutually_exclusive = { 
-			focus = RCP_monarchism 
+		mutually_exclusive = {
+			focus = RCP_monarchism
 		}
-		mutually_exclusive = { 
-			focus = RCP_military_coup 
+		mutually_exclusive = {
+			focus = RCP_military_coup
 		}
 		mutually_exclusive = {
 			focus = RCP_theocracy
@@ -2655,71 +2244,9 @@ add_country_leader_trait = permanent_revolutionary
 			set_politics = { ruling_party = neutrality}
 			add_popularity = { ideology = neutrality popularity = 0.15 }
 			retire_country_leader = yes
-			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
-add_stability = -0.02
 		}
 	}
-	
+
 	#Focus for Theocracy
 	focus = {
 		id = RCP_theocracy
@@ -2729,11 +2256,11 @@ add_stability = -0.02
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_revanchism }
-		mutually_exclusive = { 
-			focus = RCP_kleptocratic_corporatism 
+		mutually_exclusive = {
+			focus = RCP_kleptocratic_corporatism
 		}
-		mutually_exclusive = { 
-			focus = RCP_monarchism 
+		mutually_exclusive = {
+			focus = RCP_monarchism
 		}
 		mutually_exclusive = {
 			focus = RCP_military_coup
@@ -2763,14 +2290,14 @@ add_stability = -0.02
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_revanchism }
-		mutually_exclusive = { 
-			focus = RCP_kleptocratic_corporatism 
+		mutually_exclusive = {
+			focus = RCP_kleptocratic_corporatism
 		}
-		mutually_exclusive = { 
-			focus = RCP_monarchism 
+		mutually_exclusive = {
+			focus = RCP_monarchism
 		}
-		mutually_exclusive = { 
-			focus = RCP_theocracy 
+		mutually_exclusive = {
+			focus = RCP_theocracy
 		}
 		ai_will_do = {
 			factor = 1
@@ -2782,9 +2309,9 @@ add_stability = -0.02
 		}
 		completion_reward = {
 			set_politics = { ruling_party = neutrality elections_allowed = no}
-add_popularity = { ideology = neutrality popularity = 0.30 }
-retire_country_leader = yes
-add_country_leader_trait = army_chief_old_guard
+			add_popularity = { ideology = neutrality popularity = 0.30 }
+			retire_country_leader = yes
+			add_country_leader_trait = army_chief_old_guard
 		}
 	}
 
@@ -2797,14 +2324,14 @@ add_country_leader_trait = army_chief_old_guard
 		cost = 7
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_revanchism }
-		mutually_exclusive = { 
-			focus = RCP_kleptocratic_corporatism 
+		mutually_exclusive = {
+			focus = RCP_kleptocratic_corporatism
 		}
-		mutually_exclusive = { 
-			focus = RCP_military_coup 
+		mutually_exclusive = {
+			focus = RCP_military_coup
 		}
-		mutually_exclusive = { 
-			focus = RCP_theocracy 
+		mutually_exclusive = {
+			focus = RCP_theocracy
 		}
 		ai_will_do = {
 			factor = 1
@@ -2816,13 +2343,13 @@ add_country_leader_trait = army_chief_old_guard
 		}
 		completion_reward = {
 			add_political_power = 100
-set_politics = { ruling_party = neutrality elections_allowed = no}
-add_popularity = { ideology = neutrality popularity = 0.30 }
+			set_politics = { ruling_party = neutrality elections_allowed = no}
+			add_popularity = { ideology = neutrality popularity = 0.30 }
 		}
 	}
 
 
-		#Focus for I just wanna grill
+	#Focus for I just wanna grill
 	focus = {
 		id = RCP_i_just_wanna_grill
 		icon = GFX_focus_usa_guarantee_the_american_dream
@@ -2838,7 +2365,7 @@ add_popularity = { ideology = neutrality popularity = 0.30 }
 			add_ideas = rcp_grill
 		}
 	}
-	
+
 	#Focus for State Welfare
 	focus = {
 		id = RCP_state_welfare
@@ -2874,7 +2401,7 @@ add_popularity = { ideology = neutrality popularity = 0.30 }
 	}
 
 
-	
+
 	#Focus for Motorization Effort
 	focus = {
 		id = RCP_motorization_effort
@@ -2885,22 +2412,18 @@ add_popularity = { ideology = neutrality popularity = 0.30 }
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_bicycle_effort }
 		bypass = {
-			
-has_tech = motorised_infantry
-
+			has_tech = motorised_infantry
 		}
 		completion_reward = {
-			
-add_tech_bonus = {
-name = motorized_bonus
-bonus = 2
-technology = motorised_infantry
-}
-
+			add_tech_bonus = {
+				name = motorized_bonus
+				bonus = 2
+				technology = motorised_infantry
+			}
 		}
 	}
-	
-	
+
+
 	#Focus for Artillery & Support Equipment Production
 	focus = {
 		id = RCP_artillery__support_equipment_production
@@ -2918,7 +2441,7 @@ technology = motorised_infantry
 		}
 	}
 
-#Focus for Equipment Facotires
+	#Focus for Equipment Facotires
 	focus = {
 		id = RCP_equipment_facotires
 		icon = GFX_goal_generic_construct_mil_factory
@@ -2932,214 +2455,39 @@ technology = motorised_infantry
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-} 
-		}
-	} 
-	
-	
-	#Focus for Foreign Conscription
-	focus = {
-		id = RCP_foreign_conscription
-		icon = GFX_focus_RAJ_indian_gentlemen_offcers
-		x = 16 
-		y = 6
-		cost = 8
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_military_youth }
-		ai_will_do = {
-			factor = 1
-		}
-		completion_reward = {
-			add_ideas = rcp_foreign
-		}
-	}
-	
-	#Focus for Tank Deployment
-	focus = {
-		id = RCP_tank_deployment
-		icon = GFX_goal_generic_forceful_treaty
-		x = 18
-		y = 6
-		cost = 8
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_tank_purchase }
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-			has_completed_focus = RCP_immediate_conscription 
-		}
-		completion_reward = {
-			division_template = {
-						name = "Armored Division"
-						priority = 2
-						division_names_group = ROM_ARM_01
-						regiments = {
-							medium_armor = { x = 0 y = 0 }
-							medium_armor = { x = 0 y = 1 }
-				
-		    	   		 	medium_armor = { x = 1 y = 0 }
-							medium_armor = { x = 1 y = 1 }
-				
-		    	   		 	motorized = { x = 2 y = 0 }
-							motorized = { x = 2 y = 1 }
-
-		    	   		 	motorized = { x = 3 y = 0 }
-							motorized = { x = 3 y = 1 }
-						}
-						support = {
-							engineer = { x = 0 y = 0 }
-							artillery = { x = 0 y = 1 }
-							recon = { x = 0 y = 2 }
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
 						}
 					}
-
-					
-				
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 46 }
-					create_unit = {
-						division = "name = \"Armored Division\" division_template = \"Armored Division\" start_experience_factor = 0.7" 
-						owner = ROOT
-					}
 				}
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 46 }
-					create_unit = {
-						division = "name = \"Armored Division\" division_template = \"Armored Division\" start_experience_factor = 0.7" 
-						owner = ROOT
-					}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
 				}
-				
 			}
 		}
-	
+	}
 
 
-
-	#Focus for Deploy Infantry
-	focus = {
-		id = RCP_deploy_infantry
-		icon = GFX_goal_generic_forceful_treaty
-		x = 20
-		y = 6
-		cost = 8
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_purchase_guns }
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-		has_completed_focus =  RCP_immediate_conscription 
-		}
-		completion_reward = {
-			#Restored the missing if around the first template (the else below was dangling
-			if = {
-				limit = { has_tech = tech_recon }
-			division_template = {
-						name = "Guards Division"
-						priority = 2
-						division_names_group = ROM_INF_01
-						regiments = {
-							infantry = { x = 0 y = 0 }
-							infantry = { x = 0 y = 1 }
-							infantry = { x = 0 y = 2 }
-				
-		    	   		 	infantry = { x = 1 y = 0 }
-							infantry = { x = 1 y = 1 }
-							infantry = { x = 1 y = 2 }
-				
-		    	   		 	infantry = { x = 2 y = 0 }
-							artillery_brigade = { x = 2 y = 1 }
-							artillery_brigade = { x = 2 y = 2 }
-						}
-						support = {
-							engineer = { x = 0 y = 0 }
-							recon = { x = 0 y = 1 }
-						}
-					}
-					}
-					else = {
-						division_template = {
-							name = "Guards Division"
-							priority = 2
-							division_names_group = ROM_INF_01
-							regiments = {
-								infantry = { x = 0 y = 0 }
-								infantry = { x = 0 y = 1 }
-								infantry = { x = 0 y = 2 }
-					
-			    	   		 	infantry = { x = 1 y = 0 }
-								infantry = { x = 1 y = 1 }
-								infantry = { x = 1 y = 2 }
-					
-			    	   		 	infantry = { x = 2 y = 0 }
-								artillery_brigade = { x = 2 y = 1 }
-								artillery_brigade = { x = 2 y = 2 }
-							}
-							support = {
-								engineer = { x = 0 y = 0 }
-							}
-						}
-					}
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 46 }
-					create_unit = {
-						division = "name = \"Guards Division\" division_template = \"Guards Division\" start_experience_factor = 1.0" 
-						owner = ROOT
-					}
-				} 
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 46 }
-					create_unit = {
-						division = "name = \"Guards Division\" division_template = \"Guards Division\" start_experience_factor = 1.0" 
-						owner = ROOT
-					}
-				}
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 46 }
-					create_unit = {
-						division = "name = \"Guards Division\" division_template = \"Guards Division\" start_experience_factor = 1.0" 
-						owner = ROOT
-					}
-				}
-		}
-		}
-	
-	
 	#Focus for Aviation Effort III
 	focus = {
 		id = RCP_aviation_effort_iii
@@ -3148,60 +2496,60 @@ instant_build = yes
 		y = 6
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_cas_effort 
-			focus = RCP_nav_effort 
+		prerequisite = {
+			focus = RCP_cas_effort
+			focus = RCP_nav_effort
 		}
 		completion_reward = {
 			air_experience = 25
-if = {
-limit = {
-capital_scope = {
-OR = {
-NOT = { is_controlled_by = ROOT }
-NOT = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-}
-}
-}
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-add_building_construction = {
-type = air_base
-level = 2
-instant_build = yes
-}
-ROOT = { set_country_flag = aviation_effort_2_AB }
-}
-}
-if = {
-limit = {
-capital_scope = {
-is_controlled_by = ROOT
-free_building_slots = {
-building = air_base
-size > 1
-}
-}
-}
-capital_scope = {
-add_building_construction = {
-type = air_base
-level = 2
-instant_build = yes
-}
-ROOT = { set_country_flag = aviation_effort_2_AB }
-}
-}
+			if = {
+				limit = {
+					capital_scope = {
+						OR = {
+							NOT = { is_controlled_by = ROOT }
+							NOT = {
+								free_building_slots = {
+									building = air_base
+									size > 1
+								}
+							}
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
+			if = {
+				limit = {
+					capital_scope = {
+						is_controlled_by = ROOT
+						free_building_slots = {
+							building = air_base
+							size > 1
+						}
+					}
+				}
+				capital_scope = {
+					add_building_construction = {
+						type = air_base
+						level = 2
+						instant_build = yes
+					}
+					ROOT = { set_country_flag = aviation_effort_2_AB }
+				}
+			}
 			add_doctrine_cost_reduction = {
 				name = air_doc_bonus
 				cost_reduction = 0.5
@@ -3210,8 +2558,8 @@ ROOT = { set_country_flag = aviation_effort_2_AB }
 			}
 		}
 	}
-	
-	
+
+
 	#Focus for Naval Effort II
 	focus = {
 		id = RCP_naval_effort_ii
@@ -3223,107 +2571,107 @@ ROOT = { set_country_flag = aviation_effort_2_AB }
 		prerequisite = { focus = RCP_naval_effort }
 		completion_reward = {
 			navy_experience = 40
-if = {
-limit = {
-NOT = {
-any_owned_state = {
-dockyard > 0
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-}
-any_owned_state = {
-is_coastal = yes
-}
-}
-random_owned_controlled_state = {
-limit = {
-is_coastal = yes
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = dockyard
-level = 3
-instant_build = yes
-}
-}
-}
-if = {
-limit = {
-any_owned_state = {
-dockyard > 0
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-}
-random_owned_controlled_state = {
-limit = {
-dockyard > 0
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = dockyard
-level = 3
-instant_build = yes
-}
-}
-set_country_flag = naval_effort_built
-}
-if = {
-limit = {
-NOT = {
-any_owned_state = {
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-}
-}
-random_state = {
-limit = {
-controller = { tag = ROOT }
-free_building_slots = {
-building = dockyard
-size > 2
-include_locked = yes
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = dockyard
-level = 3
-instant_build = yes
-}
-}
-}
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							dockyard > 0
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+					any_owned_state = {
+						is_coastal = yes
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						is_coastal = yes
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+			if = {
+				limit = {
+					any_owned_state = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+				}
+				random_owned_controlled_state = {
+					limit = {
+						dockyard > 0
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+				set_country_flag = naval_effort_built
+			}
+			if = {
+				limit = {
+					NOT = {
+						any_owned_state = {
+							free_building_slots = {
+								building = dockyard
+								size > 2
+								include_locked = yes
+							}
+						}
+					}
+				}
+				random_state = {
+					limit = {
+						controller = { tag = ROOT }
+						free_building_slots = {
+							building = dockyard
+							size > 2
+							include_locked = yes
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = dockyard
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
 		}
 	}
 
-#Focus for Armament Effort IV
+	#Focus for Armament Effort IV
 	focus = {
 		id = RCP_armament_effort_iv
 		icon = GFX_goal_generic_construct_mil_factory
 		x = 35
 		y = 6
-		cost = 12
+		cost = 15
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_armament_effort_iii }
 		ai_will_do = {
@@ -3331,67 +2679,65 @@ instant_build = yes
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -3411,11 +2757,11 @@ instant_build = yes
 			factor = 1
 		}
 		completion_reward = {
-		add_ideas = rcp_civ 
+			add_ideas = rcp_civ
 		}
 	}
 
-	
+
 
 	#Focus for Construction Effort III
 	focus = {
@@ -3427,57 +2773,53 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_construction_effort_ii }
 		bypass = {
-			
-custom_trigger_tooltip = {
-tooltip = construction_effort_tt
-all_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size < 2
-include_locked = yes
-}
-}
-}
-
+			custom_trigger_tooltip = {
+				tooltip = construction_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = industrial_complex
+						size < 2
+						include_locked = yes
+					}
+				}
+			}
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 4
-add_building_construction = {
-type = industrial_complex
-level = 4
-instant_build = yes
-}
-}
-
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = industrial_complex
+					level = 4
+					instant_build = yes
+				}
+			}
 		}
 	}
-	
-	
-		#Focus for Extra Research Slot
+
+
+	#Focus for Extra Research Slot
 	focus = {
 		id = RCP_extra_research_slot
 		icon = GFX_focus_research2
@@ -3491,7 +2833,7 @@ instant_build = yes
 		}
 	}
 
-	
+
 	#Focus for Intensify Exctraction
 	focus = {
 		id = RCP_intensify_exctraction
@@ -3502,13 +2844,11 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_rare_metals_excavation }
 		completion_reward = {
-			
-swap_ideas = { remove_idea = dig_1 add_idea = dig_2 }
-
+			swap_ideas = { remove_idea = dig_1 add_idea = dig_2 }
 		}
 	}
 
-		#Focus for Natural Oil
+	#Focus for Natural Oil
 	focus = {
 		id = RCP_natural_oil
 		icon = GFX_goal_generic_oil_refinery
@@ -3516,29 +2856,27 @@ swap_ideas = { remove_idea = dig_1 add_idea = dig_2 }
 		y = 6
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_rare_metals_excavation 
+		prerequisite = {
+			focus = RCP_rare_metals_excavation
 		}
-		prerequisite = { 
-			focus = RCP_intensify_exctraction 
+		prerequisite = {
+			focus = RCP_intensify_exctraction
 		}
 		completion_reward = {
-			
-random_owned_controlled_state = {
-add_resource= { 
-type = oil
-amount = 8
-}
-add_resource= { 
-type = coal
-amount = 10
-}
-}
-
+			random_owned_controlled_state = {
+				add_resource= {
+					type = oil
+					amount = 8
+				}
+				add_resource= {
+					type = coal
+					amount = 10
+				}
+			}
 		}
 	}
 
-		#Focus for National Unity
+	#Focus for National Unity
 	focus = {
 		id = RCP_national_unity
 		icon = GFX_goal_generic_national_unity
@@ -3548,13 +2886,11 @@ amount = 10
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_nationalism }
 		completion_reward = {
-			
-add_stability = 0.10
-
+			add_stability = 0.10
 		}
 	}
 
-	
+
 	#Focus for Militarized Schooling
 	focus = {
 		id = RCP_militarized_schooling
@@ -3573,7 +2909,7 @@ add_stability = 0.10
 	}
 
 
-		#Focus for National Supremacy
+	#Focus for National Supremacy
 	focus = {
 		id = RCP_national_supremacy
 		icon = GFX_goal_molotov_ribbentrop_pact
@@ -3605,7 +2941,7 @@ add_stability = 0.10
 		}
 		completion_reward = {
 			add_popularity = { ideology = fascism popularity = 0.25 }
-add_stability = 0.05
+			add_stability = 0.05
 		}
 	}
 
@@ -3622,69 +2958,38 @@ add_stability = 0.05
 			factor = 1
 		}
 		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.25 }
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = industrial_complex
-level = 3
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 3
-add_building_construction = {
-type = industrial_complex
-level = 3
-instant_build = yes
-} 
-}
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
-	} 
+	}
 
 	#Focus for What's a Head of State?
 	focus = {
@@ -3703,7 +3008,6 @@ instant_build = yes
 				ruling_party = communism
 			}
 			add_popularity = { ideology = communism popularity = 0.25 }
-
 			create_country_leader = {
 				name = "Anarchist Commune"
 				desc = "POLITICS_ANARCHIST_COMMUNE_DESC"
@@ -3713,7 +3017,7 @@ instant_build = yes
 				traits = {
 					our_right_to_survive
 				}
-			} 
+			}
 			if = {
 				limit = {
 					NOT = { has_idea = closed_economy }
@@ -3724,7 +3028,7 @@ instant_build = yes
 	}
 
 
-	
+
 	#Focus for Planned Economy
 	focus = {
 		id = RCP_planned_economy
@@ -3735,9 +3039,7 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_socialism_in_one_country }
 		completion_reward = {
-			
-add_ideas = commie_2
-
+			add_ideas = commie_2
 		}
 	}
 
@@ -3751,18 +3053,16 @@ add_ideas = commie_2
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_internationalism }
 		completion_reward = {
-			
-if = {
-limit = { has_idea = neutrality_idea }
-remove_ideas = neutrality_idea
-}
-add_political_power = 200
-add_ideas = idea_political_correctness
-
+			if = {
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}
+			add_political_power = 200
+			add_ideas = idea_political_correctness
 		}
 	}
 
-		#Focus for Exploit Citizens
+	#Focus for Exploit Citizens
 	focus = {
 		id = RCP_exploit_citizens
 		icon = GFX_goal_generic_military_deal
@@ -3779,7 +3079,7 @@ add_ideas = idea_political_correctness
 		}
 	}
 
-	
+
 	#Focus for One Faith
 	focus = {
 		id = RCP_one_faith
@@ -3807,13 +3107,11 @@ add_ideas = idea_political_correctness
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_military_coup }
 		completion_reward = {
-			
-add_ideas = mp_1
-
+			add_ideas = mp_1
 		}
 	}
 
-	
+
 	#Focus for Divine Rulership
 	focus = {
 		id = RCP_divine_rulership
@@ -3824,9 +3122,7 @@ add_ideas = mp_1
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_monarchism }
 		completion_reward = {
-			
-add_country_leader_trait = autocratic_imperialist
-
+			add_country_leader_trait = autocratic_imperialist
 		}
 	}
 
@@ -3856,12 +3152,22 @@ add_country_leader_trait = autocratic_imperialist
 		cost = 6
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_state_welfare }
+		available = {
+			OR = {
+				steel > 29
+				tungsten > 19
+				oil > 19
+				chromium > 19
+				coal > 19
+				rubber > 19
+			}
+		}
 		ai_will_do = {
 			factor = 1
 		}
 		completion_reward = {
 			add_ideas = rcp_market
-add_ideas = free_trade
+			add_ideas = free_trade
 		}
 	}
 
@@ -3881,8 +3187,8 @@ add_ideas = free_trade
 			add_ideas = rcp_tarrif
 		}
 	}
-	
-		#Focus for Reduce Motorized Production Costs
+
+	#Focus for Reduce Motorized Production Costs
 	focus = {
 		id = RCP_reduce_motorized_production_costs
 		icon = GFX_goal_continuous_repairments
@@ -3890,11 +3196,11 @@ add_ideas = free_trade
 		y = 7
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_motorization_effort 
+		prerequisite = {
+			focus = RCP_motorization_effort
 		}
-		prerequisite = { 
-			focus = RCP_quantity 
+		prerequisite = {
+			focus = RCP_quantity
 		}
 		ai_will_do = {
 			factor = 1
@@ -3904,7 +3210,7 @@ add_ideas = free_trade
 		}
 	}
 
-		#Focus for Improve Quality of Motorized
+	#Focus for Improve Quality of Motorized
 	focus = {
 		id = RCP_improve_quality_of_motorized
 		icon = GFX_focus_generic_license_production
@@ -3912,11 +3218,11 @@ add_ideas = free_trade
 		y = 7
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_motorization_effort 
+		prerequisite = {
+			focus = RCP_motorization_effort
 		}
-		prerequisite = { 
-			focus = RCP_quality 
+		prerequisite = {
+			focus = RCP_quality
 		}
 		ai_will_do = {
 			factor = 1
@@ -3926,7 +3232,7 @@ add_ideas = free_trade
 		}
 	}
 
-		#Focus for Equipment Effort III
+	#Focus for Equipment Effort III
 	focus = {
 		id = RCP_equipment_effort_iii
 		icon = GFX_goal_generic_army_artillery2
@@ -3936,21 +3242,17 @@ add_ideas = free_trade
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_equipment_effort_ii }
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = infantry_artillery_bonus
-ahead_reduction = 2
-uses = 1
-category = infantry_weapons
-category = artillery
-}
-
-
+			add_tech_bonus = {
+				name = infantry_artillery_bonus
+				ahead_reduction = 2
+				uses = 1
+				category = infantry_weapons
+				category = artillery
+			}
 		}
 	}
 
-		#Focus for Doctrine Effort III
+	#Focus for Doctrine Effort III
 	focus = {
 		id = RCP_doctrine_effort_iii
 		icon = GFX_goal_generic_army_doctrines
@@ -3962,45 +3264,19 @@ category = artillery
 		ai_will_do = {
 			factor = 1
 		}
-			completion_reward = {
-			
-
-army_experience = 30
-add_doctrine_cost_reduction = {
+		completion_reward = {
+			army_experience = 30
+			add_doctrine_cost_reduction = {
 				name = land_doc_bonus
 				cost_reduction = 0.5
 				uses = 1
 				category = land_doctrine
 			}
-
-
-		}
-	}
-
-	#Focus for Militarism
-	focus = {
-		id = RCP_militarism
-		icon = GFX_goal_generic_political_pressure
-		x = 15
-		y = 7
-		cost = 10
-		available_if_capitulated = yes
-		prerequisite = { focus = RCP_military_youth }
-		completion_reward = {
-			
-if = {
-limit = { has_idea = neutrality_idea }
-remove_ideas = neutrality_idea
-}
-add_ideas = militarism_focus
-army_experience = 20
-set_rule = { can_send_volunteers = yes }
-
 		}
 	}
 
 
-		#Focus for Rocket Effort
+	#Focus for Rocket Effort
 	focus = {
 		id = RCP_rocket_effort
 		icon = GFX_focus_rocketry
@@ -4010,19 +3286,17 @@ set_rule = { can_send_volunteers = yes }
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_aviation_effort_iii }
 		completion_reward = {
-			
-add_tech_bonus = {
-name = jet_rocket_bonus
-ahead_reduction = 2
-uses = 2
-category = rocketry
-category = jet_technology
-}
- 
+			add_tech_bonus = {
+				name = jet_rocket_bonus
+				ahead_reduction = 2
+				uses = 2
+				category = rocketry
+				category = jet_technology
+			}
 		}
 	}
 
-		#Focus for Nuclear Effort
+	#Focus for Nuclear Effort
 	focus = {
 		id = RCP_nuclear_effort
 		icon = GFX_focus_wonderweapons
@@ -4032,18 +3306,16 @@ category = jet_technology
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_aviation_effort_iii }
 		completion_reward = {
-			
-add_tech_bonus = {
-name = nuclear_bonus
-ahead_reduction = 2
-category = nuclear
-}
-
+			add_tech_bonus = {
+				name = nuclear_bonus
+				ahead_reduction = 2
+				category = nuclear
+			}
 		}
 	}
 
 
-		#Focus for Naval Invasions
+	#Focus for Naval Invasions
 	focus = {
 		id = RCP_naval_invasions
 		icon = GFX_focus_generic_navy_battleship2
@@ -4054,15 +3326,15 @@ category = nuclear
 		prerequisite = { focus = RCP_naval_effort_ii }
 		completion_reward = {
 			add_tech_bonus = {
-name = USA_amphibious_operations
-bonus = 1.0
-uses = 2
-category = tp_tech 
-}
+				name = USA_amphibious_operations
+				bonus = 1.0
+				uses = 2
+				category = tp_tech
+			}
 		}
 	}
 
-		#Focus for The Marines
+	#Focus for The Marines
 	focus = {
 		id = RCP_the_marines
 		icon = GFX_goal_generic_amphibious_assault
@@ -4072,27 +3344,25 @@ category = tp_tech
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_naval_effort_ii }
 		completion_reward = {
-			
-add_tech_bonus = {
-name = special_forces_bonus
-bonus = 1.0
-uses = 2
-technology = marines
-technology = marines2
-}
-
+			add_tech_bonus = {
+				name = special_forces_bonus
+				bonus = 1.0
+				uses = 2
+				technology = marines
+				technology = marines2
+			}
 		}
 	}
 
 
 
-#Focus for Armament Effort V
+	#Focus for Armament Effort V
 	focus = {
 		id = RCP_armament_effort_v
 		icon = GFX_goal_generic_construct_mil_factory
 		x = 35
 		y = 7
-		cost = 16
+		cost = 20
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_armament_effort_iv }
 		ai_will_do = {
@@ -4100,135 +3370,102 @@ technology = marines2
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
-	
-		
 
 
-	
+
+
+
 	#Focus for Extra Research Slot II
 	focus = {
 		id = RCP_extra_research_slot_ii
@@ -4239,22 +3476,14 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_extra_research_slot }
 		available = {
-			
-
-num_of_factories > 36
-
-
+			num_of_factories > 36
 		}
 		completion_reward = {
-			
-
-add_research_slot = 1
-
-
+			add_research_slot = 1
 		}
 	}
 
-		#Focus for Research Funding
+	#Focus for Research Funding
 	focus = {
 		id = RCP_research_funding
 		icon = GFX_goal_tfv_generic_tech_sharing
@@ -4271,7 +3500,7 @@ add_research_slot = 1
 		}
 	}
 
-		#Focus for More Metals
+	#Focus for More Metals
 	focus = {
 		id = RCP_more_metals
 		icon = GFX_goal_generic_construction2
@@ -4285,26 +3514,25 @@ add_research_slot = 1
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-add_resource= { 
-type = chromium
-amount = 8
-}
-add_resource= { 
-type = aluminium 
-amount = 10 
-}
-add_resource= { 
-type = tungsten
-amount = 8
-}
-}
-
-random_owned_controlled_state = {
-add_resource= { 
-type = steel
-amount = 12 
-}
-}
+				add_resource= {
+					type = chromium
+					amount = 8
+				}
+				add_resource= {
+					type = aluminium
+					amount = 10
+				}
+				add_resource= {
+					type = tungsten
+					amount = 8
+				}
+			}
+			random_owned_controlled_state = {
+				add_resource= {
+					type = steel
+					amount = 12
+				}
+			}
 		}
 	}
 
@@ -4319,26 +3547,25 @@ amount = 12
 		prerequisite = { focus = RCP_natural_oil }
 		completion_reward = {
 			modify_building_resources = {
-           building = synthetic_refinery
-           resource = rubber
-           amount = 1
-        }
-modify_building_resources = {
-           building = synthetic_refinery
-           resource = oil
-           amount = 1
-        }
-
-add_tech_bonus = {
-name = GER_coal_liquidization
-bonus = 2.0
-uses = 1
-category = synth_resources
-}
+				building = synthetic_refinery
+				resource = rubber
+				amount = 1
+			}
+			modify_building_resources = {
+				building = synthetic_refinery
+				resource = oil
+				amount = 1
+			}
+			add_tech_bonus = {
+				name = GER_coal_liquidization
+				bonus = 2.0
+				uses = 1
+				category = synth_resources
+			}
 		}
 	}
 
-#Focus for 'Nationalisation'
+	#Focus for 'Nationalisation'
 	focus = {
 		id = RCP_nationalisation
 		icon = GFX_goal_continuous_suppression
@@ -4352,69 +3579,68 @@ category = synth_resources
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
 			every_country = {
-				limit = { has_market_access_with = ROOT }
-				send_embargo = ROOT
+				limit = { has_market_access_with = PREV }
+				send_embargo = PREV
 			}
 		}
 	}
@@ -4434,7 +3660,7 @@ instant_build = yes
 	}
 
 
-		#Focus for Guide Industries
+	#Focus for Guide Industries
 	focus = {
 		id = RCP_guide_industries
 		icon = GFX_goal_generic_intelligence_exchange
@@ -4451,7 +3677,7 @@ instant_build = yes
 		}
 	}
 
-		#Focus for Protect Our Borders, and Only Our Borders
+	#Focus for Protect Our Borders, and Only Our Borders
 	focus = {
 		id = RCP_protect_our_borders_and_only_our_borders
 		icon = GFX_focus_secret_rearmament
@@ -4498,9 +3724,9 @@ instant_build = yes
 			factor = 1
 		}
 		completion_reward = {add_ideas = rcp_ppl_army }
-	} 
+	}
 
-		#Focus for Enforce Loyalty
+	#Focus for Enforce Loyalty
 	focus = {
 		id = RCP_enforce_loyalty
 		icon = GFX_focus_eng_concessions_to_the_trade_unions
@@ -4510,10 +3736,7 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_planned_economy }
 		completion_reward = {
-			
-add_ideas = commie_3
-add_manpower = -5000
-
+			add_ideas = commie_3
 		}
 	}
 
@@ -4528,14 +3751,12 @@ add_manpower = -5000
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_political_correctness }
 		completion_reward = {
-			
-add_ideas = indoctrination_focus
-add_political_power = 100
-
+			add_popularity = { ideology = communism popularity = 0.20 }
+			add_ideas = indoctrination_focus
 		}
 	}
 
-		#Focus for Build up Personal Wealth
+	#Focus for Build up Personal Wealth
 	focus = {
 		id = RCP_build_up_personal_wealth
 		icon = GFX_focus_usa_reestablish_the_gold_standard
@@ -4552,7 +3773,7 @@ add_political_power = 100
 		}
 	}
 
-		#Focus for Under God
+	#Focus for Under God
 	focus = {
 		id = RCP_under_god
 		icon = GFX_focus_spa_eliminate_the_carlists
@@ -4569,7 +3790,7 @@ add_political_power = 100
 		}
 	}
 
-	
+
 	#Focus for Citizen Suppresion
 	focus = {
 		id = RCP_citizen_suppresion
@@ -4587,7 +3808,7 @@ add_political_power = 100
 		}
 	}
 
-		#Focus for For The King!
+	#Focus for For The King!
 	focus = {
 		id = RCP_for_the_king
 		icon = GFX_focus_rom_royal_dictatorship
@@ -4597,9 +3818,7 @@ add_political_power = 100
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_divine_rulership }
 		completion_reward = {
-			
-add_ideas = king
-
+			add_ideas = king
 		}
 	}
 
@@ -4633,6 +3852,7 @@ add_ideas = king
 			factor = 1
 		}
 		completion_reward = {
+			add_stability = -0.075
 			add_ideas = rcp_open
 		}
 	}
@@ -4650,75 +3870,71 @@ add_ideas = king
 			factor = 1
 		}
 		completion_reward = {
-			add_ideas = rcp_mil_priv
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = arms_factory
-level = 2
-instant_build = yes
-}
-}
-
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 
 
-	
+
 	#Focus for Mechanization Effort
 	focus = {
 		id = RCP_mechanization_effort
@@ -4730,11 +3946,11 @@ instant_build = yes
 		prerequisite = { focus = RCP_motorization_effort }
 		completion_reward = {
 			add_tech_bonus = {
-name = motorized_bonus
-ahead_reduction = 2
-uses = 1
-category = motorized_equipment
-}
+				name = motorized_bonus
+				ahead_reduction = 2
+				uses = 1
+				category = motorized_equipment
+			}
 		}
 	}
 
@@ -4771,35 +3987,35 @@ category = motorized_equipment
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -4811,21 +4027,19 @@ instant_build = yes
 		y = 8
 		cost = 8
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_nuclear_effort 
-			focus = RCP_rocket_effort 
+		prerequisite = {
+			focus = RCP_nuclear_effort
+			focus = RCP_rocket_effort
 		}
 		completion_reward = {
-			
-add_tech_bonus = {
-name = secret_bonus
-bonus = 1.0
-uses = 3
-category = electronics
-category = nuclear
-category = rocketry
-}
-
+			add_tech_bonus = {
+				name = secret_bonus
+				bonus = 1.0
+				uses = 3
+				category = electronics
+				category = nuclear
+				category = rocketry
+			}
 		}
 	}
 
@@ -4852,174 +4066,168 @@ category = rocketry
 		icon = GFX_focus_CZE_military_research_institute
 		x = 36
 		y = 8
-		cost = 25
+		cost = 30
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_armament_effort_v 
+		prerequisite = {
+			focus = RCP_armament_effort_v
 		}
-		prerequisite = { 
-			focus = RCP_military_industry_focus 
+		prerequisite = {
+			focus = RCP_military_industry_focus
 		}
 		ai_will_do = {
 			factor = 1
 		}
 		completion_reward = {
-			swap_ideas = { remove_idea = rcp_mils add_idea = rcp_mils_max } 
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = arms_factory
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 1
-add_building_construction = {
-type = arms_factory
-level = 1
-instant_build = yes
-}
-}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = arms_factory
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -5031,11 +4239,11 @@ instant_build = yes
 		y = 8
 		cost = 20
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_construction_effort_iii 
+		prerequisite = {
+			focus = RCP_construction_effort_iii
 		}
-		prerequisite = { 
-			focus = RCP_civilian_factory_focus 
+		prerequisite = {
+			focus = RCP_civilian_factory_focus
 		}
 		completion_reward = {
 			swap_ideas = { remove_idea = rcp_civ add_idea = build_good }
@@ -5052,22 +4260,18 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_extra_research_slot_ii }
 		available = {
-			
-has_war = yes
-is_in_faction = yes
-OR = {
-num_of_factories > 40
-any_other_country = {
-is_in_faction_with = ROOT
-num_of_factories > 40
-}
-}
-
+			has_war = yes
+			is_in_faction = yes
+			OR = {
+				num_of_factories > 40
+				any_other_country = {
+					is_in_faction_with = ROOT
+					num_of_factories > 40
+				}
+			}
 		}
 		completion_reward = {
-			
-add_research_slot = 1
-
+			add_research_slot = 1
 		}
 	}
 
@@ -5079,11 +4283,11 @@ add_research_slot = 1
 		y = 8
 		cost = 8
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_more_metals 
+		prerequisite = {
+			focus = RCP_more_metals
 		}
-		prerequisite = { 
-			focus = RCP_synthetic_oil__rubber 
+		prerequisite = {
+			focus = RCP_synthetic_oil__rubber
 		}
 		mutually_exclusive = { focus = RCP_export_goods }
 		ai_will_do = {
@@ -5095,7 +4299,7 @@ add_research_slot = 1
 	}
 
 
-	
+
 	#Focus for Export Goods
 	focus = {
 		id = RCP_export_goods
@@ -5104,11 +4308,11 @@ add_research_slot = 1
 		y = 8
 		cost = 8
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_more_metals 
+		prerequisite = {
+			focus = RCP_more_metals
 		}
-		prerequisite = { 
-			focus = RCP_synthetic_oil__rubber 
+		prerequisite = {
+			focus = RCP_synthetic_oil__rubber
 		}
 		mutually_exclusive = { focus = RCP_autarky }
 		ai_will_do = {
@@ -5116,11 +4320,11 @@ add_research_slot = 1
 		}
 		available = {
 			NOT = {
-OR = {
-has_government = fascism
-has_government = communism 
-}
-}
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
 		}
 		completion_reward = {
 			swap_ideas = { remove_idea = dig_2 add_idea = rcp_export }
@@ -5151,13 +4355,11 @@ has_government = communism
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_economy_for_the_army }
 		completion_reward = {
-			
-add_ideas = fasc_3
-
+			add_ideas = fasc_3
 		}
 	}
- 
-		#Focus for Imperial Army
+
+	#Focus for Imperial Army
 	focus = {
 		id = RCP_imperial_army
 		icon = GFX_goal_generic_allies_build_infantry
@@ -5174,7 +4376,7 @@ add_ideas = fasc_3
 		}
 	}
 
-		#Focus for Freedom without Democracy
+	#Focus for Freedom without Democracy
 	focus = {
 		id = RCP_freedom_without_democracy
 		icon = GFX_focus_generic_support_the_left_right
@@ -5188,7 +4390,7 @@ add_ideas = fasc_3
 		}
 		completion_reward = {
 			add_political_power = 200
-add_war_support = 0.15
+			add_war_support = 0.15
 		}
 	}
 
@@ -5236,15 +4438,13 @@ add_war_support = 0.15
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_enforce_loyalty }
 		completion_reward = {
-			
-add_ideas = political_commissars_focus
-add_political_power = 125
-
+			add_ideas = political_commissars_focus
+			add_political_power = 125
 		}
 	}
 
 
-		#Focus for Peasant Militias
+	#Focus for Peasant Militias
 	focus = {
 		id = RCP_peasant_militias
 		icon = GFX_focus_YUG_pan_slavic_congress
@@ -5257,8 +4457,8 @@ add_political_power = 125
 			add_ideas = commie_4
 		}
 	}
-	
-	
+
+
 	#Focus for Privatize Industries
 	focus = {
 		id = RCP_privatize_industries
@@ -5273,66 +4473,66 @@ add_political_power = 125
 		}
 		completion_reward = {
 			random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 3
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+					OR = {
+						is_in_home_area = yes
+						NOT = {
+							owner = {
+								any_owned_state = {
+									free_building_slots = {
+										building = industrial_complex
+										size > 0
+										include_locked = yes
+									}
+									is_in_home_area = yes
+								}
+							}
+						}
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			add_stability = -0.3
 		}
 	}
 
@@ -5352,8 +4552,8 @@ instant_build = yes
 			add_country_leader_trait = rcp_god_talker
 		}
 	}
-	
-	
+
+
 	#Focus for Police State
 	focus = {
 		id = RCP_police_state
@@ -5367,8 +4567,8 @@ instant_build = yes
 			swap_ideas = { remove_idea = mp_2 add_idea = mp_2_2 }
 		}
 	}
-	
-		#Focus for Concessions to the Aristocracy
+
+	#Focus for Concessions to the Aristocracy
 	focus = {
 		id = RCP_concessions_to_the_aristocracy
 		icon = GFX_goal_generic_major_alliance
@@ -5384,8 +4584,8 @@ instant_build = yes
 			add_ideas = rcp_ari_con
 		}
 	}
-	
-		#Focus for Neutrality Focus
+
+	#Focus for Neutrality Focus
 	focus = {
 		id = RCP_neutrality_focus
 		icon = GFX_goal_generic_neutrality_focus
@@ -5393,18 +4593,18 @@ instant_build = yes
 		y = 8
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_open_borders 
-			focus = RCP_private_military_companies 
-			focus = RCP_an_enlightened_centrist 
+		prerequisite = {
+			focus = RCP_open_borders
+			focus = RCP_private_military_companies
+			focus = RCP_an_enlightened_centrist
 		}
 		mutually_exclusive = { focus = RCP_interventionism_focus }
 		completion_reward = {
 			if = {
-limit = { NOT = { has_idea = neutrality_idea } }
-add_ideas = neutrality_idea
-}
-add_political_power = 125
+				limit = { NOT = { has_idea = neutrality_idea } }
+				add_ideas = neutrality_idea
+			}
+			add_political_power = 125
 		}
 	}
 
@@ -5416,21 +4616,21 @@ add_political_power = 125
 		y = 8
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_open_borders 
-			focus = RCP_private_military_companies 
+		prerequisite = {
+			focus = RCP_open_borders
+			focus = RCP_private_military_companies
 		}
 		mutually_exclusive = { focus = RCP_neutrality_focus }
 		completion_reward = {
 			if = {
-limit = { has_idea = neutrality_idea }
-remove_ideas = neutrality_idea
-}
-set_rule = { can_send_volunteers = yes }
-add_political_power = 125
+				limit = { has_idea = neutrality_idea }
+				remove_ideas = neutrality_idea
+			}
+			set_rule = { can_send_volunteers = yes }
+			add_political_power = 125
 		}
 	}
-	
+
 	#Focus for Reduce Mechanized Production Costs
 	focus = {
 		id = RCP_reduce_mechanized_production_costs
@@ -5439,11 +4639,11 @@ add_political_power = 125
 		y = 9
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_mechanization_effort 
+		prerequisite = {
+			focus = RCP_mechanization_effort
 		}
-		prerequisite = { 
-			focus = RCP_reduce_motorized_production_costs 
+		prerequisite = {
+			focus = RCP_reduce_motorized_production_costs
 		}
 		ai_will_do = {
 			factor = 1
@@ -5461,11 +4661,11 @@ add_political_power = 125
 		y = 9
 		cost = 6
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_mechanization_effort 
+		prerequisite = {
+			focus = RCP_mechanization_effort
 		}
-		prerequisite = { 
-			focus = RCP_improve_quality_of_motorized 
+		prerequisite = {
+			focus = RCP_improve_quality_of_motorized
 		}
 		ai_will_do = {
 			factor = 1
@@ -5476,7 +4676,7 @@ add_political_power = 125
 	}
 
 
- 
+
 
 	#Focus for Nuclear Arms Production
 	focus = {
@@ -5493,8 +4693,8 @@ add_political_power = 125
 		completion_reward = {
 			add_ideas = rcp_nukes
 		}
-	}   
- 
+	}
+
 	#Focus for Paramilitarism
 	focus = {
 		id = RCP_paramilitarism
@@ -5505,12 +4705,10 @@ add_political_power = 125
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_save_ethnic_minorities }
 		completion_reward = {
-			 
-add_ideas = paramilitarism_focus
- 
+			add_ideas = paramilitarism_focus
 		}
 	}
-    
+
 	#Focus for Define War Crimes
 	focus = {
 		id = RCP_define_war_crimes
@@ -5521,13 +4719,11 @@ add_ideas = paramilitarism_focus
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_racial_laws }
 		completion_reward = {
-			 
-add_ideas = fasc_4     
-
+			add_ideas = fasc_4
 		}
 	}
 
-	
+
 	#Focus for Civilise the Lesser Nations
 	focus = {
 		id = RCP_civilise_the_lesser_nations
@@ -5599,7 +4795,7 @@ add_ideas = fasc_4
 	}
 
 
-	
+
 	#Focus for Collectivization of Agriculture
 	focus = {
 		id = RCP_collectivization_of_agriculture
@@ -5614,71 +4810,10 @@ add_ideas = fasc_4
 		}
 		completion_reward = {
 			add_ideas = rcp_collectivization
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-} 
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
-
-random_owned_controlled_state = {
-limit = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-OR = {
-is_in_home_area = yes
-NOT = {
-owner = {
-any_owned_state = {
-free_building_slots = {
-building = industrial_complex
-size > 0
-include_locked = yes
-}
-is_in_home_area = yes
-}
-}
-}
-}
-}
-add_extra_state_shared_building_slots = 2
-add_building_construction = {
-type = industrial_complex
-level = 2
-instant_build = yes
-}
-}
 		}
 	}
-	
-	
+
+
 	#Focus for Peace through War
 	focus = {
 		id = RCP_peace_through_war
@@ -5695,9 +4830,9 @@ instant_build = yes
 			add_ideas = rcp_peace_war
 		}
 	}
-	
-	
-	
+
+
+
 	#Focus for Private Armies
 	focus = {
 		id = RCP_private_armies
@@ -5732,8 +4867,8 @@ instant_build = yes
 			add_ideas = rcp_holy_army
 		}
 	}
-	
-	
+
+
 	#Focus for Devotion to the State
 	focus = {
 		id = RCP_devotion_to_the_state
@@ -5779,9 +4914,7 @@ instant_build = yes
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_neutrality_focus }
 		completion_reward = {
-			
-add_ideas = deterrence
-
+			add_ideas = deterrence
 		}
 	}
 
@@ -5795,10 +4928,8 @@ add_ideas = deterrence
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_interventionism_focus }
 		completion_reward = {
-			
-add_ideas = volunteer_corps_focus
-add_ideas = foreign_expeditions_focus
-
+			add_ideas = volunteer_corps_focus
+			add_ideas = foreign_expeditions_focus
 		}
 	}
 
@@ -5813,16 +4944,12 @@ add_ideas = foreign_expeditions_focus
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_mechanization_effort }
 		completion_reward = {
-			
-
-add_tech_bonus = {
-name = armor_bonus
-bonus = 1.0
-uses = 2
-category = armor
-}
-
-
+			add_tech_bonus = {
+				name = armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
 		}
 	}
 
@@ -5863,8 +4990,8 @@ category = armor
 			add_ideas = rcp_any_cost
 		}
 	}
-	
-#Focus for For the Empire!
+
+	#Focus for For the Empire!
 	focus = {
 		id = RCP_for_the_empire
 		icon = GFX_goal_generic_major_war
@@ -5898,11 +5025,21 @@ category = armor
 		}
 		completion_reward = {
 			add_ideas = rcp_claims
+			capital_scope = {
+				every_neighbor_state = {
+					limit = { NOT = { is_owned_by = ROOT } }
+					add_claim_by = ROOT
+					every_neighbor_state = {
+						limit = { NOT = { is_owned_by = ROOT } }
+						add_claim_by = ROOT
+					}
+				}
+			}
 		}
 	}
 
 
-#Focus for Worker's Paradise
+	#Focus for Worker's Paradise
 	focus = {
 		id = RCP_workers_paradise
 		icon = GFX_focus_focus_fra_liberte_egalite_solidarite
@@ -5919,7 +5056,7 @@ category = armor
 		}
 	}
 
-#Focus for A Government without Government
+	#Focus for A Government without Government
 	focus = {
 		id = RCP_a_government_without_government
 		icon = GFX_goal_generic_neutrality_focus
@@ -5932,7 +5069,6 @@ category = armor
 			factor = 1
 		}
 		completion_reward = {
-			add_stability = 0.25
 			add_country_leader_trait = rcp_anarchy
 		}
 	}
@@ -5957,7 +5093,7 @@ category = armor
 		}
 	}
 
-	
+
 	#Focus for Permanent Revolution
 	focus = {
 		id = RCP_permanent_revolution
@@ -5973,7 +5109,7 @@ category = armor
 		completion_reward = {
 			add_ideas = rcp_rev
 		}
-	} 
+	}
 
 	#Focus for President? More like CEO
 	focus = {
@@ -5992,7 +5128,7 @@ category = armor
 		}
 	}
 
-	 
+
 
 	#Focus for Holy Wars
 	focus = {
@@ -6050,14 +5186,12 @@ category = armor
 		y = 10
 		cost = 8
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_volunteer_corps 
-			focus = RCP_deterrence 
+		prerequisite = {
+			focus = RCP_volunteer_corps
+			focus = RCP_deterrence
 		}
 		completion_reward = {
-			
-add_ideas = dem_1
-
+			add_ideas = dem_1
 		}
 	}
 
@@ -6085,11 +5219,11 @@ add_ideas = dem_1
 		y = 11
 		cost = 5
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_armor_effort 
+		prerequisite = {
+			focus = RCP_armor_effort
 		}
-		prerequisite = { 
-			focus = RCP_reduce_mechanized_production_costs 
+		prerequisite = {
+			focus = RCP_reduce_mechanized_production_costs
 		}
 		ai_will_do = {
 			factor = 1
@@ -6099,7 +5233,7 @@ add_ideas = dem_1
 		}
 	}
 
-#Focus for Quality Armor
+	#Focus for Quality Armor
 	focus = {
 		id = RCP_quality_armor
 		icon = GFX_focus_generic_license_production
@@ -6107,11 +5241,11 @@ add_ideas = dem_1
 		y = 11
 		cost = 8
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_armor_effort 
+		prerequisite = {
+			focus = RCP_armor_effort
 		}
-		prerequisite = { 
-			focus = RCP_improve_quality_of_mechanized 
+		prerequisite = {
+			focus = RCP_improve_quality_of_mechanized
 		}
 		ai_will_do = {
 			factor = 1
@@ -6120,8 +5254,8 @@ add_ideas = dem_1
 			swap_ideas = { remove_idea = rcp_qlt_2 add_idea = rcp_qlt_3 }
 		}
 	}
- 
-		#Focus for Why We Fight
+
+	#Focus for Why We Fight
 	focus = {
 		id = RCP_why_we_fight
 		icon = GFX_goal_generic_propaganda
@@ -6131,24 +5265,20 @@ add_ideas = dem_1
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_civilian_industry }
 		available = {
-			
-OR = { 
-threat > 0.35  
-has_defensive_war = yes 
-}
-
+			OR = {
+				threat > 0.35
+				has_defensive_war = yes
+			}
 		}
 		completion_reward = {
-			
-add_ideas = why_we_fight_focus
-custom_effect_tooltip = why_we_fight_effect
-hidden_effect = {
-if = {
-limit = { NOT = { has_idea = neutrality_idea } }
-set_rule = { can_create_factions = yes }
-}
-} 
-
+			add_ideas = why_we_fight_focus
+			custom_effect_tooltip = why_we_fight_effect
+			hidden_effect = {
+				if = {
+					limit = { NOT = { has_idea = neutrality_idea } }
+					set_rule = { can_create_factions = yes }
+				}
+			}
 		}
 	}
 
@@ -6177,31 +5307,31 @@ set_rule = { can_create_factions = yes }
 		y = 12
 		cost = 12
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_partisanism 
-			focus = RCP_at_any_cost 
-			focus = RCP_for_the_empire 
-			focus = RCP_territorial_claims 
-			focus = RCP_workers_paradise 
-			focus = RCP_a_government_without_government 
-			focus = RCP_socialist_science 
-			focus = RCP_permanent_revolution 
-			focus = RCP_president_more_like_ceo 
-			focus = RCP_holy_wars 
-			focus = RCP_expand_state_holdings 
-			focus = RCP_state_sponsored_crusades 
-			focus = RCP_why_we_fight 
-			focus = RCP_spread_freedom 
+		prerequisite = {
+			focus = RCP_partisanism
+			focus = RCP_at_any_cost
+			focus = RCP_for_the_empire
+			focus = RCP_territorial_claims
+			focus = RCP_workers_paradise
+			focus = RCP_a_government_without_government
+			focus = RCP_socialist_science
+			focus = RCP_permanent_revolution
+			focus = RCP_president_more_like_ceo
+			focus = RCP_holy_wars
+			focus = RCP_expand_state_holdings
+			focus = RCP_state_sponsored_crusades
+			focus = RCP_why_we_fight
+			focus = RCP_spread_freedom
 		}
 		completion_reward = {
 			add_ideas = ideological_fanaticism_focus
-set_rule = {
-can_create_factions = yes
-}
-hidden_effect = {
-set_rule = { can_use_kamikaze_pilots = yes }
-}
-custom_effect_tooltip = kamikaze_focus_tooltip
+			set_rule = {
+				can_create_factions = yes
+			}
+			hidden_effect = {
+				set_rule = { can_use_kamikaze_pilots = yes }
+			}
+			custom_effect_tooltip = kamikaze_focus_tooltip
 		}
 	}
 
@@ -6212,7 +5342,7 @@ custom_effect_tooltip = kamikaze_focus_tooltip
 		icon = GFX_goal_generic_occupy_start_war
 		x = 29
 		y = 4
-		cost = 5
+		cost = 10
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_bomber_focus }
 		ai_will_do = {
@@ -6235,11 +5365,11 @@ custom_effect_tooltip = kamikaze_focus_tooltip
 		y = 8
 		cost = 8
 		available_if_capitulated = yes
-		prerequisite = { 
-			focus = RCP_extra_research_slot_ii 
+		prerequisite = {
+			focus = RCP_extra_research_slot_ii
 		}
-		prerequisite = { 
-			focus = RCP_research_funding 
+		prerequisite = {
+			focus = RCP_research_funding
 		}
 		ai_will_do = {
 			factor = 1
@@ -6252,5 +5382,5 @@ custom_effect_tooltip = kamikaze_focus_tooltip
 
 
 
-#End of focuses 
- }
+	#End of focuses
+}

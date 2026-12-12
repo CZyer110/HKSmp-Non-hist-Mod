@@ -6,161 +6,193 @@ horst_host_country = {
 		name = GER
 		text = "GER_fascism"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = ITA
 		text = "ITA_fascism"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = ROM
 		text = "ROM_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = HUN
 		text = "HUN_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = BUL
 		text = "BUL_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = FIN
 		text = "FIN_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = ENG
 		text = "ENG_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = USA
 		text = "USA_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = CAN
 		text = "CAN_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = SAF
 		text = "SAF_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = RAJ
 		text = "RAJ_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = AST
 		text = "AST_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = JAP
 		text = "JAP_fascism"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = SOV
 		text = "SOV_communism"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = FRA
 		text = "FRA_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = SIA
 		text = "SIA_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = SPR
 		text = "SPR_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = BRA
 		text = "BRA_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = SWE
 		text = "SWE_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = SWI
 		text = "SWI_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = DEN
 		text = "DEN_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = YUG
 		text = "YUG_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = POL
 		text = "POL_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = CHI
 		text = "CHI_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = PRC
 		text = "PRC_communism"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = GRE
 		text = "GRE_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = AUS
 		text = "AUS_neutrality"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = CZE
 		text = "CZE_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = HOL
 		text = "HOL_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = HON
 		text = "HON_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = MON
 		text = "MON_communism"
 		desc = ""
+		allow_achievements = yes
 	}
 	option = {
 		name = BEL
 		text = "BEL_democratic"
 		desc = ""
+		allow_achievements = yes
 	}
 }
 hks_fast_conference = {
@@ -171,11 +203,19 @@ hks_fast_conference = {
 		name = fast_conference_on
 		text = fast_conference_on_text
 		desc = fast_conference_on_text_desc
+		allow_achievements = yes
+	}
+	option = {
+		name = fast_conference_full
+		text = fast_conference_full_text
+		desc = fast_conference_full_text_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = fast_conference_off
 		text = fast_conference_off_text
 		desc = fast_conference_off_text_desc
+		allow_achievements = yes
 	}
 }
 hks_sooo_optimisation = {
@@ -186,16 +226,19 @@ hks_sooo_optimisation = {
 		name = sooo_optimisation_on
 		text = sooo_optimisation_on_text
 		desc = sooo_optimisation_on_text_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = sooo_optimisation_hard
 		text = sooo_optimisation_hard_text
 		desc = sooo_optimisation_hard_text_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = sooo_optimisation_off
 		text = sooo_optimisation_off_text
 		desc = sooo_optimisation_off_text_desc
+		allow_achievements = yes
 	}
 }
 hks_specura_min = {
@@ -206,26 +249,31 @@ hks_specura_min = {
 		name = min_sp_10000
 		text = min_sp_10000_text
 		desc = min_sp_10000_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = min_sp_100
 		text = min_sp_100_text
 		desc = min_sp_100_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = min_sp_50
 		text = min_sp_50_text
 		desc = min_sp_50_desc
+		allow_achievements = yes
 	}
 	default = {
 		name = min_sp_24
 		text = min_sp_24_text
 		desc = min_sp_24_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = min_sp_0
 		text = min_sp_0_text
 		desc = min_sp_0_desc
+		allow_achievements = yes
 	}
 }
 
@@ -237,26 +285,31 @@ hks_specura_base_percent = {
 		name = base_percent_sp_10
 		text = base_percent_sp_10_text
 		desc = base_percent_sp_10_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = base_percent_sp_5
 		text = base_percent_sp_5_text
 		desc = base_percent_sp_5_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = base_percent_sp_2_5
 		text = base_percent_sp_2_5_text
 		desc = base_percent_sp_2_5_desc
+		allow_achievements = yes
 	}
 	default = {
 		name = base_percent_sp_1
 		text = base_percent_sp_1_text
 		desc = base_percent_sp_1_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = base_percent_sp_0
 		text = base_percent_sp_0_text
 		desc = base_percent_sp_0_desc
+		allow_achievements = yes
 	}
 }
 
@@ -268,15 +321,18 @@ hks_generic_focus = {
 		name = generic_focus_vanilla
 		text = generic_focus_vanilla_text
 		desc = generic_focus_vanilla_text_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = generic_focus_ethiopian
 		text = generic_focus_ethiopian_text
 		desc = generic_focus_ethiopian_text_desc
+		allow_achievements = yes
 	}
 	option = {
 		name = generic_focus_improved
 		text = generic_focus_improved_text
 		desc = generic_focus_improved_text_desc
+		allow_achievements = yes
 	}
 }

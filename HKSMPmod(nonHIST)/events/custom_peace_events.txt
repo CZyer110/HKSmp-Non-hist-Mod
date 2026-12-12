@@ -1,0 +1,75 @@
+add_namespace = custom_peace_evt
+country_event = {
+    id = custom_peace_evt.1
+    title = CUSTOM_PEACE_EVENT_TITLE
+    desc = CUSTOM_PEACE_PAUSE_DESC
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = CUSTOM_PEACE_OK
+        clr_country_flag = peace_drawer_navy
+        clr_country_flag = peace_drawer_reparations
+        clr_country_flag = peace_tab_navy
+        clr_country_flag = peace_tab_puppets
+        clr_country_flag = peace_action_annex_selected
+        clr_country_flag = peace_action_puppet_selected
+        clr_country_flag = peace_action_demil_selected
+        clr_country_flag = peace_action_transfer_selected
+        clr_country_flag = peace_action_ideology_selected
+        clr_country_flag = peace_puppet_selection_active
+        clr_country_flag = peace_select_all_check
+        clr_country_flag = peace_transfer_picker_open
+        clr_country_flag = peace_liberate_picker_open
+        clr_country_flag = peace_transfer_target_selected
+        clear_array = peace_transfer_target
+        clear_array = peace_transfer_targets
+        clear_array = peace_liberatable_countries
+        set_country_flag = peace_ui_open
+    }
+}
+country_event = {
+    id = custom_peace_evt.2
+    title = CUSTOM_PEACE_LOSER_TITLE
+    desc = CUSTOM_PEACE_LOSER_DESC
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = CUSTOM_PEACE_LOSER_ACK
+    }
+}
+country_event = {
+    id = custom_peace_evt.3
+    title = CUSTOM_PEACE_OBSERVER_TITLE
+    desc = CUSTOM_PEACE_OBSERVER_DESC
+    picture = GFX_report_event_generic_sign_treaty1
+    is_triggered_only = yes
+    option = {
+        name = CUSTOM_PEACE_OBSERVER_ACK
+    }
+}
+country_event = {
+    id = custom_peace_evt.10
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        while_loop_effect = {
+            limit = { check_variable = { peace_cic_reparations_expire_amount > 0 } }
+            add_offsite_building = { type = industrial_complex level = -1 }
+            subtract_from_variable = { peace_cic_reparations_expire_amount = 1 }
+        }
+        clr_country_flag = peace_cic_reparations_contract_active
+    }
+}
+country_event = {
+    id = custom_peace_evt.11
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        while_loop_effect = {
+            limit = { check_variable = { peace_mic_reparations_expire_amount > 0 } }
+            add_offsite_building = { type = arms_factory level = -1 }
+            subtract_from_variable = { peace_mic_reparations_expire_amount = 1 }
+        }
+        clr_country_flag = peace_mic_reparations_contract_active
+    }
+}

@@ -9,6 +9,9 @@ scripted_gui = {
             close_button_click = {
                 clr_country_flag = show_industry_ranking
             }
+			help_button_click = {
+                country_event = { id = country_status_help.1 }
+            }
         }
 
         dynamic_lists = {

@@ -1,0 +1,10 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_mapmode_buttons_deselected_small_custom_peace_map_mode"
+        texturefile = "gfx/interface/mapmode/custom_peace_mapmode_deselected.dds"
+    }
+    spriteType = {
+        name = "GFX_mapmode_buttons_selected_small_custom_peace_map_mode"
+        texturefile = "gfx/interface/mapmode/custom_peace_mapmode_selected.dds"
+    }
+}
