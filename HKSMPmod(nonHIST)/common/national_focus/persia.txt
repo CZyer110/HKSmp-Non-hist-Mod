@@ -124,7 +124,7 @@ focus_tree = {
 		icon = GFX_focus_PER_modernizing_iran
 		x = 50
 		y = 0
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -170,7 +170,7 @@ focus_tree = {
 		x = -8
 		y = 1
 		relative_position_id = PER_modernizing_iran
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -195,7 +195,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_adult_literacy
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -233,7 +233,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_national_museum
 		mutually_exclusive = { focus = PER_shiraz_university }
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -261,7 +261,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_national_museum
 		mutually_exclusive = { focus = PER_university_of_isfahan }
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -288,7 +288,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_university_of_isfahan
-		cost = 10
+		cost = 5
 
 		available = {
 			num_of_owned_factories > 25
@@ -314,7 +314,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = PER_modernizing_iran
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -336,7 +336,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_trans_iranian_railway
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -377,7 +377,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_trans_iranian_railway
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -409,7 +409,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_trans_iranian_railway
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -442,7 +442,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_tabriz_masshad
 		mutually_exclusive = { focus = PER_trains_from_britain }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			GER = {
@@ -514,7 +514,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_tehran_abbas
 		mutually_exclusive = { focus = PER_trains_from_germany }
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 5
@@ -587,7 +587,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_trains_from_germany
-		cost = 10
+		cost = 5
 		
 		available = {
 
@@ -636,7 +636,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_modernizing_iran
-		cost = 10
+		cost = 5
 		
 		available = {
 			#NOT = {
@@ -682,7 +682,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_white_revolution
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 0
@@ -705,7 +705,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_national_bank
-		cost = 10
+		cost = 5
 		
 
 		ai_will_do = {
@@ -728,7 +728,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_national_bank
-		cost = 10
+		cost = 5
 	
 
 		ai_will_do = {
@@ -788,7 +788,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_price_stabilization
-		cost = 5
+		cost = 2.5
 
 		available = {
 			NOT = {
@@ -825,7 +825,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_abolish_feudalism
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2
@@ -848,7 +848,7 @@ focus_tree = {
 		x = 7
 		y = 1
 		relative_position_id = PER_modernizing_iran
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -877,7 +877,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_rapid_industrialization
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -921,7 +921,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_tehran_power_plant
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -959,7 +959,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_develop_cities
-		cost = 10
+		cost = 5
 
 		available = {
 			num_of_owned_factories > 30
@@ -988,7 +988,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_rapid_industrialization
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 5
@@ -1029,7 +1029,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_develop_oil_fields
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 5
@@ -1059,7 +1059,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_form_oil_company
 		mutually_exclusive = { focus = PER_profit_from_war }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1083,7 +1083,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_form_oil_company
 		mutually_exclusive = { focus = PER_oil_baron }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -1116,7 +1116,7 @@ focus_tree = {
 		x = 0
 		y = 6
 		relative_position_id = PER_modernizing_iran
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -1149,7 +1149,7 @@ focus_tree = {
 		x = 29
 		y = 0
 		relative_position_id = PER_modernizing_iran
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -1194,7 +1194,7 @@ focus_tree = {
 		x = -6
 		y = 1
 		relative_position_id = PER_restructure_army
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 0
@@ -1259,7 +1259,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = PER_restructure_army
-		cost = 10
+		cost = 5
 		
 		available = {
 			any_owned_state = {
@@ -1321,7 +1321,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_military_facilities
 		mutually_exclusive = { focus = PER_german_tanks }
-		cost = 10
+		cost = 5
 		
 		available = {
 			CZE = {
@@ -1375,7 +1375,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_military_facilities
 		mutually_exclusive = { focus = PER_czech_tanks }
-		cost = 10
+		cost = 5
 		
 		available = {
 			GER = {
@@ -1428,7 +1428,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_czech_tanks
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -1450,7 +1450,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_czech_tanks
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -1477,7 +1477,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_reverse_engineer_tanks
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1512,7 +1512,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_establish_tehran_armor
-		cost = 10
+		cost = 5
 
 		available = {
 			any_owned_state = {
@@ -1589,7 +1589,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_future_of_war
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -1619,7 +1619,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_restructure_army
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -1658,7 +1658,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_foreign_retraining
 		mutually_exclusive = { focus = PER_swedish_artillery }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1692,7 +1692,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_bolster_infantry
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1731,7 +1731,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_establish_motor_arms
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1765,7 +1765,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_foreign_retraining
 		mutually_exclusive = { focus = PER_bolster_infantry }
-		cost = 10
+		cost = 5
 		
 		available = {
 			SWE = {
@@ -1818,7 +1818,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_swedish_artillery
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1862,7 +1862,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_increase_heavy_arms
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1889,7 +1889,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_bolster_infantry
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1922,7 +1922,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_develop_qorkhaneh
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -1945,7 +1945,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_desert_training
 		mutually_exclusive = { focus = PER_military_excellency }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1968,7 +1968,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_train_tank_commanders
 		mutually_exclusive = { focus = PER_every_man_serves }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -1992,7 +1992,7 @@ focus_tree = {
 		x = 11
 		y = 1
 		relative_position_id = PER_restructure_army
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2016,7 +2016,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_special_units
-		cost = 5
+		cost = 2.5
 
 		bypass = {
 			
@@ -2073,7 +2073,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_form_savak
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2135,7 +2135,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_form_savak
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2167,7 +2167,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_special_units
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2192,53 +2192,8 @@ focus_tree = {
 			}
 			ELSE = {
 				custom_effect_tooltip = PER_modify_special_forces_ns_intro
-				if = {
-					limit = {
-						has_game_rule = {
-							rule = hks_specura_base_percent
-							option = base_percent_sp_10
-						}
-					}
-					add_to_variable = { 
-						PER_special_units_special_forces = 0.2
-						tooltip = special_forces_cap_tt 
-					}	
-				}
-				if = {
-					limit = {
-						has_game_rule = {
-							rule = hks_specura_base_percent
-							option = base_percent_sp_5
-						}
-					}
-					add_to_variable = { 
-						PER_special_units_special_forces = 0.1
-						tooltip = special_forces_cap_tt 
-					}
-				}
-				if = {
-					limit = {
-						has_game_rule = {
-							rule = hks_specura_base_percent
-							option = base_percent_sp_2_5
-						}
-					}
-					add_to_variable = { 
-						PER_special_units_special_forces = 0.03
-						tooltip = special_forces_cap_tt 
-					}
-				}
-				if = {
-					limit = {
-						has_game_rule = {
-							rule = hks_specura_base_percent
-							option = base_percent_sp_1
-						}
-					}
-					add_to_variable = { 
-						PER_special_units_special_forces = 0.015
-						tooltip = special_forces_cap_tt 
-					}
+				add_to_variable = {
+					PER_special_units_special_forces = 	0.1 tooltip = special_forces_cap_tt
 				}
 				add_to_variable = {
 					PER_spec_force_training = -0.1 	tooltip = special_forces_training_time_factor_tt
@@ -2254,7 +2209,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_special_forces_program
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2299,7 +2254,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_special_forces_program
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_completed_focus = PER_establish_special_unit
@@ -2349,7 +2304,7 @@ focus_tree = {
 		x = 0
 		y = 3
 		relative_position_id = PER_special_units
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -2381,7 +2336,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_import_rocketry
-		cost = 10
+		cost = 5
 		
 		available = {
 	
@@ -2462,7 +2417,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_import_rocketry
-		cost = 10
+		cost = 5
 
 		available = {
 			#PER = {
@@ -2477,7 +2432,7 @@ focus_tree = {
 					target = ROOT
 					value > 69
 				}
-				has_completed_focus = USA_manhattan_project 
+				has_completed_focus = the_manhattan_project
 			}
 		}
 
@@ -2510,7 +2465,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_negotiate_with_america
-		cost = 10
+		cost = 5
 
 		available = {
 			num_of_owned_factories > 50
@@ -2587,7 +2542,7 @@ focus_tree = {
 		x = 51
 		y = 0
 		relative_position_id = PER_modernizing_iran
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2625,7 +2580,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = PER_establish_airforce
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2651,7 +2606,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_pilot_training
 		mutually_exclusive = { focus = PER_luftwaffe_planes }
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2728,7 +2683,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_pilot_training
 		mutually_exclusive = { focus = PER_raf_planes }
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2809,7 +2764,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_raf_planes
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -2837,7 +2792,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_luftwaffe_planes
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -2861,7 +2816,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_establish_air_academy
 		mutually_exclusive = { focus = PER_battlefield_support focus = PER_air_superiority }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -2889,7 +2844,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_establish_air_academy
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			#NOT = {
@@ -2927,7 +2882,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_establish_airforce
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -2971,7 +2926,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_construct_air_bases
-		cost = 10
+		cost = 5
 
 		available = {
 		
@@ -3003,7 +2958,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_construct_air_bases
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 0
@@ -3038,7 +2993,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = PER_anti_air_research
 		mutually_exclusive = { focus = PER_battlefield_support focus = PER_strategic_bombing }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -3070,7 +3025,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = PER_anti_air_research
 		mutually_exclusive = { focus = PER_strategic_bombing focus = PER_air_superiority }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -3101,7 +3056,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_battlefield_support
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 0
@@ -3140,7 +3095,7 @@ focus_tree = {
 		x = 59
 		y = 0
 		relative_position_id = PER_modernizing_iran
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -3193,7 +3148,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_establish_the_navy
-		cost = 10
+		cost = 5
 		
 		available = {
 			ITA = {
@@ -3258,7 +3213,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_officers_to_italy
 		mutually_exclusive = { focus = PER_bolster_the_caspian }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -3300,7 +3255,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_establish_the_navy
-		cost = 10
+		cost = 5
 		
 		available = {
 			any_owned_state = {
@@ -3363,7 +3318,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_construct_naval_bases
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -3385,7 +3340,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_construct_naval_bases
 		mutually_exclusive = { focus = PER_persian_gulf_fleet }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -3425,7 +3380,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_persian_gulf_fleet
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3448,7 +3403,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_purchase_foreign_ships
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3498,7 +3453,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_found_iranian_shipyards
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3555,7 +3510,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_dockyards
 		mutually_exclusive = { focus = PER_expert_raiders }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3578,7 +3533,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_dockyards
 		mutually_exclusive = { focus = PER_merchant_navy }
-		cost = 10
+		cost = 5
 		
 		ai_will_do = {
 			factor = 10
@@ -3610,7 +3565,7 @@ focus_tree = {
 		y = 0
 		relative_position_id = PER_modernizing_iran
 		mutually_exclusive = { focus = PER_rally_the_reformers }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -3683,7 +3638,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_the_pahlavi_imperium
 		mutually_exclusive = { focus = PER_legacy_of_greatness }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -3745,7 +3700,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_the_pahlavi_imperium
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = {
@@ -3809,7 +3764,7 @@ focus_tree = {
 		x = -5
 		y = 1
 		relative_position_id = PER_stand_with_giants
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -3857,7 +3812,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_increase_education_funding
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -3891,7 +3846,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = PER_stand_with_giants
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -3927,7 +3882,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_stand_with_giants
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -3990,7 +3945,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_stand_with_giants
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -4058,7 +4013,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_persian_german_trade
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4123,7 +4078,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_increase_military_funding
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4170,7 +4125,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = PER_royal_visit_germany
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -4220,7 +4175,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_wether_the_storm
 		mutually_exclusive = { focus = PER_stand_our_ground }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4265,7 +4220,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_question_of_resources
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -4410,7 +4365,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_question_of_resources
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -4446,7 +4401,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_plant_resistance_cells
-		cost = 5
+		cost = 2.5
 		
 		available = {	
 			has_government = neutrality
@@ -4511,7 +4466,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_preemptive_strike
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4576,7 +4531,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_wether_the_storm
 		mutually_exclusive = { focus = PER_question_of_resources }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4624,7 +4579,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_stand_our_ground
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -4676,7 +4631,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_stand_our_ground
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -4728,7 +4683,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_bolster_civilian_industry
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4771,7 +4726,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_preparatory_mobilization
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -4808,7 +4763,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_we_will_survive
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_war_with_major = no
@@ -4950,7 +4905,7 @@ focus_tree = {
 		prerequisite = { focus = PER_fight_for_iran }
 		mutually_exclusive =  { focus = PER_dig_and_defend }
 		relative_position_id = PER_fight_for_iran
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5014,7 +4969,7 @@ focus_tree = {
 		prerequisite = { focus = PER_fight_for_iran }
 		mutually_exclusive =  { focus = PER_force_them_back }
 		relative_position_id = PER_fight_for_iran
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5077,7 +5032,7 @@ focus_tree = {
 		prerequisite = { focus = PER_force_them_back }
 		mutually_exclusive = { focus = PER_push_to_mountains }
 		relative_position_id = PER_force_them_back
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5127,7 +5082,7 @@ focus_tree = {
 		prerequisite = { focus = PER_force_them_back }
 		mutually_exclusive = { focus = PER_push_to_deserts }
 		relative_position_id = PER_force_them_back
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5180,7 +5135,7 @@ focus_tree = {
 		prerequisite = { focus = PER_dig_and_defend }
 		mutually_exclusive = { focus = PER_secure_coastline }
 		relative_position_id = PER_dig_and_defend
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			266 = {
@@ -5240,7 +5195,7 @@ focus_tree = {
 		prerequisite = { focus = PER_dig_and_defend }
 		mutually_exclusive = { focus = PER_capital_protect }
 		relative_position_id = PER_dig_and_defend
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5299,7 +5254,7 @@ focus_tree = {
 		prerequisite = { focus = PER_push_to_deserts focus = PER_push_to_mountains }
 		mutually_exclusive = { focus = PER_force_white_peace }
 		relative_position_id = PER_push_to_deserts
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5369,7 +5324,7 @@ focus_tree = {
 		prerequisite = { focus = PER_push_to_deserts focus = PER_push_to_mountains }
 		mutually_exclusive = { focus = PER_demand_war_reparations }
 		relative_position_id = PER_push_to_deserts
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5421,7 +5376,7 @@ focus_tree = {
 		prerequisite = { focus = PER_capital_protect focus = PER_secure_coastline }
 		mutually_exclusive = { focus = PER_push_negotiations }
 		relative_position_id = PER_capital_protect
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5517,7 +5472,7 @@ focus_tree = {
 		prerequisite = { focus = PER_capital_protect focus = PER_secure_coastline }
 		mutually_exclusive = { focus = PER_swear_fealty }
 		relative_position_id = PER_capital_protect
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_defensive_war = yes
@@ -5572,7 +5527,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_swear_fealty
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5603,6 +5558,11 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 0
+			# Opens the way to Azadi once the world war is over
+			modifier = {
+				IRQ_PER_should_seek_independence = yes
+				add = 100
+			}
 		}
 
 		search_filters = {
@@ -5626,7 +5586,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_rebuilding_iran
 		mutually_exclusive = { focus = PER_azadi }
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5644,6 +5604,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 5
+			modifier = {
+				IRQ_PER_should_seek_independence = yes
+				factor = 0
+			}
 		}
 
 		search_filters = {
@@ -5667,7 +5631,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = PER_declare_loyalty_to_britain
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5714,7 +5678,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_declare_loyalty_to_britain
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5752,7 +5716,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_declare_loyalty_to_britain
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5812,7 +5776,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_invite_british_investors
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5873,7 +5837,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_our_place_in_empire
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = {
@@ -5920,7 +5884,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_rebuilding_iran
 		mutually_exclusive = { focus = PER_declare_loyalty_to_britain }
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5968,7 +5932,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_azadi
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -5986,6 +5950,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 20
+			modifier = {
+				IRQ_PER_should_seek_independence = yes
+				add = 80
+			}
 		}
 
 		search_filters = {
@@ -6012,7 +5980,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_azadi
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -6113,7 +6081,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_reinforce_iranian_identity
-		cost = 10
+		cost = 5
 		
 		available = {
 			PER = {
@@ -6131,6 +6099,10 @@ focus_tree = {
 
 		ai_will_do = {
 			factor = 0
+			modifier = {
+				IRQ_PER_should_seek_independence = yes
+				add = 100
+			}
 		}
 
 		search_filters = {
@@ -6160,7 +6132,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_iran_for_iranians
-		cost = 10
+		cost = 5
 		
 		available = {
 			765 = {
@@ -6223,7 +6195,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_the_pahlavi_imperium
 		mutually_exclusive = { focus = PER_stand_with_giants }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -6286,7 +6258,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_legacy_of_greatness
 		mutually_exclusive = { focus = PER_root_out_conspiracies }
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6337,7 +6309,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_legacy_of_greatness
 		mutually_exclusive = { focus = PER_assassinate_reza_shah }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -6378,7 +6350,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_assassinate_reza_shah
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6416,7 +6388,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_his_fathers_footsteps
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6448,7 +6420,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_third_persian_empire
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6488,7 +6460,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_choose_a_shahbanu
 		mutually_exclusive = { focus = PER_emperor_for_people }
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -6531,7 +6503,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_choose_a_shahbanu
 		mutually_exclusive = { focus = PER_embrace_opulence }
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -6581,7 +6553,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_embrace_opulence
-		cost = 5
+		cost = 2.5
 
 		available = {
 			has_government = neutrality
@@ -6637,7 +6609,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_emperor_for_people
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6675,7 +6647,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_root_out_conspiracies
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -6720,7 +6692,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_absolute_monarchy
-		cost = 5
+		cost = 2.5
 		
 		allow_branch = {
 
@@ -6752,7 +6724,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_first_iranian_empire
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -6806,7 +6778,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_take_regional_tour
 		mutually_exclusive = { focus = PER_embrace_industrial_powers }
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -6846,7 +6818,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_take_regional_tour
 		mutually_exclusive = { focus = PER_limit_foreign_influence }
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6899,7 +6871,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_limit_foreign_influence
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -6953,7 +6925,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_embrace_industrial_powers
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -6991,7 +6963,7 @@ focus_tree = {
 		x = -2
 		y = 2
 		relative_position_id = PER_subserviant_to_noone
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -7046,7 +7018,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_third_persian_empire
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -7076,7 +7048,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_shahanshah
-		cost = 5
+		cost = 2.5
 
 		available = {
 			has_government = neutrality
@@ -7182,7 +7154,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_rally_ancient_history
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -7212,7 +7184,7 @@ focus_tree = {
 		x = 5
 		y = 1
 		relative_position_id = PER_legacy_of_greatness
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -7246,7 +7218,7 @@ focus_tree = {
 		x = 10
 		y = 1
 		relative_position_id = PER_legacy_of_greatness
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -7280,7 +7252,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_assessing_the_opposition
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -7317,7 +7289,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_the_unification_initiative
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -7343,7 +7315,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_the_unification_initiative
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 15
@@ -7370,7 +7342,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_clamp_kurdish_dissidence
 		mutually_exclusive = { focus = PER_venerate_islam focus = PER_revive_old_ways }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 20
@@ -7413,7 +7385,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_clamp_kurdish_dissidence
 		mutually_exclusive = { focus = PER_state_atheism focus = PER_revive_old_ways }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 15
@@ -7458,7 +7430,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_clamp_kurdish_dissidence
 		mutually_exclusive = { focus = PER_state_atheism focus = PER_venerate_islam }
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -7499,7 +7471,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = PER_assessing_the_opposition
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 25
@@ -7544,7 +7516,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_imperial_expansionism
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -7611,7 +7583,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_imperial_expansionism
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 30
@@ -7679,7 +7651,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = PER_tehran_moscow_pact
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -7744,7 +7716,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = PER_tehran_moscow_pact
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -7810,7 +7782,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_demand_iraqi_territory
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -7844,7 +7816,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_war_plan_darius
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -7906,7 +7878,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_war_plan_darius
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = AFG
 		
 		available = {
@@ -7976,7 +7948,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_foothold_in_indus
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = RAJ
 		
 		available = {
@@ -8043,7 +8015,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_invasion_of_india
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -8082,7 +8054,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_demand_iraqi_territory
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -8116,7 +8088,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_war_plan_xerxes
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = TUR
 		
 		available = {
@@ -8182,7 +8154,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_reclaim_turkish_peninsula
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -8213,7 +8185,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_reclaim_turkish_peninsula
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -8269,7 +8241,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_clash_of_titans
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -8306,7 +8278,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_demand_afghan_territory
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -8340,7 +8312,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_war_plan_cambyses
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = IRQ
 		
 		available = {
@@ -8408,7 +8380,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_war_plan_cambyses
-		cost = 10
+		cost = 5
 		will_lead_to_war_with = SYR
 		will_lead_to_war_with = LEB
 		
@@ -8528,7 +8500,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_path_through_iraq
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = JOR
 		will_lead_to_war_with = PAL
 		will_lead_to_war_with = EGY
@@ -8710,7 +8682,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_march_to_nile
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -8745,7 +8717,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_embrace_industrial_powers
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -8794,7 +8766,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_stand_with_germany
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -8835,7 +8807,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_align_with_axis
-		cost = 10
+		cost = 5
 
 		allow_branch = {
 
@@ -8868,7 +8840,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_align_with_axis
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -8960,7 +8932,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_spoils_of_war
-		cost = 5
+		cost = 2.5
 
 		allow_branch = {
 
@@ -9066,7 +9038,7 @@ focus_tree = {
 		y = 0
 		relative_position_id = PER_modernizing_iran
 		mutually_exclusive = { focus = PER_the_pahlavi_imperium }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -9252,7 +9224,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_rally_the_reformers
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_country_flag = PER_opposition_hq_established
@@ -9304,7 +9276,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_rally_the_reformers
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_country_flag = PER_opposition_hq_established
@@ -9346,7 +9318,7 @@ focus_tree = {
 			custom_effect_tooltip = PER_propagate_political_literature_tt
 			hidden_effect = {
 				set_variable = {
-					ROOT.PER_opposition_increment_cost = 20
+					ROOT.PER_opposition_increment_cost = 2.50
 				}
 				set_variable = {
 					ROOT.PER_opposition_decision_cost = ROOT.PER_opposition_increment_cost
@@ -9436,7 +9408,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_stage_mass_protests
 		mutually_exclusive = { focus = PER_united_progressive_parties focus = PER_iranian_culture }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			#democratic > 0.35
@@ -9501,7 +9473,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_rally_behind_mosaddegh
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -9547,7 +9519,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_rally_behind_mosaddegh
 		mutually_exclusive = { focus = PER_embrace_national_front}
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			democratic > 0.25
@@ -9592,7 +9564,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_constitutional_monarchy
-		cost = 10
+		cost = 5
 		
 		available = {
 
@@ -9674,7 +9646,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_embrace_national_front
-		cost = 10
+		cost = 5
 		
 		available = {
 
@@ -9768,7 +9740,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_constitutional_monarchy
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			#has_dynamic_modifier = { modifier = PER_opposition_modifier }
@@ -9823,7 +9795,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_force_abdication
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = democratic
@@ -9881,7 +9853,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_free_elections
 		mutually_exclusive = { focus = PER_islamic_restoration }
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -9925,7 +9897,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_free_elections
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -9967,7 +9939,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_islamic_restoration
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -10002,7 +9974,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = PER_free_elections
-		cost = 10
+		cost = 5
 		
 		available = {
 			controls_state = 266 #Tehran
@@ -10043,7 +10015,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_continue_westernization
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -10077,7 +10049,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_continue_westernization
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -10115,7 +10087,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_royal_college_funding
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = democratic
@@ -10174,7 +10146,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_royal_college_funding
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -10247,7 +10219,7 @@ focus_tree = {
 		x = 0
 		y = 3
 		relative_position_id = PER_free_elections
-		cost = 10
+		cost = 5
 		
 		available = {
 			OR = {
@@ -10309,7 +10281,7 @@ focus_tree = {
 		x = -3
 		y = 3
 		relative_position_id = PER_free_elections
-		cost = 10
+		cost = 5
 		
 		available = {
 			OR = {
@@ -10381,7 +10353,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_oil_production
 		mutually_exclusive = { focus = PER_increase_oil_sales }
-		cost = 10
+		cost = 5
 		
 		available = {
 			OR = {
@@ -10445,7 +10417,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_nationalize_oil_fields
-		cost = 10
+		cost = 5
 		
 		available = {
 			#has_government = democratic
@@ -10530,7 +10502,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_expand_oil_production
 		mutually_exclusive = { focus = PER_nationalize_oil_fields }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = democratic
@@ -10576,7 +10548,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_increase_oil_sales
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_subject = no
@@ -10684,7 +10656,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_request_membership_allies
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = democratic
@@ -10736,7 +10708,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_request_membership_allies
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = democratic
@@ -10788,7 +10760,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_secure_iraq
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = democratic
@@ -10980,7 +10952,7 @@ focus_tree = {
 		x = -8
 		y = 1
 		relative_position_id = PER_stage_mass_protests
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			
@@ -11065,7 +11037,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_united_progressive_parties
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -11129,7 +11101,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_reach_to_seperatists
 		mutually_exclusive = { focus = PER_elevate_the_iran_party }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -11174,7 +11146,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_strengthen_the_tudeh
-		cost = 10
+		cost = 5
 		
 		available = {
 			communism > 0.35
@@ -11264,7 +11236,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = PER_strengthen_the_tudeh
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -11388,7 +11360,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_soviet_alignment
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_in_faction_with = SOV
@@ -11439,7 +11411,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = PER_reach_to_seperatists
 		mutually_exclusive = { focus = PER_strengthen_the_tudeh }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -11478,7 +11450,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = PER_elevate_the_iran_party
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_civil_war = no
@@ -11635,7 +11607,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_appease_the_seperatists
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = communism
@@ -11671,7 +11643,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_communist_education_reform
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = communism
@@ -11714,7 +11686,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_the_new_economy
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -11770,7 +11742,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_the_new_economy
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -11849,7 +11821,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_workers_army
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -11907,7 +11879,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_the_peoples_airforce
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -11959,7 +11931,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_the_peoples_airforce
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -12010,7 +11982,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_communist_basic_plane_design
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = communism
@@ -12141,7 +12113,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_communist_basic_plane_design
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -12196,7 +12168,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_workers_army
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -12250,7 +12222,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_the_peoples_navy
-		cost = 5
+		cost = 2.5
 		
 		available = {	
 			has_government = communism
@@ -12309,7 +12281,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_the_peoples_navy
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -12362,7 +12334,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_communist_naval_designs
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = communism
@@ -12441,7 +12413,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = PER_elevate_the_iran_party
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -12508,7 +12480,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_iranian_socialism
-		cost = 5
+		cost = 2.5
 		available = {
 			has_government = communism
 		}
@@ -12537,7 +12509,7 @@ focus_tree = {
 		x = 5
 		y = 2
 		relative_position_id = PER_the_new_economy
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_subject = no
@@ -12566,7 +12538,7 @@ focus_tree = {
 					has_government = communism
 				}
 				create_intelligence_agency = {
-					name = "People’s Protection Bureau"
+					name = "PeopleвЂ™s Protection Bureau"
 					icon = GFX_intelligence_agency_logo_generic_9
 				}
 			}
@@ -12592,7 +12564,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_international_solidarity
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = AFG
 		available = {
 			is_subject = no
@@ -12632,7 +12604,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_communist_afghanistan_intervention
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_subject = no
@@ -12667,7 +12639,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_international_solidarity
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -12737,7 +12709,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_communist_destabilize_iraq
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -12768,7 +12740,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_revolution_in_the_gulf
-		cost = 10
+		cost = 5
 		will_lead_to_war_with = ENG
 		available = {
 			is_subject = no
@@ -12852,7 +12824,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_hormuz_crisis
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_subject = no
@@ -12917,7 +12889,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_appease_the_seperatists
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = communism
@@ -12957,7 +12929,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_appease_the_seperatists
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = communism
@@ -13007,7 +12979,7 @@ focus_tree = {
 		y = 1
 		x = -1
 		relative_position_id = PER_iranian_industrialization
-		cost = 10
+		cost = 5
 
 		available = {
 
@@ -13031,7 +13003,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_elevate_the_iran_party
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = communism
@@ -13086,7 +13058,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_iranian_revolutionary_vanguard
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -13110,7 +13082,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = PER_industrial_aid
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -13168,7 +13140,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_industrial_aid
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -13224,7 +13196,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_soviet_iranian_oil_collaboration
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -13248,7 +13220,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_comintern_research_collaboration
-		cost = 10
+		cost = 5
 		
 		available = {
 
@@ -13295,7 +13267,7 @@ focus_tree = {
 		relative_position_id = PER_stage_mass_protests
 		prerequisite = { focus = PER_stage_mass_protests focus = PER_propagate_political_literature }
 		mutually_exclusive = { focus = PER_rally_behind_mosaddegh focus = PER_united_progressive_parties }
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			#fascism > 0.3
@@ -13376,7 +13348,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_iranian_culture
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -13430,7 +13402,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = PER_iranian_culture
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_civil_war = no
@@ -13471,7 +13443,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = PER_iranian_culture
-		cost = 5
+		cost = 2.5
 		
 		available = {
 
@@ -13550,7 +13522,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_brown_shirts
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			fascism > 0.3
@@ -13725,7 +13697,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_march_on_saadabad
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_civil_war = no
@@ -13766,7 +13738,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_march_on_saadabad
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_civil_war = no
@@ -13798,7 +13770,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = PER_roll_back_reforms
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = fascism
@@ -13838,7 +13810,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_roll_back_reforms
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = fascism 
@@ -13899,7 +13871,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_form_savama
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -13945,7 +13917,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = PER_form_savama
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -13983,7 +13955,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_fascist_secularism
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -14027,7 +13999,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_roll_back_reforms
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = fascism
@@ -14085,7 +14057,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_iran_first
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			is_subject = no
@@ -14135,7 +14107,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_intervene_in_central_asia
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = fascism
@@ -14192,7 +14164,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_proclaim_greater_iran
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -14286,7 +14258,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_proclaim_greater_iran
-		cost = 5
+		cost = 2.5
 		available = {
 			has_government = fascism
 			SAU = {
@@ -14353,7 +14325,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = PER_proclaim_greater_iran
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -14397,7 +14369,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = PER_fascist_reach_out_to_germany
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -14448,7 +14420,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = PER_fascist_reach_out_to_japan
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism
@@ -14497,7 +14469,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_fascist_attack_turkey
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = fascism
@@ -14567,7 +14539,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = PER_intervention_in_iraq
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = fascism

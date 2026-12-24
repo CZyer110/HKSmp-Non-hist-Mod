@@ -33,7 +33,7 @@ focus_tree = {
 		x = 3
 		y = 0
 
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10		
@@ -68,7 +68,7 @@ focus_tree = {
 		x = 14
 		y = 7
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_defense_act }
 		relative_position_id = SWE_defense_act
 		mutually_exclusive = { focus = SWE_continue_the_second_industrial_revolution }
@@ -142,7 +142,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_defense_act }
 		relative_position_id = SWE_defense_act
 		
@@ -201,7 +201,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_urbanization }
 		relative_position_id = SWE_urbanization
 		
@@ -240,7 +240,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_urbanization }
 		relative_position_id = SWE_urbanization
 		
@@ -285,7 +285,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_work_projects_for_the_unemployed focus = SWE_hygenic_housing }
 		relative_position_id = SWE_hygenic_housing
 		mutually_exclusive = { focus = SWE_defense_above_all }
@@ -339,7 +339,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_work_projects_for_the_unemployed focus = SWE_hygenic_housing }
 		relative_position_id = SWE_work_projects_for_the_unemployed
 		mutually_exclusive = { focus = SWE_individual_liberty_and_prosperity_for_all }
@@ -392,7 +392,7 @@ focus_tree = {
 		x = -17
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_defense_act }
 		relative_position_id = SWE_defense_act
 		
@@ -436,7 +436,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -483,7 +483,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_standardize_equipment }
 		relative_position_id = SWE_standardize_equipment
 		
@@ -534,7 +534,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_volvo }
 		relative_position_id = SWE_volvo
 
@@ -584,7 +584,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_volvo }
 		relative_position_id = SWE_volvo
 
@@ -631,7 +631,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -686,7 +686,7 @@ focus_tree = {
 		x = 4
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -751,7 +751,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_sieze_landsverk focus = SWE_allow_landsverk_to_operate }
 		relative_position_id = SWE_sieze_landsverk
 		#mutually_exclusive = { focus = SWE_the_old_enemy_stirs }
@@ -784,7 +784,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_aquire_modern_panzers focus = SWE_ring_a_ding_ding }
 		relative_position_id = SWE_aquire_modern_panzers
 		mutually_exclusive = { focus = SWE_kp_bill }
@@ -860,7 +860,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_aquire_modern_panzers focus = SWE_ring_a_ding_ding }
 		relative_position_id = SWE_ring_a_ding_ding
 		mutually_exclusive = { focus = SWE_lynx_winter_armored_cars }
@@ -906,7 +906,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_individual_liberty_and_prosperity_for_all focus = SWE_defense_above_all }
 		relative_position_id = SWE_individual_liberty_and_prosperity_for_all
 		mutually_exclusive = { focus = SWE_privately_managed_holidays }
@@ -939,7 +939,7 @@ focus_tree = {
 		x = 4
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_individual_liberty_and_prosperity_for_all focus = SWE_defense_above_all}
 		relative_position_id = SWE_individual_liberty_and_prosperity_for_all
 		mutually_exclusive = { focus = SWE_paid_holidays }
@@ -973,7 +973,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_urbanization }
 		relative_position_id = SWE_urbanization
 		
@@ -1038,7 +1038,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_paid_holidays focus = SWE_privately_managed_holidays }
 		relative_position_id = SWE_paid_holidays
 		mutually_exclusive = { focus = 	SWE_reject_saltsjobaden }
@@ -1079,7 +1079,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_saltsjobaden_agreement }
 		relative_position_id = SWE_saltsjobaden_agreement
 		
@@ -1114,7 +1114,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_paid_holidays focus = SWE_privately_managed_holidays }
 		relative_position_id = SWE_privately_managed_holidays
 		mutually_exclusive = { focus = 	SWE_saltsjobaden_agreement }
@@ -1156,7 +1156,7 @@ focus_tree = {
 		x = -8
 		y = 7
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_defense_act }
 		relative_position_id = SWE_defense_act
 		mutually_exclusive = { focus = SWE_the_old_enemy_stirs }
@@ -1196,7 +1196,7 @@ focus_tree = {
 		x = -4
 		y = 2
 		mutually_exclusive = { focus = SWE_coalition_war_cabinet }
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_continue_the_second_industrial_revolution }
 		relative_position_id = SWE_continue_the_second_industrial_revolution
 		
@@ -1240,7 +1240,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_align_more_closely_with_the_landsorganisationen focus = SWE_coalition_war_cabinet }
 		relative_position_id = SWE_align_more_closely_with_the_landsorganisationen
 		
@@ -1291,7 +1291,7 @@ focus_tree = {
 		x = 4
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_align_more_closely_with_the_landsorganisationen focus = SWE_coalition_war_cabinet }
 		relative_position_id = SWE_align_more_closely_with_the_landsorganisationen
 		ai_will_do = {
@@ -1322,7 +1322,7 @@ focus_tree = {
 					}
 
 					create_intelligence_agency = {
-						name = "C-Byrån"
+						name = "C-ByrГҐn"
 						icon = GFX_intelligence_agency_logo_swe
 					}
 				}
@@ -1340,7 +1340,7 @@ focus_tree = {
 		x = 6
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_align_more_closely_with_the_landsorganisationen focus = SWE_coalition_war_cabinet}
 		relative_position_id = SWE_align_more_closely_with_the_landsorganisationen
 
@@ -1374,7 +1374,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_individual_liberty_and_prosperity_for_all }
 		relative_position_id = SWE_individual_liberty_and_prosperity_for_all
 		
@@ -1429,7 +1429,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_saltsjobaden_agreement focus = SWE_reject_saltsjobaden }
 		relative_position_id = SWE_saltsjobaden_agreement
 		
@@ -1461,7 +1461,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_saltsjobaden_agreement focus = SWE_reject_saltsjobaden }
 		relative_position_id = SWE_saltsjobaden_agreement
 		
@@ -1549,7 +1549,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_defense_above_all }
 		relative_position_id = SWE_defense_above_all
 		
@@ -1596,7 +1596,7 @@ focus_tree = {
 		x = -4
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -1643,7 +1643,7 @@ focus_tree = {
 		x = -6
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -1705,7 +1705,7 @@ focus_tree = {
 		x = -8
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -1796,7 +1796,7 @@ focus_tree = {
 		x = -17
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_government_weapons_contract }
 		relative_position_id = SWE_government_weapons_contract
 		
@@ -1863,7 +1863,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_gotaverken }
 		relative_position_id = SWE_gotaverken
 		
@@ -1919,7 +1919,7 @@ focus_tree = {
 		x = 4
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_gotaverken }
 		relative_position_id = SWE_gotaverken
 		
@@ -1965,7 +1965,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_gotaverken }
 		relative_position_id = SWE_gotaverken
 		
@@ -2002,7 +2002,7 @@ focus_tree = {
 		x = -4
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_gotaverken }
 		relative_position_id = SWE_gotaverken
 		
@@ -2069,7 +2069,7 @@ focus_tree = {
 		x = -1
 		y = 2
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_gotaverken }
 		relative_position_id = SWE_gotaverken
 		mutually_exclusive = { focus = SWE_rule_the_baltic }
@@ -2113,7 +2113,7 @@ focus_tree = {
 		x = 1
 		y = 2
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_gotaverken }
 		relative_position_id = SWE_gotaverken
 		mutually_exclusive = { focus = SWE_retool_dockyards }
@@ -2161,7 +2161,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_rule_the_baltic }
 		relative_position_id = SWE_rule_the_baltic
 		#mutually_exclusive = { focus = SWE_coastal_support }
@@ -2194,7 +2194,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_rule_the_baltic }
 		relative_position_id = SWE_rule_the_baltic
 		#mutually_exclusive = { focus = SWE_all_cards_on_deck }
@@ -2227,7 +2227,7 @@ focus_tree = {
 		x = 4
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_rule_the_baltic }
 		relative_position_id = SWE_rule_the_baltic
 		
@@ -2290,7 +2290,7 @@ focus_tree = {
 				}
 				else = {
 					create_equipment_variant = {
-						name = "Röd Orkan"
+						name = "RГ¶d Orkan"
 						type = ship_hull_heavy_3
 						parent_version = 0
 						modules = {
@@ -2311,7 +2311,7 @@ focus_tree = {
 						equipment = {
 							type = ship_hull_heavy_3
 							creator = SWE
-							version_name = "Röd Orkan"
+							version_name = "RГ¶d Orkan"
 						}
 						requested_factories = 5
 						progress = 0.6 
@@ -2351,7 +2351,7 @@ focus_tree = {
 				}
 				else = {
 					create_equipment_variant = {
-						name = "Röd Orkan"
+						name = "RГ¶d Orkan"
 						type = battle_cruiser_2
 						parent_version = 0
 						modules = {
@@ -2372,7 +2372,7 @@ focus_tree = {
 						equipment = {
 							type = battle_cruiser_2
 							creator = SWE
-							version_name = "Röd Orkan"
+							version_name = "RГ¶d Orkan"
 						}
 						requested_factories = 5
 						progress = 0.6 
@@ -2390,7 +2390,7 @@ focus_tree = {
 		x = -4
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_retool_dockyards }
 		relative_position_id = SWE_retool_dockyards
 		
@@ -2461,7 +2461,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_retool_dockyards }
 		relative_position_id = SWE_retool_dockyards
 		
@@ -2534,7 +2534,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_retool_dockyards }
 		relative_position_id = SWE_retool_dockyards
 		
@@ -2617,7 +2617,7 @@ focus_tree = {
 				}
 				else = {
 					create_equipment_variant = {
-						name = "Röda Flottan"
+						name = "RГ¶da Flottan"
 						type = ship_hull_light_3
 						parent_version = 0
 						modules = {
@@ -2638,7 +2638,7 @@ focus_tree = {
 						equipment = {
 							type = ship_hull_light_3
 							creator = SWE
-							version_name = "Röda Flottan"
+							version_name = "RГ¶da Flottan"
 						}
 						requested_factories = 5
 						progress = 1
@@ -2648,7 +2648,7 @@ focus_tree = {
 						equipment = {
 							type = ship_hull_light_3
 							creator = SWE
-							version_name = "Röda Flottan"
+							version_name = "RГ¶da Flottan"
 						}
 						requested_factories = 5
 						progress = 1
@@ -2658,7 +2658,7 @@ focus_tree = {
 						equipment = {
 							type = ship_hull_light_3
 							creator = SWE
-							version_name = "Röda Flottan"
+							version_name = "RГ¶da Flottan"
 						}
 						requested_factories = 5
 						progress = 1
@@ -2707,7 +2707,7 @@ focus_tree = {
 				}
 				else = {
 					create_equipment_variant = {
-						name = "Röda Flottan"
+						name = "RГ¶da Flottan"
 						type = destroyer_3
 						parent_version = 0
 					}
@@ -2716,7 +2716,7 @@ focus_tree = {
 						equipment = {
 							type = destroyer_3
 							creator = SWE
-							version_name = "Röda Flottan"
+							version_name = "RГ¶da Flottan"
 						}
 						requested_factories = 5
 						progress = 1
@@ -2726,7 +2726,7 @@ focus_tree = {
 						equipment = {
 							type = destroyer_3
 							creator = SWE
-							version_name = "Röda Flottan"
+							version_name = "RГ¶da Flottan"
 						}
 						requested_factories = 5
 						progress = 1
@@ -2736,7 +2736,7 @@ focus_tree = {
 						equipment = {
 							type = destroyer_3
 							creator = SWE
-							version_name = "Röda Flottan"
+							version_name = "RГ¶da Flottan"
 						}
 						requested_factories = 5
 						progress = 1
@@ -2777,7 +2777,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_bofors_fly_swatter }
 		relative_position_id = SWE_bofors_fly_swatter
 		
@@ -2874,7 +2874,7 @@ focus_tree = {
 			}
 
 			division_template = {
-				name = "Mobila Luftvärnsstyrkan"
+				name = "Mobila LuftvГ¤rnsstyrkan"
 				regiments = {
 					light_sp_anti_air_brigade = { x = 0 y = 0 }
 					light_sp_anti_air_brigade = { x = 0 y = 1 }
@@ -2897,7 +2897,7 @@ focus_tree = {
 
 			capital_scope = {
 				create_unit = {
-			    	division = "name = \"Mobila Luftvärnsstyrkan\" division_template = \"Mobila Luftvärnsstyrkan\" start_equipment_factor = 1 start_experience_factor = 0.7 "
+			    	division = "name = \"Mobila LuftvГ¤rnsstyrkan\" division_template = \"Mobila LuftvГ¤rnsstyrkan\" start_equipment_factor = 1 start_experience_factor = 0.7 "
 		 	   		owner = SWE
 				}
 			}
@@ -2919,7 +2919,7 @@ focus_tree = {
 		x = -2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_bofors_fly_swatter }
 		relative_position_id = SWE_bofors_fly_swatter
 		
@@ -2986,7 +2986,7 @@ focus_tree = {
 		x = -5
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_bofors_fly_swatter }
 		relative_position_id = SWE_bofors_fly_swatter
 		
@@ -3049,7 +3049,7 @@ focus_tree = {
 		x = -1
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_form_saab }
 		relative_position_id = SWE_form_saab
 		mutually_exclusive = { focus = SWE_foreign_designs }
@@ -3107,7 +3107,7 @@ focus_tree = {
 		x = 1
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_form_saab }
 		relative_position_id = SWE_form_saab
 		mutually_exclusive = { focus = SWE_domestic_designs }
@@ -3164,7 +3164,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_domestic_designs focus = SWE_foreign_designs}
 		relative_position_id = SWE_domestic_designs
 		mutually_exclusive = { focus = SWE_marauder_bombers }
@@ -3199,7 +3199,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_domestic_designs focus = SWE_foreign_designs}
 		relative_position_id = SWE_foreign_designs
 		mutually_exclusive = { focus = SWE_formation_flying }
@@ -3233,7 +3233,7 @@ focus_tree = {
 		x = 1
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_formation_flying focus = SWE_marauder_bombers }
 		relative_position_id = SWE_formation_flying
 		
@@ -3278,7 +3278,7 @@ focus_tree = {
 		x = -1
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_airforce_modernization }
 		relative_position_id = SWE_airforce_modernization
 		mutually_exclusive	= { focus = SWE_rockets }
@@ -3337,7 +3337,7 @@ focus_tree = {
 		x = 1
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_airforce_modernization }
 		relative_position_id = SWE_airforce_modernization
 		mutually_exclusive = { focus = SWE_the_barrel }
@@ -3422,7 +3422,7 @@ focus_tree = {
 		x = 4
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_saltsjobaden_agreement focus = SWE_reject_saltsjobaden }
 		relative_position_id = SWE_saltsjobaden_agreement
 		
@@ -3455,7 +3455,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_reject_saltsjobaden }
 		relative_position_id = SWE_reject_saltsjobaden
 		
@@ -3503,7 +3503,7 @@ focus_tree = {
 		x = 7
 		y = 1
 		mutually_exclusive = {focus = SWE_finlands_cause_is_ours focus = SWE_the_aland_question}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_continue_the_second_industrial_revolution focus = SWE_the_old_enemy_stirs }
 		relative_position_id = SWE_continue_the_second_industrial_revolution
 		
@@ -3587,7 +3587,7 @@ focus_tree = {
 		x = 2
 		y = 0
 		mutually_exclusive = { focus = SWE_finlands_cause_is_ours focus = SWE_swedes_not_sweden_to_finlands_aid }
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_continue_the_second_industrial_revolution focus = SWE_the_old_enemy_stirs }
 		relative_position_id = SWE_swedes_not_sweden_to_finlands_aid
 		
@@ -3652,7 +3652,7 @@ focus_tree = {
 		x = 5
 		y = 2
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_continue_the_second_industrial_revolution }
 		relative_position_id = SWE_continue_the_second_industrial_revolution
 		mutually_exclusive = { focus = SWE_align_more_closely_with_the_landsorganisationen }
@@ -3697,7 +3697,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_coalition_war_cabinet }
 		relative_position_id = SWE_coalition_war_cabinet
 		
@@ -3752,7 +3752,7 @@ focus_tree = {
 	icon = GFX_focus_eng_expose_the_belly_of_the_bear 
 	x = 0
 	y = 2
-	cost = 5
+	cost = 2.5
 	prerequisite = { focus = SWE_align_more_closely_with_the_landsorganisationen }
 	relative_position_id = SWE_align_more_closely_with_the_landsorganisationen
 	ai_will_do = {
@@ -3871,7 +3871,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_strike_the_capitalist_beast_down }
 		relative_position_id = SWE_strike_the_capitalist_beast_down
 		
@@ -3927,7 +3927,7 @@ focus_tree = {
 		x = -2
 		y = 0
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_strike_the_capitalist_beast_down }
 		relative_position_id = SWE_socialist_reforms
 		
@@ -3970,7 +3970,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_refuge_from_war }
 		relative_position_id = SWE_refuge_from_war
 		
@@ -4262,7 +4262,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_socialist_reforms focus = SWE_refuge_from_war focus = SWE_police_reforms }
 		relative_position_id = SWE_socialist_reforms
 		
@@ -4296,7 +4296,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_liquidate_the_monarchy }
 		relative_position_id = SWE_liquidate_the_monarchy	
 		
@@ -4335,7 +4335,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_establish_politburo }
 		relative_position_id = SWE_establish_politburo	
 		
@@ -4403,7 +4403,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_five_year_plan }
 		relative_position_id = SWE_five_year_plan	
 		
@@ -4482,7 +4482,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_establish_politburo }
 		relative_position_id = SWE_establish_politburo	
 		
@@ -4515,7 +4515,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_peoples_commissar_for_defense }
 		relative_position_id = SWE_peoples_commissar_for_defense	
 		
@@ -4548,7 +4548,7 @@ focus_tree = {
 				}
 
 				create_operative_leader = {
-					name = "Jean Blæksprutten"
+					name = "Jean BlГ¦ksprutten"
 					bypass_recruitment = yes 
 					available_to_spy_master = yes 
 					traits = { operative_well_groomed operative_natural_orator }
@@ -4596,7 +4596,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_peoples_commissar_for_defense }
 		relative_position_id = SWE_peoples_commissar_for_defense	
 		
@@ -4688,7 +4688,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_peoples_commissar_for_defense }
 		relative_position_id = SWE_peoples_commissar_for_defense	
 		
@@ -4818,7 +4818,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_support_norwegian_communists focus = SWE_support_danish_communists focus = SWE_finnish_buffer_state }
 		relative_position_id = SWE_support_norwegian_communists	
 		
@@ -4852,7 +4852,7 @@ focus_tree = {
 		x = 2
 		y = 0
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_strike_the_capitalist_beast_down }
 		relative_position_id = SWE_socialist_reforms
 		
@@ -4913,7 +4913,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_winter_drill }
 		relative_position_id = SWE_winter_drill
 		
@@ -4988,7 +4988,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_coalition_war_cabinet }
 		relative_position_id = SWE_coalition_war_cabinet
 		
@@ -5261,7 +5261,7 @@ focus_tree = {
 		x = 4
 		y = 0
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_continue_the_second_industrial_revolution focus = SWE_the_old_enemy_stirs }
 		relative_position_id = SWE_swedes_not_sweden_to_finlands_aid
 		mutually_exclusive = { focus = SWE_swedes_not_sweden_to_finlands_aid focus = SWE_the_aland_question }
@@ -5311,7 +5311,7 @@ focus_tree = {
 		x = -5
 		y = 2
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_the_old_enemy_stirs }
 		relative_position_id = SWE_the_old_enemy_stirs
 		mutually_exclusive = { focus = SWE_prevent_a_red_dictatorship }
@@ -5461,7 +5461,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_the_nordic_defense_council }
 		relative_position_id = SWE_the_nordic_defense_council
 		mutually_exclusive = { focus = SWE_decentralized_nordic_army_command }
@@ -5585,7 +5585,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_central_nordic_army_command }
 		relative_position_id = SWE_central_nordic_army_command
 		
@@ -5776,7 +5776,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_central_nordic_army_command }
 		relative_position_id = SWE_central_nordic_army_command
 		
@@ -5829,7 +5829,7 @@ focus_tree = {
 		x = -2
 		y = 2
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_central_nordic_army_command }
 		relative_position_id = SWE_central_nordic_army_command
 		
@@ -5888,7 +5888,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_centralized_military_aid }
 		relative_position_id = SWE_centralized_military_aid
 		
@@ -5959,7 +5959,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_nordic_defense_fleet }
 		relative_position_id = SWE_nordic_defense_fleet
 		
@@ -6096,7 +6096,7 @@ focus_tree = {
 		icon = GFX_focus_SWE_the_nordic_decentralized_nordic_army_command 
 		x = 3
 		y = 1
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_the_nordic_defense_council }
 		mutually_exclusive = { focus = SWE_central_nordic_army_command }
 		relative_position_id = SWE_the_nordic_defense_council
@@ -6179,7 +6179,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_merge_army_complexes }
 		relative_position_id = SWE_merge_army_complexes
 		
@@ -6281,7 +6281,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_central_nordic_army_command }
 		relative_position_id = SWE_central_nordic_army_command
 		
@@ -6327,7 +6327,7 @@ focus_tree = {
 		x = 1
 		y = 5
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_decentralized_nordic_volunteer_group }
 		prerequisite = { focus = SWE_nordic_centralized_air_command }
 		prerequisite = { focus = SWE_nordic_defense_fleet }
@@ -6428,7 +6428,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_winter_drill }
 		relative_position_id = SWE_winter_drill
 		
@@ -6461,7 +6461,7 @@ focus_tree = {
 		x = 2
 		y = 1
 
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_varnplikt }
 		relative_position_id = SWE_varnplikt
 		
@@ -6518,7 +6518,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_varnplikt }
 		relative_position_id = SWE_varnplikt
 		
@@ -6568,7 +6568,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		mutually_exclusive = {focus = SWE_defense_in_depth}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_as_the_barometer_falls }
 		relative_position_id = SWE_as_the_barometer_falls
 		
@@ -6603,7 +6603,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		mutually_exclusive = { focus = SWE_land_air_warfare }
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_as_the_barometer_falls }
 		relative_position_id = SWE_as_the_barometer_falls
 		
@@ -6646,7 +6646,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_defense_in_depth focus = SWE_land_air_warfare }
 		relative_position_id = SWE_defense_in_depth
 		
@@ -6681,7 +6681,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_defense_in_depth }
 		relative_position_id = SWE_defense_in_depth
 		
@@ -6717,7 +6717,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_hedgehog_defense }
 		relative_position_id = SWE_hedgehog_defense
 		
@@ -6753,7 +6753,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_hedgehog_defense focus = SWE_rapid_response_force }
 		relative_position_id = SWE_hedgehog_defense
 		
@@ -6951,7 +6951,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_land_air_warfare }
 		relative_position_id = SWE_land_air_warfare
 		
@@ -6994,7 +6994,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_rapid_response_force }
 		relative_position_id = SWE_rapid_response_force
 		
@@ -7036,7 +7036,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_beneath_sticks_and_stones focus = SWE_tank_development }
 		relative_position_id = SWE_beneath_sticks_and_stones
 		
@@ -7129,7 +7129,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_tank_development }
 		relative_position_id = SWE_tank_development
 		
@@ -7176,7 +7176,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_varnplikt }
 		relative_position_id = SWE_varnplikt
 		
@@ -7227,7 +7227,7 @@ focus_tree = {
 		x = -8
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_totalforsvar }
 		relative_position_id = SWE_totalforsvar
 		
@@ -7254,7 +7254,7 @@ focus_tree = {
 			unlock_decision_tooltip = SWE_set_up_home_guard_forces
 			unlock_decision_tooltip = SWE_activate_home_guard
 			division_template = {
-				name = "Hemvärn"
+				name = "HemvГ¤rn"
 				is_locked = yes
 				priority = 1
 				regiments = {
@@ -7273,7 +7273,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_hemvarnet }
 		relative_position_id = SWE_hemvarnet
 		
@@ -7323,7 +7323,7 @@ focus_tree = {
 		x = -6
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_totalforsvar }
 		relative_position_id = SWE_totalforsvar
 		
@@ -7356,7 +7356,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		mutually_exclusive = {focus = SWE_secret_mobilization}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_totalforsvar }
 		relative_position_id = SWE_totalforsvar
 		
@@ -7391,7 +7391,7 @@ focus_tree = {
 		x = -1
 		y = 3
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_totalforsvar }
 		relative_position_id = SWE_totalforsvar
 		
@@ -7529,7 +7529,7 @@ focus_tree = {
 		x = 1
 		y = 3
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_totalforsvar }
 		relative_position_id = SWE_totalforsvar
 		
@@ -7667,7 +7667,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		mutually_exclusive = {focus = SWE_rapid_mobilization}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_totalforsvar }
 		relative_position_id = SWE_totalforsvar
 		
@@ -7703,7 +7703,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_land_air_warfare}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_varnplikt }
 		relative_position_id = SWE_varnplikt
 		
@@ -7760,7 +7760,7 @@ focus_tree = {
 		x = 5
 		y = 2
 		#mutually_exclusive = {focus = SWE_finlands_cause_is_ours}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_the_old_enemy_stirs }
 		relative_position_id = SWE_the_old_enemy_stirs
 		mutually_exclusive = { focus = SWE_the_nordic_defense_council }
@@ -7818,7 +7818,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		mutually_exclusive = {focus = SWE_revoke_anti_militia_laws}
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_prevent_a_red_dictatorship }
 		relative_position_id = SWE_prevent_a_red_dictatorship
 		
@@ -7874,7 +7874,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		mutually_exclusive = {focus = SWE_undermine_the_fascists}
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_prevent_a_red_dictatorship }
 		relative_position_id = SWE_prevent_a_red_dictatorship
 		
@@ -7951,7 +7951,7 @@ focus_tree = {
 		icon = GFX_focus_generic_industrialists
 		x = 2
 		y = 1
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_undermine_the_fascists focus = SWE_revoke_anti_militia_laws}
 		relative_position_id = SWE_undermine_the_fascists
 		
@@ -8019,7 +8019,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		#mutually_exclusive = {focus = SWE_appeal_to_the_military }
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_appeal_for_support }
 		prerequisite = { focus = SWE_revoke_anti_militia_laws }
 		relative_position_id = SWE_appeal_for_support
@@ -8060,7 +8060,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		#mutually_exclusive = {focus = SWE_appeal_to_the_military }
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_appeal_for_support }
 		prerequisite = { focus = SWE_undermine_the_fascists }
 		relative_position_id = SWE_appeal_for_support
@@ -8106,7 +8106,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		#mutually_exclusive = {focus = SWE_appeal_to_the_military }
-		cost = 5
+		cost = 2.5
 		prerequisite = { focus = SWE_meet_with_the_king }
 		#prerequisite = { focus = SWE_unify_the_national_socialist_movement}
 		relative_position_id = SWE_meet_with_the_king
@@ -8141,7 +8141,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_unify_the_national_socialist_movement
-		cost = 10
+		cost = 5
 		available = {
 			fascism > 0.50 #Can't be higher that this due to advisor.
 		}
@@ -8206,11 +8206,11 @@ focus_tree = {
 					if = {
 						limit = {
 							NOT = {
-								has_template = "Arméfördelning"
+								has_template = "ArmГ©fГ¶rdelning"
 							}
 						}
 						division_template = {
-							name = "Arméfördelning"			
+							name = "ArmГ©fГ¶rdelning"			
 							division_names_group = SWE_INF_01
 
 							regiments = {
@@ -8231,7 +8231,7 @@ focus_tree = {
 					}
 					every_country_division = {
 						change_division_template = {
-							division_template = "Arméfördelning" 
+							division_template = "ArmГ©fГ¶rdelning" 
 						}
 					}
 				}
@@ -8252,7 +8252,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_attack_Landsorganisationen
-		cost = 10
+		cost = 5
 		available = {
 			neutrality > 0.65
 		}
@@ -8307,7 +8307,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SWE_organize_a_putsch
-		cost = 5
+		cost = 2.5
 		available = {
 			has_government = fascism
 		}
@@ -8769,7 +8769,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SWE_finland_claims
-		cost = 10
+		cost = 5
 		available = {
 			is_subject_of = GER
 			has_government = fascism
@@ -8851,7 +8851,7 @@ focus_tree = {
 						is_core_of = ROOT
 					}
 				}
-				add_core_of = ROOT
+				add_claim_by = ROOT
 			}
 			custom_effect_tooltip = if_they_accept_tt
 			effect_tooltip = {
@@ -8864,7 +8864,7 @@ focus_tree = {
 					SWE = { transfer_state = 213 }
 				}
 				else = {
-					213 = { add_core_of = SWE }
+					213 = { add_claim_by = SWE }
 				}
 
 				if = {
@@ -8876,7 +8876,7 @@ focus_tree = {
 					SWE = { transfer_state = 214 }
 				}
 				else = {
-					214 = { add_core_of = SWE }
+					214 = { add_claim_by = SWE }
 				}
 
 				if = {
@@ -8888,7 +8888,7 @@ focus_tree = {
 					SWE = { transfer_state = 215 }
 				}
 				else = {
-					215 = { add_core_of = SWE }
+					215 = { add_claim_by = SWE }
 				}
 
 				if = {
@@ -8900,7 +8900,7 @@ focus_tree = {
 					SWE = { transfer_state = 216 }
 				}
 				else = {
-					216 = { add_core_of = SWE }
+					216 = { add_claim_by = SWE }
 				}
 
 
@@ -8913,7 +8913,7 @@ focus_tree = {
 					SWE = { transfer_state = 879 }
 				}
 				else = {
-					879 = { add_core_of = SWE }
+					879 = { add_claim_by = SWE }
 				}
 
 				if = {
@@ -8925,7 +8925,7 @@ focus_tree = {
 					SWE = { transfer_state = 825 }
 				}
 				else = {
-					825 = { add_core_of = SWE }
+					825 = { add_claim_by = SWE }
 				}
 
 
@@ -8938,7 +8938,7 @@ focus_tree = {
 					SWE = { transfer_state = 397 }
 				}
 				else = {
-					397 = { add_core_of = SWE }
+					397 = { add_claim_by = SWE }
 				}
 
 				if = {
@@ -8950,7 +8950,7 @@ focus_tree = {
 					SWE = { transfer_state = 880 }
 				}
 				else = {
-					880 = { add_core_of = SWE }
+					880 = { add_claim_by = SWE }
 				}
 
 
@@ -8963,7 +8963,7 @@ focus_tree = {
 					SWE = { transfer_state = 581 }
 				}
 				else = {
-					581 = { add_core_of = SWE }
+					581 = { add_claim_by = SWE }
 				}
 			}
 		}
@@ -8977,7 +8977,7 @@ focus_tree = {
 		x = 1 
 		y = 1
 		relative_position_id = SWE_finland_claims
-		cost = 10
+		cost = 5
 		available = {
 			is_subject_of = GER
 			has_government = fascism
@@ -9158,7 +9158,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = SWE_restoring_order
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 	                
@@ -9221,7 +9221,7 @@ focus_tree = {
 		x = -5
 		y = 1
 		relative_position_id = SWE_mythologize_swedish_history
-		cost = 5
+		cost = 2.5
 		available = {
 			OR = {
 				ENG = {
@@ -9281,7 +9281,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SWE_approach_the_allies
-		cost = 10
+		cost = 5
 		available = {
 			OR = {
 				274 = {
@@ -9434,7 +9434,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = SWE_mythologize_swedish_history
-		cost = 5
+		cost = 2.5
 		available = {
 			has_war_support > 0.4
 			has_army_manpower = { size > 80000 }
@@ -9479,7 +9479,7 @@ focus_tree = {
 		x = -1 
 		y = 1
 		relative_position_id = SWE_mythologize_swedish_history
-		cost = 5
+		cost = 2.5
 		available = {
 			has_war_support > 0.4
 			has_army_manpower = { size > 80000 }
@@ -9526,7 +9526,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SWE_mythologize_swedish_history
-		cost = 5
+		cost = 2.5
 		available = {
 			has_war_support > 0.4
 			has_army_manpower = { size > 80000 }
@@ -9585,7 +9585,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = SWE_mythologize_swedish_history
-		cost = 10
+		cost = 5
 		available = {
 			has_war_support > 0.4
 			has_army_manpower = { size > 80000 }
@@ -9665,7 +9665,7 @@ focus_tree = {
 		x = 5
 		y = 1
 		relative_position_id = SWE_mythologize_swedish_history
-		cost = 5
+		cost = 2.5
 		available = {
 			NOT = {
 				has_war_with = GER
@@ -9712,7 +9712,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_bornholm_crisis
-		cost = 5
+		cost = 2.5
 		available = {
 			910 = {
 				is_owned_and_controlled_by = SWE
@@ -9777,7 +9777,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_the_aland_issue
-		cost = 5
+		cost = 2.5
 		available = {
 			145 = {
 				is_owned_and_controlled_by = SWE
@@ -9828,7 +9828,7 @@ focus_tree = {
 		x = 0 
 		y = 2
 		relative_position_id = SWE_narvik_crisis
-		cost = 10
+		cost = 5
 		available = {
 			NOR = {
 				exists = yes
@@ -9867,7 +9867,7 @@ focus_tree = {
 		x = 2 
 		y = 1
 		relative_position_id = SWE_the_aland_issue
-		cost = 10
+		cost = 5
 		available = {
 			FIN = {
 				is_in_faction = no
@@ -9897,7 +9897,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_demand_atlantic_resource_rights
-		cost = 10
+		cost = 5
 		available = {
 			
 		}
@@ -9939,7 +9939,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_demand_demilitarization_of_finnish_border
-		cost = 10
+		cost = 5
 		available = {
 			FIN = {
 				is_subject = no
@@ -9973,7 +9973,7 @@ focus_tree = {
 		x = 2
 		y = 2
 		relative_position_id = SWE_swedish_finnish_defense_agreement
-		cost = 10
+		cost = 5
 		available = {
 			SOV = {
 				exists = yes
@@ -10004,7 +10004,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_crusade_against_bolshevism
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10035,7 +10035,7 @@ focus_tree = {
 		x = 0 
 		y = 2
 		relative_position_id = SWE_danish_alignment
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10059,7 +10059,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SWE_operation_save_denmark
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10092,7 +10092,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = SWE_universal_basic_income
-		cost = 5
+		cost = 2.5
 		available = {
 			OR = {
 				NOR = { 
@@ -10163,7 +10163,7 @@ focus_tree = {
 		x = 4 
 		y = 0
 		relative_position_id = SWE_scandinavian_defense_union
-		cost = 10
+		cost = 5
 		bypass = {
 			OR = {
 				ROOT = {
@@ -10217,7 +10217,7 @@ focus_tree = {
 		x = 1 
 		y = 1
 		relative_position_id = SWE_the_threat_of_the_iron_curtain
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10238,7 +10238,7 @@ focus_tree = {
 		x = -1 
 		y = 1
 		relative_position_id = SWE_scandinavian_defense_union
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10284,7 +10284,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = SWE_scandinavian_defense_union
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10303,7 +10303,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_acquire_ww2_tanks_and_wrecks
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10367,7 +10367,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_extend_the_time_of_preparedness
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10421,7 +10421,7 @@ focus_tree = {
 		x = 0 
 		y = 1
 		relative_position_id = SWE_special_forces
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10615,7 +10615,7 @@ focus_tree = {
 		x = -1 
 		y = 1
 		relative_position_id = SWE_karnvapenprogram
-		cost = 10
+		cost = 5
 		available = {
 			any_collection_element = {
 				collection = game:all_majors
@@ -10705,7 +10705,7 @@ focus_tree = {
 		x = 1 
 		y = 1
 		relative_position_id = SWE_karnvapenprogram
-		cost = 10
+		cost = 5
 		available = {
 		}
 	                
@@ -10723,7 +10723,7 @@ focus_tree = {
 		x = 1 
 		y = 1
 		relative_position_id = SWE_war_games
-		cost = 10
+		cost = 5
 		available = {
 			is_subject = no
 		}
@@ -10767,7 +10767,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-		cost = 10
+		cost = 5
 		prerequisite = { focus = SWE_end_the_fubkrieg }
 		relative_position_id = SWE_end_the_fubkrieg
 		

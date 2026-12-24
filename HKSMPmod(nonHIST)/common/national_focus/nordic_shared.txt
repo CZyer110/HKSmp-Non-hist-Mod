@@ -7,7 +7,7 @@
 #		y = 0
 #		relative_position_id = 
 #
-#		cost = 10
+#		cost = 8
 #
 #		ai_will_do = {
 #			factor = 1
@@ -509,7 +509,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_political_cooperation
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -759,7 +759,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_first_joint_institution
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -965,7 +965,7 @@ joint_focus = {
 	x = 3
 	y = 1
 	relative_position_id = NORDIC_northern_command
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1060,7 +1060,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_joint_military_exercises
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1137,7 +1137,7 @@ joint_focus = {
 	x = -1
 	y = 1
 	relative_position_id = NORDIC_unified_recruitment
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1205,7 +1205,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_unified_recruitment
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1272,7 +1272,7 @@ joint_focus = {
 	x = -2
 	y = 1
 	relative_position_id = NORDIC_northern_command
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -1399,7 +1399,7 @@ joint_focus = {
 	x = 3
 	y = 1
 	relative_position_id = NORDIC_nordic_navy
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1431,7 +1431,7 @@ joint_focus = {
 	x = -2
 	y = 1
 	relative_position_id = NORDIC_naval_exercises
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1589,7 +1589,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_naval_exercises
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1748,7 +1748,7 @@ joint_focus = {
 	x = 2
 	y = 1
 	relative_position_id = NORDIC_naval_exercises
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1906,7 +1906,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_control_the_northern_sea
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -1951,7 +1951,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_naval_research_institute
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -2032,7 +2032,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_mechanized_army
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -2079,7 +2079,7 @@ joint_focus = {
 	x = 0
 	y = 3
 	relative_position_id = NORDIC_naval_officer_academy
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -2168,7 +2168,7 @@ joint_focus = {
 	x = -5
 	y = 0
 	relative_position_id = NORDIC_nordic_navy
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -2271,7 +2271,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_air_exercises
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -2379,7 +2379,7 @@ joint_focus = {
 	x = -1
 	y = 1
 	relative_position_id = NORDIC_air_production
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -2566,7 +2566,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_bomber_command
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -2796,7 +2796,7 @@ joint_focus = {
 	x = 7
 	y = 1
 	relative_position_id = NORDIC_form_joint_alliance
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -2831,7 +2831,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_nordic_research
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -2875,7 +2875,7 @@ joint_focus = {
 	x = -1
 	y = 1
 	relative_position_id = NORDIC_nordic_research
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -3108,7 +3108,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_civilian_contributions
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -3384,7 +3384,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_materiel_design
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -3502,7 +3502,7 @@ joint_focus = {
 	x = 0
 	y = 2
 	relative_position_id = NORDIC_nuclear_research
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
@@ -3578,7 +3578,7 @@ joint_focus = {
 	x = 0
 	y = 1
 	relative_position_id = NORDIC_research_investments
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -3993,7 +3993,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_ad_hoc_military_industry
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -4057,7 +4057,7 @@ joint_focus = {
 	x = 1
 	y = 1
 	relative_position_id = NORDIC_military_industry_hub
-	cost = 2
+	cost = 2.5
 
 	text_icon = NORDIC_focus_style
 
@@ -4137,7 +4137,7 @@ joint_focus = {
 	x = 0
 	y = 2
 	relative_position_id = NORDIC_second_institution
-	cost = 10
+	cost = 8
 
 	text_icon = NORDIC_focus_style
 
