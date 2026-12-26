@@ -1,0 +1,78 @@
+guiTypes = {
+	containerWindowType = {
+		name = "toolpack_action_log_main_container"
+		position = { x = 100 y = 100 }
+		size = { width = 450 height = 500 }
+		moveable = yes
+		
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_tiled_window_1b_border"
+		}
+		
+		instantTextBoxType = {
+			name = "title"
+			position = { x = 0 y = 20 }
+			font = "hoi_18mbs"
+			text = "Лог действий тулпака"
+			maxWidth = 450
+			format = center
+		}
+
+		buttonType = {
+			name = "close_button"
+			position = { x = 410 y = 12 }
+			quadTextureSprite = "GFX_closebutton"
+			shortcut = "ESCAPE"
+			clicksound = click_close
+		}
+		buttonType = {
+			name = "clear_button"
+			position = { x = 12 y = 12 }
+			quadTextureSprite = "GFX_NV_btn_delete"
+			pdx_tooltip = "CLEAR_LOG"
+		}
+
+		containerWindowType = {
+			name = "log_list_container"
+			position = { x = 12 y = 45 }
+			size = { width = 425 height = 440 }
+			verticalScrollbar = "right_vertical_slider"
+			
+			background = {
+				name = "Background"
+				quadTextureSprite = "GFX_tiled_generic_overlay_bg1"
+			}
+
+			gridBoxType = {
+				name = "toolpack_action_log_grid"
+				position = { x = 6 y = 6 }
+				size = { width = 100% height = 100% }
+				slotsize = { width = 395 height = 42 }
+				max_slots_horizontal = 1
+				format = "UPPER_LEFT"
+			}
+		}
+	}
+
+	containerWindowType = {
+		name = "toolpack_action_log_container"
+		size = { width = 395 height = 40 }
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_tiled_generic_bg_1"
+		}
+
+		instantTextboxType = {
+			name = "chat_message"
+			position = { x = 3 y = 1 }
+			text = "toolpack_action_log_text"
+			font = "hoi_18"
+			maxWidth = 380
+			maxHeight = 60
+			format = left
+			alwaystransparent = yes
+		}
+	}
+}

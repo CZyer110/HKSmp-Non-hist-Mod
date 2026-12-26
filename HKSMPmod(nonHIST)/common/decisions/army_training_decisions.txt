@@ -1,0 +1,421 @@
+army_training_category = {
+	infantry_training_decision = {
+		icon = GFX_decision_SWE_set_army_budget
+		
+		custom_cost_trigger = { has_army_experience > 32.99 }
+		custom_cost_text = decision_cost_army_xp_33
+
+		available = {
+			hidden_trigger = { has_army_experience > 32.99 }
+			OR = {
+				has_army_size = {
+					size > 23
+					type = infantry
+				}
+				has_army_size = {
+					size > 5
+					type = motorized
+				}
+				has_army_size = {
+					size > 2
+					type = mechanized
+				}
+			}
+		}
+		
+		visible = {
+			has_subdoctrine_in_track = infantry
+			NOT = { has_completed_track = infantry }
+		}
+
+		fire_only_once = no
+
+		complete_effect = {
+			hidden_effect = {
+				army_experience = -33
+			}
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = infantry
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+	artillery_training_decision = {
+		icon = GFX_decision_ger_military_buildup
+		custom_cost_trigger = { has_army_experience > 32.99 }
+		custom_cost_text = decision_cost_army_xp_33
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_army_experience > 32.99 }
+			OR = {
+				has_army_size = {
+					size > 23
+					type = infantry
+				}
+				has_army_size = {
+					size > 5
+					type = artillery
+				}
+				has_army_size = {
+					size > 2
+					type = armor
+				}
+			}
+		}
+		visible = {
+			has_subdoctrine_in_track = combat_support
+			NOT = { has_completed_track = combat_support }
+		}
+		
+		complete_effect = {
+			hidden_effect = { army_experience = -33 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = combat_support 
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	armor_training_decision = {
+		icon = GFX_decision_generic_tank
+		custom_cost_trigger = { has_army_experience > 32.99 }
+		custom_cost_text = decision_cost_army_xp_33
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_army_experience > 32.99 }
+			has_army_size = {
+				size > 2
+				type = armor
+			}
+		}
+		visible = {
+			has_subdoctrine_in_track = armor
+			NOT = { has_completed_track = armor }
+		}
+		
+		complete_effect = {
+			hidden_effect = { army_experience = -33 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = armor
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	operations_training_decision = {
+		icon = GFX_decision_generic_army_support
+		custom_cost_trigger = { has_army_experience > 32.99 }
+		custom_cost_text = decision_cost_army_xp_33
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_army_experience > 32.99 }
+			OR = {
+				has_army_size = {
+					size > 23
+					type = infantry
+				}
+				has_army_size = {
+					size > 5
+					type = motorized
+				}
+				has_army_size = {
+					size > 2
+					type = mechanized
+				}
+				has_army_size = {
+					size > 5
+					type = artillery
+				}
+				has_army_size = {
+					size > 2
+					type = armor
+				}
+			}
+		}
+		visible = {
+			has_subdoctrine_in_track = operations
+			NOT = { has_completed_track = operations }
+		}
+		
+		complete_effect = {
+			hidden_effect = { army_experience = -33 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = operations
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	special_forces_1_training_decision = {
+		icon = GFX_decision_generic_intelligence_operation
+		custom_cost_trigger = { has_army_experience > 32.99 }
+		custom_cost_text = decision_cost_army_xp_33
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_army_experience > 32.99 }
+			OR = {
+				has_tech = tech_mountaineers 
+				has_tech = paratroopers  
+				has_tech = rangers_tech  
+				has_tech = marines  
+			}
+		}
+		visible = {
+			has_subdoctrine_in_track = special_forces_first
+			NOT = { has_completed_track = special_forces_first }
+		}
+		
+		complete_effect = {
+			hidden_effect = { army_experience = -33 }
+			add_daily_mastery = {
+				amount = 0.16
+				days = 365
+				track = special_forces_first
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	special_forces_2_training_decision = {
+		icon = GFX_decision_generic_intelligence_operation
+		custom_cost_trigger = { has_army_experience > 32.99 }
+		custom_cost_text = decision_cost_army_xp_33
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_army_experience > 32.99 }
+			OR = {
+				has_tech = tech_mountaineers 
+				has_tech = paratroopers  
+				has_tech = rangers_tech  
+				has_tech = marines  
+			}
+		}
+		visible = {
+			has_subdoctrine_in_track = special_forces_second
+			NOT = { has_completed_track = special_forces_second }
+		}
+		
+		complete_effect = {
+			hidden_effect = { army_experience = -33 }
+			add_daily_mastery = {
+				amount = 0.16
+				days = 365
+				track = special_forces_second
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	fighter_training_decision = {
+		icon = GFX_decision_generic_air
+		custom_cost_trigger = { has_air_experience > 65.99 }
+		custom_cost_text = decision_cost_air_xp_66
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_air_experience > 65.99 }
+			has_deployed_air_force_size = { size > 299 type = fighter }
+		}
+		visible = {
+			has_subdoctrine_in_track = fighter_aircraft
+			NOT = { has_completed_track = fighter_aircraft }
+		}
+		
+		complete_effect = {
+			hidden_effect = { air_experience = -66 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = fighter_aircraft
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	cas_training_decision = {
+		icon = GFX_decision_SWE_set_air_budget
+		custom_cost_trigger = { has_air_experience > 65.99 }
+		custom_cost_text = decision_cost_air_xp_66
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_air_experience > 65.99 }
+			has_deployed_air_force_size = { size > 199 type = cas }
+		}
+		visible = {
+			has_subdoctrine_in_track = strike_aircraft
+			NOT = { has_completed_track = strike_aircraft }
+		}
+		
+		complete_effect = {
+			hidden_effect = { air_experience = -66 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = strike_aircraft
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	medium_air_training_decision = {
+		icon = GFX_decision_generic_merge_plant_aircraft
+		custom_cost_trigger = { has_air_experience > 65.99 }
+		custom_cost_text = decision_cost_air_xp_66
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_air_experience > 65.99 }
+			has_deployed_air_force_size = { size > 149 type = tactical_bomber }
+		}
+		visible = {
+			has_subdoctrine_in_track = medium_aircraft
+			NOT = { has_completed_track = medium_aircraft }
+		}
+		
+		complete_effect = {
+			hidden_effect = { air_experience = -66 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = medium_aircraft
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	heavy_air_training_decision = {
+		icon = GFX_decision_eng_puppet_usa
+		custom_cost_trigger = { has_air_experience > 65.99 }
+		custom_cost_text = decision_cost_air_xp_66
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_air_experience > 65.99 }
+			has_deployed_air_force_size = { size > 99 type = strategic_bomber } 
+		}
+		visible = {
+			has_subdoctrine_in_track = heavy_aircraft
+			NOT = { has_completed_track = heavy_aircraft }
+		}
+		
+		complete_effect = {
+			hidden_effect = { air_experience = -66 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = heavy_aircraft
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	submarine_training_decision = {
+		icon = GFX_decision_generic_naval_mine
+		custom_cost_trigger = { has_navy_experience > 98.99 }
+		custom_cost_text = decision_cost_navy_xp_99
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_navy_experience > 98.99 }
+			has_navy_size = { size > 29 type = submarine } 
+		}
+		visible = {
+			has_subdoctrine_in_track = submarines
+			NOT = { has_completed_track = submarines }
+		}
+		
+		complete_effect = {
+			hidden_effect = { navy_experience = -99 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = submarines
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	screen_training_decision = {
+		icon = GFX_decision_SWE_set_navy_budget
+		custom_cost_trigger = { has_navy_experience > 98.99 }
+		custom_cost_text = decision_cost_navy_xp_99
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_navy_experience > 98.99 }
+			has_navy_size = { size > 29 type = screen_ship }
+		}
+		visible = {
+			has_subdoctrine_in_track = screens
+			NOT = { has_completed_track = screens }
+		}
+		
+		complete_effect = {
+			hidden_effect = { navy_experience = -99 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = screens
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	carrier_training_decision = {
+		icon = GFX_decision_generic_merge_plant_ship
+		custom_cost_trigger = { has_navy_experience > 98.99 }
+		custom_cost_text = decision_cost_navy_xp_99
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_navy_experience > 98.99 }
+			has_navy_size = { size > 0 type = carrier }
+		}
+		visible = {
+			has_subdoctrine_in_track = carriers
+			NOT = { has_completed_track = carriers }
+		}
+		
+		complete_effect = {
+			hidden_effect = { navy_experience = -99 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = carriers
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+
+	capital_ship_training_decision = {
+		icon = GFX_decision_generic_naval
+		custom_cost_trigger = { has_navy_experience > 98.99 }
+		custom_cost_text = decision_cost_navy_xp_99
+		fire_only_once = no
+		available = {
+			hidden_trigger = { has_navy_experience > 98.99 }
+			has_navy_size = { size > 4 type = capital_ship }
+		}
+		visible = {
+			has_subdoctrine_in_track = capital_ships
+			NOT = { has_completed_track = capital_ships }
+		}
+		
+		complete_effect = {
+			hidden_effect = { navy_experience = -99 }
+			add_daily_mastery = {
+				amount = 0.27
+				days = 365
+				track = capital_ships
+				name = CHI_military_affairs_commission_sea
+			}
+		}
+	}
+}

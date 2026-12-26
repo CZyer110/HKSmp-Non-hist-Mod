@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = mst_C_enabled
+				has_global_flag = mst_C_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -62,10 +62,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
+							set_temp_variable = { tp_id = 139 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
 							add_manpower = 1000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -74,10 +74,10 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
+						set_temp_variable = { tp_id = 139 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
 						add_manpower = 1000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -107,10 +107,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
+							set_temp_variable = { tp_id = 140 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
 							add_manpower = 10000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -119,10 +119,10 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
+						set_temp_variable = { tp_id = 140 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
 						add_manpower = 10000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -152,10 +152,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
+							set_temp_variable = { tp_id = 141 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
 							add_manpower = 100000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -164,10 +164,10 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
+						set_temp_variable = { tp_id = 141 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
 						add_manpower = 100000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -197,10 +197,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
+							set_temp_variable = { tp_id = 142 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
 							add_manpower = 1000000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -209,10 +209,10 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
+						set_temp_variable = { tp_id = 142 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
 						add_manpower = 1000000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -226,7 +226,7 @@ scripted_gui = {
 					mst_reformat_variables = yes
 				}
 			}
-			mst_sub_1_click = {
+			mst_add_1_click = {
 				if = {
 					limit = {
 						NOT = {
@@ -242,10 +242,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
-							add_manpower = -1000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
+							set_temp_variable = { tp_id = 139 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
+							add_manpower = 1000
 						}
 					}
 					if = {
@@ -254,24 +254,24 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
-						add_manpower = -1000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
+						set_temp_variable = { tp_id = 139 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
+						add_manpower = 1000
 					}
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C1_enabled }
-					subtract_from_variable = { global.mst_variable_C1 = 1000 }
+					add_to_variable = { global.mst_variable_C1 = 1000 }
 					mst_reformat_variables = yes
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C2_enabled }
-					subtract_from_variable = { global.mst_variable_C2 = 1000 }
+					add_to_variable = { global.mst_variable_C2 = 1000 }
 					mst_reformat_variables = yes
 				}
 			}
-			mst_sub_10_click = {
+			mst_add_10_click = {
 				if = {
 					limit = {
 						NOT = {
@@ -287,10 +287,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
-							add_manpower = -10000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
+							set_temp_variable = { tp_id = 140 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
+							add_manpower = 10000
 						}
 					}
 					if = {
@@ -299,24 +299,24 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
-						add_manpower = -10000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
+						set_temp_variable = { tp_id = 140 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
+						add_manpower = 10000
 					}
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C1_enabled }
-					subtract_from_variable = { global.mst_variable_C1 = 10000 }
+					add_to_variable = { global.mst_variable_C1 = 10000 }
 					mst_reformat_variables = yes
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C2_enabled }
-					subtract_from_variable = { global.mst_variable_C2 = 10000 }
+					add_to_variable = { global.mst_variable_C2 = 10000 }
 					mst_reformat_variables = yes
 				}
 			}
-			mst_sub_100_click = {
+			mst_add_100_click = {
 				if = {
 					limit = {
 						NOT = {
@@ -332,10 +332,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
-							add_manpower = -100000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
+							set_temp_variable = { tp_id = 141 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
+							add_manpower = 100000
 						}
 					}
 					if = {
@@ -344,24 +344,24 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
-						add_manpower = -100000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
+						set_temp_variable = { tp_id = 141 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
+						add_manpower = 100000
 					}
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C1_enabled }
-					subtract_from_variable = { global.mst_variable_C1 = 100000 }
+					add_to_variable = { global.mst_variable_C1 = 100000 }
 					mst_reformat_variables = yes
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C2_enabled }
-					subtract_from_variable = { global.mst_variable_C2 = 100000 }
+					add_to_variable = { global.mst_variable_C2 = 100000 }
 					mst_reformat_variables = yes
 				}
 			}
-			mst_sub_1000_click = {
+			mst_add_1000_click = {
 				if = {
 					limit = {
 						NOT = {
@@ -377,10 +377,10 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = mst_marked }
-							add_manpower = -1000000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
+							set_temp_variable = { tp_id = 142 }
+							set_temp_variable = { tp_target = THIS }
+							tp_log_action = yes
+							add_manpower = 1000000
 						}
 					}
 					if = {
@@ -389,130 +389,21 @@ scripted_gui = {
 								NOT = { has_country_flag = mst_marked }
 							}
 						}
-						add_manpower = -1000000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
+						set_temp_variable = { tp_id = 142 }
+						set_temp_variable = { tp_target = THIS }
+						tp_log_action = yes
+						add_manpower = 1000000
 					}
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C1_enabled }
-					subtract_from_variable = { global.mst_variable_C1 = 1000000 }
+					add_to_variable = { global.mst_variable_C1 = 1000000 }
 					mst_reformat_variables = yes
 				}
 				if = {
 					limit = { has_global_flag = mst_variable_C2_enabled }
-					subtract_from_variable = { global.mst_variable_C2 = 1000000 }
+					add_to_variable = { global.mst_variable_C2 = 1000000 }
 					mst_reformat_variables = yes
-				}
-			}
-			mst_add_variable_C_click = {
-				if = {
-					limit = { has_global_flag = mst_variable_C1_enabled }
-					if = {
-						limit = {
-							any_country = { has_country_flag = mst_marked }
-						}
-						every_country = {
-							limit = { has_country_flag = mst_marked }
-							add_manpower = global.mst_variable_C1
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
-					}
-					if = {
-						limit = {
-							all_country = {
-								NOT = { has_country_flag = mst_marked }
-							}
-						}
-						add_manpower = global.mst_variable_C1
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
-					}
-					
-				}
-				if = {
-					limit = { has_global_flag = mst_variable_C2_enabled }
-					if = {
-						limit = {
-							any_country = { has_country_flag = mst_marked }
-						}
-						every_country = {
-							limit = { has_country_flag = mst_marked }
-							add_manpower = global.mst_variable_C2
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
-					}
-					if = {
-						limit = {
-							all_country = {
-								NOT = { has_country_flag = mst_marked }
-							}
-						}
-						add_manpower = global.mst_variable_C2
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
-					}
-					
-				}
-			}
-			mst_sub_variable_C_click = {
-				if = {
-					limit = {
-						any_country = { has_country_flag = mst_marked }
-					}
-					every_country = {
-						limit = { has_country_flag = mst_marked }
-						if = {
-							limit = { has_global_flag = mst_variable_C1_enabled }
-							set_variable = { global.mst_subber_variable = global.mst_variable_C1 }
-							multiply_variable = { global.mst_subber_variable = -1 }
-							add_manpower = global.mst_subber_variable
-							every_country={
-								news_event = { id = toolpacknews.301 days = 0}
-							}
-						}
-						if = {
-							limit = { has_global_flag = mst_variable_C2_enabled }
-							set_variable = { global.mst_subber_variable = global.mst_variable_C2 }
-							multiply_variable = { global.mst_subber_variable = -1 }
-							add_manpower = global.mst_subber_variable
-							every_country={
-								news_event = { id = toolpacknews.301 days = 0}
-							}
-						}
-					}
-				}
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = mst_marked }
-						}
-					}
-					if = {
-						limit = { has_global_flag = mst_variable_C1_enabled }
-						set_variable = { global.mst_subber_variable = global.mst_variable_C1 }
-						multiply_variable = { global.mst_subber_variable = -1 }
-						add_manpower = global.mst_subber_variable
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
-					}
-					if = {
-						limit = { has_global_flag = mst_variable_C2_enabled }
-						set_variable = { global.mst_subber_variable = global.mst_variable_C2 }
-						multiply_variable = { global.mst_subber_variable = -1 }
-						add_manpower = global.mst_subber_variable
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
-					}
 				}
 			}
 		}

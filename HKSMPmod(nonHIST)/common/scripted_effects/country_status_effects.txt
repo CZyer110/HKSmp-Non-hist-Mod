@@ -107,7 +107,10 @@ calculate_custom_statuses_effect = {
             limit = {
 				OR = {
 					is_subject = yes
-					check_variable = { f_temp < 30 }                              # Минимальный порог фабрик для статуса мажора
+					AND = {
+						check_variable = { f_temp < 30 }                              # Минимальный порог фабрик для статуса мажора
+						has_civil_war = no
+					}
 				}
                 OR = {
                     has_country_flag = custom_status_supermajor
@@ -170,6 +173,7 @@ calculate_custom_statuses_effect = {
                 check_variable = { f_temp < global.major_threshold_down }
                 has_country_flag = custom_status_major
 				NOT = { has_country_flag = custom_status_minor }
+				has_civil_war = no
             }
             clr_country_flag = custom_status_major
             set_country_flag = custom_status_minor

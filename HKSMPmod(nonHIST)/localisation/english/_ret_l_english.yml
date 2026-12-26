@@ -1,7 +1,7 @@
 ﻿l_english:
  
- ret_off:0 "Country Releasing Tool: £trigger_no"
- ret_on:0 "Country Releasing Tool: £trigger_yes"
+ ret_off: "Country Releasing Tool: £trigger_no"
+ ret_on: "Country Releasing Tool: £trigger_yes"
  RET_COUNTRY_ONE: "[toolpack_country_with_core_of_this_state_1]"
  RET_COUNTRY_TWO: "[toolpack_country_with_core_of_this_state_2]"
  RET_COUNTRY_THREE: "[toolpack_country_with_core_of_this_state_3]"

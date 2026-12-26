@@ -11,3 +11,16 @@ defined_text = {
 		localization_key = focus_changer_off
 	}
 }
+defined_text = {
+	name = HORSTTOOL_ACTIVITY
+
+	text = {
+		trigger = {
+			has_country_flag = transfer_enabled
+		}
+		localization_key = horstool_on
+	}
+	text = {
+		localization_key = horstool_off
+	}
+}

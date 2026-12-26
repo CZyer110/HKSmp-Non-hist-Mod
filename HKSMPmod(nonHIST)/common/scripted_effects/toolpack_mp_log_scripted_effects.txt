@@ -1,0 +1,203 @@
+toolpack_cycle_action_log_variables = {}
+tp_log_action = {
+	hidden_effect = {
+		clr_global_flag = toolpack_recently_written_to_log
+		set_global_flag = {
+			flag = toolpack_recently_written_to_log
+			days = 15
+			value = 1
+		}
+		every_country = {
+			limit = { is_ai = no }
+			clr_country_flag = tp_notification_dismissed
+		}
+
+		add_to_array = { array = global.toolpack_mp_action_array value = var:tp_id index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_array_targets value = var:tp_target index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_array_from value = var:tp_from index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_dates value = global.date index = 0 }
+
+		add_to_array = { array = global.toolpack_mp_action_count value = var:marked_states_count index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_st1 value = var:st_1 index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_st2 value = var:st_2 index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_st3 value = var:st_3 index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_st4 value = var:st_4 index = 0 }
+		add_to_array = { array = global.toolpack_mp_action_st5 value = var:st_5 index = 0 }
+
+		add_to_array = { array = global.tp_mp_notif_5_list value = var:tp_id index = 0 }
+		if = {
+			limit = { check_variable = { global.tp_mp_notif_5_list^num > 5 } }
+			remove_from_array = { array = global.tp_mp_notif_5_list index = 5 }
+		}
+	}
+}
+
+smt_log_states = {
+	hidden_effect = {
+		set_temp_variable = { marked_states_count = 0 }
+		if = {
+			limit = {
+				any_state = { has_state_flag = smt_marked }
+			}
+			every_state = {
+				limit = { has_state_flag = smt_marked }
+				add_to_temp_variable = { marked_states_count = 1 }
+				if = {
+					limit = { check_variable = { marked_states_count = 1 } }
+					set_temp_variable = { st_1 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 2 } }
+					set_temp_variable = { st_2 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 3 } }
+					set_temp_variable = { st_3 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 4 } }
+					set_temp_variable = { st_4 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 5 } }
+					set_temp_variable = { st_5 = THIS }
+				}
+			}
+		}
+		else = {
+			set_temp_variable = { marked_states_count = 1 }
+			set_temp_variable = { st_1 = THIS }
+		}
+		tp_log_action = yes
+	}
+}
+
+rmt_log_states = {
+	hidden_effect = {
+		set_temp_variable = { marked_states_count = 0 }
+		if = {
+			limit = {
+				any_state = { has_state_flag = rmt_marked }
+			}
+			every_state = {
+				limit = { has_state_flag = rmt_marked }
+				add_to_temp_variable = { marked_states_count = 1 }
+				if = {
+					limit = { check_variable = { marked_states_count = 1 } }
+					set_temp_variable = { st_1 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 2 } }
+					set_temp_variable = { st_2 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 3 } }
+					set_temp_variable = { st_3 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 4 } }
+					set_temp_variable = { st_4 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 5 } }
+					set_temp_variable = { st_5 = THIS }
+				}
+			}
+		}
+		else = {
+			set_temp_variable = { marked_states_count = 1 }
+			set_temp_variable = { st_1 = THIS }
+		}
+		tp_log_action = yes
+	}
+}
+
+mst_log_states = {
+	hidden_effect = {
+		set_temp_variable = { marked_states_count = 0 }
+		if = {
+			limit = {
+				any_state = { has_state_flag = mst_marked }
+			}
+			every_state = {
+				limit = { has_state_flag = mst_marked }
+				add_to_temp_variable = { marked_states_count = 1 }
+				if = {
+					limit = { check_variable = { marked_states_count = 1 } }
+					set_temp_variable = { st_1 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 2 } }
+					set_temp_variable = { st_2 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 3 } }
+					set_temp_variable = { st_3 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 4 } }
+					set_temp_variable = { st_4 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 5 } }
+					set_temp_variable = { st_5 = THIS }
+				}
+			}
+		}
+		else = {
+			set_temp_variable = { marked_states_count = 1 }
+			set_temp_variable = { st_1 = THIS }
+		}
+		tp_log_action = yes
+	}
+}
+
+bst_log_states = {
+	hidden_effect = {
+		set_temp_variable = { marked_states_count = 0 }
+		if = {
+			limit = {
+				any_state = { has_state_flag = bst_marked }
+			}
+			every_state = {
+				limit = { has_state_flag = bst_marked }
+				add_to_temp_variable = { marked_states_count = 1 }
+				if = {
+					limit = { check_variable = { marked_states_count = 1 } }
+					set_temp_variable = { st_1 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 2 } }
+					set_temp_variable = { st_2 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 3 } }
+					set_temp_variable = { st_3 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 4 } }
+					set_temp_variable = { st_4 = THIS }
+				}
+				else_if = {
+					limit = { check_variable = { marked_states_count = 5 } }
+					set_temp_variable = { st_5 = THIS }
+				}
+			}
+		}
+		else = {
+			set_temp_variable = { marked_states_count = 1 }
+			set_temp_variable = { st_1 = THIS }
+		}
+		tp_log_action = yes
+	}
+}
+
+toolpack_clear_old_log_variables = {
+	set_global_flag = {
+		flag = toolpack_recently_written_to_log
+		days = 30
+		value = 1
+	}
+	remove_from_array = { array = global.toolpack_mp_action_array index = 0 }
+	remove_from_array = { array = global.toolpack_mp_action_array_targets index = 0 }
+}

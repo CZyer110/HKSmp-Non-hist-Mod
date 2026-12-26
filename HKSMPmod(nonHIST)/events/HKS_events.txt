@@ -12,6 +12,17 @@ country_event = {
 		ai_chance = { factor = 1}
 	}
 }
+country_event = { # Изменения тулпака
+	id = country_status_help.2
+	title = country_status_help.2.t
+	desc = country_status_help.2.d
+	picture = GFX_report_event_generic_handshake
+	is_triggered_only = yes
+	option = {
+		name = country_status_help.2.a
+		ai_chance = { factor = 2}
+	}
+}
 
 
 ###########################
@@ -204,225 +215,376 @@ country_event = {
 	picture = GFX_report_event_yugoslavian_split
 	is_triggered_only = yes
 
-	option = { # Аннексия
+	option = {
 		name = ai_capitulate.1.a
 		ai_chance = {
 			factor = 10
 		}
-		custom_effect_tooltip = ai_capitulate_a_tooltip # Подсказка игроку
+		custom_effect_tooltip = ai_capitulate_a_tooltip
 		hidden_effect = {
-			clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
-			# Аннекс и передача флота
+			clr_country_flag = ai_event_active
 			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
-				transfer_navy = { target = event_target:boss_country }
-				event_target:boss_country = { annex_country = { target = PREV } }
+				limit = { has_country_flag = ai_capitulated_to_@ROOT }
+				transfer_navy = { target = ROOT }
+				ROOT = { annex_country = { target = PREV } }
 			}
-			# Очистка флагов
 			every_state = {
-				clr_state_flag = ai_boss_states
-				clr_state_flag = ai_capitulate_states
+				clr_state_flag = ai_capitulate_states_@ROOT
 			}
-			every_country = { clr_country_flag = ai_capitulated_country }
-			clr_country_flag = ai_boss_country
+			every_country = { clr_country_flag = ai_capitulated_to_@ROOT }
 		}
 	}
-	
-	option = { # Одна большая марионетка
+
+	option = {
 		name = ai_capitulate.1.b
 		ai_chance = {
 			factor = 0
 		}
-		custom_effect_tooltip = ai_capitulate_b_tooltip # Подсказка игроку
+		custom_effect_tooltip = ai_capitulate_b_tooltip
 		hidden_effect = {
-			clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
-			# Передача флота, нацдух, выделение как марионетка
+			clr_country_flag = ai_event_active
+			
 			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
-				event_target:boss_country = { puppet = PREV } 
-				transfer_navy = { target = event_target:boss_country }
-				add_ideas = ai_capitulate_cic_transfer_idea
-				
-				# Ресурсы и очистка флагов
+				limit = { has_country_flag = ai_capitulated_to_@ROOT }
+				transfer_navy = { target = ROOT }
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
+
 				every_owned_state = {
-					PREV = {
+					owner = {
 						give_resource_rights = {
-							receiver = event_target:boss_country
+							receiver = ROOT
 							state = PREV
 						}
 					}
 				}
 				every_owned_state = {
-					limit = { 
+					limit = {
 						OR = {
-							is_core_of = event_target:boss_country 
-							is_claimed_by = event_target:boss_country 
+							is_core_of = ROOT
+							is_claimed_by = ROOT
 						}
 					}
-					transfer_state_to = event_target:boss_country
+					transfer_state_to = ROOT
 				}
 			}
-			
-			# Очистка флагов
-			every_country = { clr_country_flag = ai_capitulated_country }
+			every_country = { clr_country_flag = ai_capitulated_to_@ROOT }
 			every_state = {
-				clr_state_flag = ai_boss_states
-				clr_state_flag = ai_capitulate_states
+				clr_state_flag = ai_capitulate_states_@ROOT
 			}
-			clr_country_flag = ai_boss_country
 		}
 	}
-	
-	option = { # Разделить на марионетки
+
+	option = {
 		name = ai_capitulate.1.c
 		ai_chance = {
 			factor = 0
 		}
-		trigger = {
-			
-		}
-		custom_effect_tooltip = ai_capitulate_c_tooltip # Подсказка игроку
+		custom_effect_tooltip = ai_capitulate_c_tooltip
 		hidden_effect = {
-			# Выделение множества марионеток
+			every_country = {
+				limit = { has_country_flag = ai_capitulated_to_@ROOT }
+				transfer_navy = { target = ROOT }
+			}
 			every_possible_country = {
 				limit = {
 					exists = no
-					NOT = { has_country_flag = ai_capitulated_country }
-					any_core_state = { has_state_flag = ai_capitulate_states }
+					NOT = { has_country_flag = ai_capitulated_to_@ROOT }
+					check_variable = { num_core_states = 1 }
+					any_core_state = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
 				}
 				every_core_state = {
-					limit = {  has_state_flag = ai_capitulate_states }
-					transfer_state_to = event_target:boss_country
+					limit = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+					transfer_state_to = PREV
 				}
-				event_target:boss_country = {
-					release_puppet_on_controlled = PREV
-					set_autonomy = { 
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					set_autonomy = {
 						target = PREV
 						autonomy_state = autonomy_integrated_puppet
 					}
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
 				}
-				add_ideas = ai_capitulate_integrated_cic_transfer_idea
 			}
-			
-			# Выделение как марионетка только в их национальных регионах
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = { has_country_flag = ai_capitulated_to_@ROOT }
+					check_variable = { num_core_states = 2 }
+					any_core_state = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+				}
+				every_core_state = {
+					limit = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+					transfer_state_to = PREV
+				}
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_integrated_puppet
+					}
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
+			}
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = { has_country_flag = ai_capitulated_to_@ROOT }
+					any_core_state = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+				}
+				every_core_state = {
+					limit = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+					transfer_state_to = PREV
+				}
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_integrated_puppet
+					}
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
+			}
 			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
+				limit = { has_country_flag = ai_capitulated_to_@ROOT }
 				if = {
 					limit = { exists = yes }
-					event_target:boss_country = {
+					ROOT = {
 						puppet = PREV
 					}
 				}
 				else = {
-					event_target:boss_country = {
-						release_puppet = PREV
+					every_core_state = {
+						limit = {
+							has_state_flag = ai_capitulate_states_@ROOT
+							owner = { has_country_flag = ai_capitulated_to_@ROOT }
+						}
+						transfer_state_to = PREV
+					}
+					ROOT = {
+						puppet = PREV
 					}
 				}
-				# Передача флота, нацдух, ресурсы
-				transfer_navy = { target = event_target:boss_country } 
-				add_ideas = ai_capitulate_cic_transfer_idea
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
 			}
-			
-			# Очистка флагов (не всех)
-			every_country = { clr_country_flag = ai_capitulated_country }
-			clr_country_flag = ai_boss_country
-			
-			# Ивент для продолжения эффектов
+			every_country = { clr_country_flag = ai_capitulated_to_@ROOT }
 			country_event = { id = ai_capitulate.2 hours = 1 }
 		}
 	}
-	option = { # Забрать мейнланд
+
+	option = {
 		name = ai_capitulate.1.d
 		ai_chance = {
 			factor = 0
 		}
-		trigger = {
-			NOT = {
-				all_state = {
-					has_state_flag = ai_capitulate_states
-					is_on_same_continent_as = ROOT # на том же континенте
-				}
-			}
-		}
-		custom_effect_tooltip = ai_capitulate_d_tooltip # Подсказка игроку
+		custom_effect_tooltip = ai_capitulate_d_tooltip
 		hidden_effect = {
-			# Выделение множества марионеток
+			every_country = {
+				limit = { has_country_flag = ai_capitulated_to_@ROOT }
+				transfer_navy = { target = ROOT }
+			}
 			every_possible_country = {
 				limit = {
 					exists = no
-					NOT = { has_country_flag = ai_capitulated_country }
-					any_core_state = { has_state_flag = ai_capitulate_states }
+					NOT = { has_country_flag = ai_capitulated_to_@ROOT }
+					check_variable = { num_core_states = 1 }
+					any_core_state = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
 				}
 				every_core_state = {
-					limit = {  has_state_flag = ai_capitulate_states }
-					transfer_state_to = event_target:boss_country
+					limit = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+					transfer_state_to = PREV
 				}
-				event_target:boss_country = {
-					release_puppet_on_controlled = PREV
-					set_autonomy = { 
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					set_autonomy = {
 						target = PREV
 						autonomy_state = autonomy_integrated_puppet
 					}
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
 				}
-				add_ideas = ai_capitulate_integrated_cic_transfer_idea
 			}
-			
-			# Выделение как марионетка только в их национальных регионах
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = { has_country_flag = ai_capitulated_to_@ROOT }
+					check_variable = { num_core_states = 2 }
+					any_core_state = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+				}
+				every_core_state = {
+					limit = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+					transfer_state_to = PREV
+				}
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_integrated_puppet
+					}
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
+			}
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = { has_country_flag = ai_capitulated_to_@ROOT }
+					any_core_state = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+				}
+				every_core_state = {
+					limit = {
+						has_state_flag = ai_capitulate_states_@ROOT
+						owner = { has_country_flag = ai_capitulated_to_@ROOT }
+					}
+					transfer_state_to = PREV
+				}
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					puppet = PREV
+					set_autonomy = {
+						target = PREV
+						autonomy_state = autonomy_integrated_puppet
+					}
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
+			}
 			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
+				limit = { has_country_flag = ai_capitulated_to_@ROOT }
 				if = {
 					limit = { exists = yes }
-					event_target:boss_country = {
+					ROOT = {
 						puppet = PREV
 					}
 				}
 				else = {
-					event_target:boss_country = {
-						release_puppet = PREV
+					every_core_state = {
+						limit = {
+							has_state_flag = ai_capitulate_states_@ROOT
+							owner = { has_country_flag = ai_capitulated_to_@ROOT }
+						}
+						transfer_state_to = PREV
+					}
+					ROOT = {
+						puppet = PREV
 					}
 				}
-				# Передача флота, нацдух, ресурсы
-				transfer_navy = { target = event_target:boss_country } 
-				add_ideas = ai_capitulate_cic_transfer_idea
+				set_variable = { ai_fixed_cic = num_of_civilian_factories }
+				multiply_variable = { ai_fixed_cic = 0.5 }
+				round_variable = ai_fixed_cic
+				ROOT = {
+					add_offsite_building = {
+						type = industrial_complex
+						level = PREV.ai_fixed_cic
+					}
+				}
 			}
-			
-			# Очистка флагов (не всех)
-			every_country = { clr_country_flag = ai_capitulated_country }
-			clr_country_flag = ai_boss_country
-			
-			# Ивент для продолжения эффектов
+			every_country = { clr_country_flag = ai_capitulated_to_@ROOT }
 			country_event = { id = ai_capitulate.3 hours = 1 }
 		}
 	}
 }
+
 country_event = {
 	id = ai_capitulate.2
 	is_triggered_only = yes
 	hidden = yes
 	immediate = {
-		clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
-		
-		# Забираем все регионы с нацкорками и претензиями, нормально выделяем раздробленные государства
+		clr_country_flag = ai_event_active
 		every_state = {
-			limit = { 
+			limit = {
+				has_state_flag = ai_capitulate_states_@ROOT
 				OR = {
-					AND = {
-						has_state_flag = ai_capitulate_states
-						OR = {
-							is_core_of = event_target:boss_country 
-							is_claimed_by = event_target:boss_country 
-						}
-					}
-					has_state_flag = ai_boss_states
+					is_core_of = ROOT
+					is_claimed_by = ROOT
 				}
 			}
 			transfer_state_to = ROOT
 		}
-		
-		# Отбираем ресурсы
 		every_state = {
 			limit = {
-				has_state_flag = ai_capitulate_states
+				has_state_flag = ai_capitulate_states_@ROOT
 				NOT = { is_owned_by = ROOT }
 			}
 			owner = {
@@ -432,46 +594,32 @@ country_event = {
 				}
 			}
 		}
-		
-		# Вот теперь полностью очищаем флаги
 		every_state = {
-			clr_state_flag = ai_boss_states
-			clr_state_flag = ai_capitulate_states
+			clr_state_flag = ai_capitulate_states_@ROOT
 		}
 	}
 }
+
 country_event = {
 	id = ai_capitulate.3
 	is_triggered_only = yes
 	hidden = yes
 	immediate = {
-		clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
-		
-		# Забираем все регионы с нацкорками, претензиями и на нашем континенте!!!, нормально выделяем раздробленные государства
-		every_state = { 
-			limit = { 
+		clr_country_flag = ai_event_active
+		every_state = {
+			limit = {
+				has_state_flag = ai_capitulate_states_@ROOT
 				OR = {
-					AND = {
-						has_state_flag = ai_capitulate_states
-						OR = {
-							is_core_of = event_target:boss_country 
-							is_claimed_by = event_target:boss_country 
-						}
-					}
-					AND = {
-						has_state_flag = ai_capitulate_states
-						is_on_same_continent_as = ROOT # на том же континенте
-					}
-					has_state_flag = ai_boss_states
+					is_core_of = ROOT
+					is_claimed_by = ROOT
+					is_on_same_continent_as = ROOT
 				}
 			}
 			transfer_state_to = ROOT
 		}
-		
-		# Отбираем ресурсы
-		every_state = { 
+		every_state = {
 			limit = {
-				has_state_flag = ai_capitulate_states
+				has_state_flag = ai_capitulate_states_@ROOT
 				NOT = { is_owned_by = ROOT }
 			}
 			owner = {
@@ -481,11 +629,8 @@ country_event = {
 				}
 			}
 		}
-		
-		# Вот теперь полностью очищаем флаги
 		every_state = {
-			clr_state_flag = ai_boss_states
-			clr_state_flag = ai_capitulate_states
+			clr_state_flag = ai_capitulate_states_@ROOT
 		}
 	}
 }

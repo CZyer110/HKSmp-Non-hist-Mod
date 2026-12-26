@@ -206,12 +206,6 @@ hks_fast_conference = {
 		allow_achievements = yes
 	}
 	option = {
-		name = fast_conference_full
-		text = fast_conference_full_text
-		desc = fast_conference_full_text_desc
-		allow_achievements = yes
-	}
-	option = {
 		name = fast_conference_off
 		text = fast_conference_off_text
 		desc = fast_conference_off_text_desc

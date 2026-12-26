@@ -1,6 +1,6 @@
 ﻿l_english:
- cct_off:0 "Country Cosmetic Tool: £trigger_no"
- cct_on:0 "Country Cosmetic Tool: £trigger_yes"
+ cct_off: "Country Cosmetic Tool: £trigger_no"
+ cct_on: "Country Cosmetic Tool: £trigger_yes"
  CCT_democratic_pretend: "Pretend to be §YDemocratic§!"
  CCT_neutrality_pretend: "Pretend to be §YNon-Aligned§!"
  CCT_fascism_pretend: "Pretend to be §YFascist§!"

@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = mst_S_enabled
+				has_global_flag = mst_S_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -89,6 +89,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 149 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -96,9 +101,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = 1000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -108,9 +110,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = 1000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -134,6 +133,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 150 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -141,9 +145,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = 10000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -153,9 +154,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = 10000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -179,6 +177,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 151 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -186,9 +189,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = 100000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -198,9 +198,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = 100000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -224,6 +221,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 152 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -231,9 +233,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = 1000000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -243,9 +242,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = 1000000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -269,6 +265,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 153 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -276,9 +277,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = -1000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -288,9 +286,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = -1000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -314,6 +309,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 154 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -321,9 +321,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = -10000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -333,9 +330,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = -10000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -359,6 +353,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 155 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -366,9 +365,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = -100000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -378,9 +374,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = -100000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -404,6 +397,11 @@ scripted_gui = {
 							}
 						}
 					}
+					set_temp_variable = { tp_id = 156 }
+					set_temp_variable = { tp_target = THIS }
+					set_temp_variable = { tp_from = OWNER }
+					mst_log_states = yes
+
 					if = {
 						limit = {
 							any_state = { has_state_flag = mst_marked }
@@ -411,9 +409,6 @@ scripted_gui = {
 						every_state = {
 							limit = { has_state_flag = mst_marked }
 							add_manpower = -1000000
-						}
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
 						}
 					}
 					if = {
@@ -423,9 +418,6 @@ scripted_gui = {
 							}
 						}
 						add_manpower = -1000000
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -440,6 +432,11 @@ scripted_gui = {
 				}
 			}
 			mst_add_variable_S_click = {
+				set_temp_variable = { tp_id = 157 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				mst_log_states = yes
+
 				if = {
 					limit = { has_global_flag = mst_variable_S1_enabled }
 					if = {
@@ -484,6 +481,11 @@ scripted_gui = {
 				}
 			}
 			mst_sub_variable_S_click = {
+				set_temp_variable = { tp_id = 158 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				mst_log_states = yes
+
 				if = {
 					limit = {
 						any_state = { has_state_flag = mst_marked }
@@ -495,18 +497,12 @@ scripted_gui = {
 							set_variable = { global.mst_subber_variable = global.mst_variable_S1 }
 							multiply_variable = { global.mst_subber_variable = -1 }
 							add_manpower = global.mst_subber_variable
-							every_country={
-								news_event = { id = toolpacknews.301 days = 0}
-							}
 						}
 						if = {
 							limit = { has_global_flag = mst_variable_S2_enabled }
 							set_variable = { global.mst_subber_variable = global.mst_variable_S2 }
 							multiply_variable = { global.mst_subber_variable = -1 }
 							add_manpower = global.mst_subber_variable
-							every_country={
-								news_event = { id = toolpacknews.301 days = 0}
-							}
 						}
 					}
 				}
@@ -521,18 +517,12 @@ scripted_gui = {
 						set_variable = { global.mst_subber_variable = global.mst_variable_S1 }
 						multiply_variable = { global.mst_subber_variable = -1 }
 						add_manpower = global.mst_subber_variable
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 					if = {
 						limit = { has_global_flag = mst_variable_S2_enabled }
 						set_variable = { global.mst_subber_variable = global.mst_variable_S2 }
 						multiply_variable = { global.mst_subber_variable = -1 }
 						add_manpower = global.mst_subber_variable
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 			}

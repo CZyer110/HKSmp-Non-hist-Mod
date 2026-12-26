@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = rmt_enabled
+				has_global_flag = rmt_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -96,6 +96,12 @@ scripted_gui = {
 			rmt_chromium_off_click = {
 				clr_global_flag = rmt_chromium_enabled
 			}
+			rmt_coal_on_click = {
+				set_global_flag = rmt_coal_enabled
+			}
+			rmt_coal_off_click = {
+				clr_global_flag = rmt_coal_enabled
+			}
 			rmt_state_modifier_on_click = {
 				set_global_flag = rmt_state_modifier_enabled
 			}
@@ -115,6 +121,10 @@ scripted_gui = {
 			#	clr_global_flag = rmt_var_2_enabled
 			#}
 			rmt_add_1_click = {
+				set_temp_variable = { tp_id = 118 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					add_to_variable = { global.rmt_variable_1 = 1 }
@@ -135,18 +145,12 @@ scripted_gui = {
 							type = oil
 							amount = 1
 						}
-						every_country={
-							news_event = { id = toolpacknews.224 days = 0}
-						}
 					}
 					if = {
 						limit = { has_global_flag = rmt_rubber_enabled }
 						add_resource = {
 							type = rubber
 							amount = 1
-						}
-						every_country={
-							news_event = { id = toolpacknews.218 days = 0}
 						}
 					}
 					if = {
@@ -155,18 +159,12 @@ scripted_gui = {
 							type = steel
 							amount = 1
 						}
-						every_country={
-							news_event = { id = toolpacknews.219 days = 0}
-						}
 					}
 					if = {
 						limit = { has_global_flag = rmt_alu_enabled }
 						add_resource = {
 							type = aluminium
 							amount = 1
-						}
-						every_country={
-							news_event = { id = toolpacknews.220 days = 0}
 						}
 					}
 					if = {
@@ -175,9 +173,6 @@ scripted_gui = {
 							type = tungsten
 							amount = 1
 						}
-						every_country={
-							news_event = { id = toolpacknews.221 days = 0}
-						}
 					}
 					if = {
 						limit = { has_global_flag = rmt_chromium_enabled }
@@ -185,8 +180,12 @@ scripted_gui = {
 							type = chromium
 							amount = 1
 						}
-						every_country={
-							news_event = { id = toolpacknews.222 days = 0}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
+							amount = 1
 						}
 					}
 					if = {
@@ -195,9 +194,6 @@ scripted_gui = {
 							modifier = { local_resources = 0.01 }
 						}
 						add_to_variable = { rmt_modifier_size = 1 }
-						every_country={
-							news_event = { id = toolpacknews.301 days = 0}
-						}
 					}
 				}
 				if = {
@@ -212,18 +208,12 @@ scripted_gui = {
 								type = oil
 								amount = 1
 							}
-						every_country={
-							news_event = { id = toolpacknews.224 days = 0}
-						}
 						}
 						if = {
 							limit = { has_global_flag = rmt_rubber_enabled }
 							add_resource = {
 								type = rubber
 								amount = 1
-							}
-							every_country={
-								news_event = { id = toolpacknews.219 days = 0}
 							}
 						}
 						if = {
@@ -232,18 +222,12 @@ scripted_gui = {
 								type = steel
 								amount = 1
 							}
-							every_country={
-								news_event = { id = toolpacknews.220 days = 0}
-							}
 						}
 						if = {
 							limit = { has_global_flag = rmt_alu_enabled }
 							add_resource = {
 								type = aluminium
 								amount = 1
-							}
-							every_country={
-								news_event = { id = toolpacknews.221 days = 0}
 							}
 						}
 						if = {
@@ -252,9 +236,6 @@ scripted_gui = {
 								type = tungsten
 								amount = 1
 							}
-							every_country={
-								news_event = { id = toolpacknews.222 days = 0}
-							}
 						}
 						if = {
 							limit = { has_global_flag = rmt_chromium_enabled }
@@ -262,8 +243,12 @@ scripted_gui = {
 								type = chromium
 								amount = 1
 							}
-							every_country={
-								news_event = { id = toolpacknews.301 days = 0}
+						}
+						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = 1
 							}
 						}
 						if = {
@@ -277,6 +262,10 @@ scripted_gui = {
 				}
 			}
 			rmt_add_5_click = {
+				set_temp_variable = { tp_id = 119 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					add_to_variable = { global.rmt_variable_1 = 5 }
@@ -330,6 +319,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = 5
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = 5
 						}
 					}
@@ -390,6 +386,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = 5
+							}
+						}
+						if = {
 							limit = { has_global_flag = rmt_state_modifier_enabled }
 							add_state_modifier = {
 								modifier = { local_resources = 0.05 }
@@ -398,11 +401,12 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			rmt_add_25_click = {
+				set_temp_variable = { tp_id = 120 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					add_to_variable = { global.rmt_variable_1 = 25 }
@@ -456,6 +460,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = 25
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = 25
 						}
 					}
@@ -516,6 +527,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = 25
+							}
+						}
+						if = {
 							limit = { has_global_flag = rmt_state_modifier_enabled }
 							add_state_modifier = {
 								modifier = { local_resources = 0.25 }
@@ -524,11 +542,12 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			rmt_add_200_click = {
+				set_temp_variable = { tp_id = 121 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					add_to_variable = { global.rmt_variable_1 = 200 }
@@ -582,6 +601,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = 200
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = 200
 						}
 					}
@@ -642,6 +668,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = 200
+							}
+						}
+						if = {
 							limit = { has_global_flag = rmt_state_modifier_enabled }
 							add_state_modifier = {
 								modifier = { local_resources = 2 }
@@ -650,11 +683,12 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			rmt_sub_1_click = {
+				set_temp_variable = { tp_id = 122 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					subtract_from_variable = { global.rmt_variable_1 = 1 }
@@ -708,6 +742,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = -1
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = -1
 						}
 					}
@@ -772,6 +813,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = -1
+							}
+						}
+						if = {
 							limit = {
 								has_global_flag = rmt_state_modifier_enabled
 								mrt_has_resources = yes
@@ -784,11 +832,12 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			rmt_sub_5_click = {
+				set_temp_variable = { tp_id = 123 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					subtract_from_variable = { global.rmt_variable_1 = 5 }
@@ -842,6 +891,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = -5
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = -5
 						}
 					}
@@ -906,6 +962,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = -5
+							}
+						}
+						if = {
 							limit = {
 								has_global_flag = rmt_state_modifier_enabled
 								mrt_has_resources = yes
@@ -918,11 +981,12 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			rmt_sub_25_click = {
+				set_temp_variable = { tp_id = 124 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					subtract_from_variable = { global.rmt_variable_1 = 25 }
@@ -976,6 +1040,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = -25
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = -25
 						}
 					}
@@ -1040,6 +1111,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = -25
+							}
+						}
+						if = {
 							limit = {
 								has_global_flag = rmt_state_modifier_enabled
 								mrt_has_resources = yes
@@ -1052,11 +1130,12 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			rmt_sub_200_click = {
+				set_temp_variable = { tp_id = 125 }
+				set_temp_variable = { tp_target = THIS }
+				set_temp_variable = { tp_from = OWNER }
+				rmt_log_states = yes
 				if = {
 					limit = { has_global_flag = rmt_var_1_enabled }
 					subtract_from_variable = { global.rmt_variable_1 = 200 }
@@ -1110,6 +1189,13 @@ scripted_gui = {
 						limit = { has_global_flag = rmt_chromium_enabled }
 						add_resource = {
 							type = chromium
+							amount = -200
+						}
+					}
+					if = {
+						limit = { has_global_flag = rmt_coal_enabled }
+						add_resource = {
+							type = coal
 							amount = -200
 						}
 					}
@@ -1174,6 +1260,13 @@ scripted_gui = {
 							}
 						}
 						if = {
+							limit = { has_global_flag = rmt_coal_enabled }
+							add_resource = {
+								type = coal
+								amount = -200
+							}
+						}
+						if = {
 							limit = {
 								has_global_flag = rmt_state_modifier_enabled
 								mrt_has_resources = yes
@@ -1185,9 +1278,6 @@ scripted_gui = {
 							subtract_from_variable = { rmt_modifier_size = 200 }
 						}
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			#rmt_sub_var_click = {
@@ -1390,6 +1480,12 @@ scripted_gui = {
 			rmt_chromium_off_visible = {
 				has_global_flag = rmt_chromium_enabled
 			}
+			rmt_coal_on_visible = {
+				NOT = { has_global_flag = rmt_coal_enabled }
+			}
+			rmt_coal_off_visible = {
+				has_global_flag = rmt_coal_enabled
+			}
 			rmt_state_modifier_on_visible = {
 				NOT = { has_global_flag = rmt_state_modifier_enabled }
 			}
@@ -1418,6 +1514,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1430,6 +1527,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1448,6 +1546,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1460,6 +1559,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1478,6 +1578,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1490,6 +1591,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1508,6 +1610,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1520,6 +1623,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1538,6 +1642,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1550,6 +1655,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1568,6 +1674,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1580,6 +1687,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1598,6 +1706,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1610,6 +1719,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled
@@ -1628,6 +1738,7 @@ scripted_gui = {
 							has_global_flag = rmt_alu_enabled
 							has_global_flag = rmt_tungsten_enabled
 							has_global_flag = rmt_chromium_enabled
+							has_global_flag = rmt_coal_enabled
 							has_global_flag = rmt_state_modifier_enabled
 						}
 						NOT = { has_global_flag = rmt_var_1_enabled }
@@ -1640,6 +1751,7 @@ scripted_gui = {
 						NOT = { has_global_flag = rmt_alu_enabled }
 						NOT = { has_global_flag = rmt_tungsten_enabled }
 						NOT = { has_global_flag = rmt_chromium_enabled }
+						NOT = { has_global_flag = rmt_coal_enabled }
 						NOT = { has_global_flag = rmt_state_modifier_enabled }
 						OR = {
 							has_global_flag = rmt_var_1_enabled

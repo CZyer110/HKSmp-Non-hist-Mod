@@ -3818,7 +3818,7 @@
 		available_if_capitulated = yes
 		prerequisite = { focus = RCP_divine_rulership }
 		completion_reward = {
-			add_ideas = king
+			add_ideas = rcp_king
 		}
 	}
 

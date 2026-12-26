@@ -1,0 +1,27 @@
+scripted_gui = {
+	toolpack_notification_gui = {
+		context_type = player_context
+		window_name = "toolpack_notification_window"
+		visible = {
+			has_global_flag = toolpack_recently_written_to_log
+			NOT = { has_country_flag = tp_notification_dismissed }
+			NOT = { has_country_flag = tp_notifications_permanently_disabled }
+		}
+		effects = {
+			dismiss_all_notif_btn_click = {
+				ROOT = { set_country_flag = tp_notification_dismissed }
+			}
+			dismiss_all_notif_btn_shift_click = {
+				ROOT = { set_country_flag = tp_notifications_permanently_disabled }
+			}
+		}
+		dynamic_lists = {
+			tp_notifications_grid = {
+				array = global.tp_mp_notif_5_list
+				index = i
+				value = v
+				entry_container = tp_notification_entry
+			}
+		}
+	}
+}

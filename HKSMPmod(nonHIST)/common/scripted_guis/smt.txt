@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = smt_enabled
+				has_global_flag = smt_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -35,6 +35,56 @@ scripted_gui = {
 				FROM.OWNER = {
 					every_owned_state = {
 						set_state_flag = smt_marked
+					}
+				}
+			}
+			smt_nuke_button_click = {
+				set_temp_variable = { tp_id = 242 }
+				set_temp_variable = { tp_target = FROM.FROM }
+				set_temp_variable = { tp_from = FROM.owner }
+				smt_log_states = yes
+				if = {
+					limit = {
+						any_state = { has_state_flag = smt_marked }
+					}
+					every_state = {
+						limit = { has_state_flag = smt_marked }
+						FROM.owner = {
+							launch_nuke = {
+								state = PREV
+								use_nuke = no
+								nuke_type = nuclear_bomb
+							}
+						}
+						bathe_in_hellfire_nuclear = yes
+						custom_effect_tooltip = raid_nuclear_strike_tt
+						add_dynamic_modifier = {
+							modifier = fallout_atomic
+							days = 365
+						}
+						if = {
+							limit = {
+								NOT = {
+									has_global_flag = smt_turned_off_autoclear
+								}
+							}
+							clr_state_flag = smt_marked
+						}
+					}
+				}
+				else = {
+					FROM.owner = {
+						launch_nuke = {
+							state = FROM.FROM
+							use_nuke = no
+							nuke_type = nuclear_bomb
+						}
+					}
+					bathe_in_hellfire_nuclear = yes
+					custom_effect_tooltip = raid_nuclear_strike_tt
+					add_dynamic_modifier = {
+						modifier = fallout_atomic
+						days = 365
 					}
 				}
 			}
@@ -75,8 +125,13 @@ scripted_gui = {
 				}
 			}
 			smt_transfer_ownership_click = {
+				set_temp_variable = { tp_id = 53 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
 				every_state = {
 					limit = { has_state_flag = smt_marked }
+					
 					FROM.OWNER = { transfer_state = PREV }
 					if = {
 						limit = {
@@ -87,12 +142,13 @@ scripted_gui = {
 						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.6 days = 0}
-				}
 				bst_count_civf = yes
 			}
 			smt_transfer_control_click = {
+				set_temp_variable = { tp_id = 243 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
 				every_state = {
 					limit = { has_state_flag = smt_marked }
 					FROM.OWNER = { set_state_controller = PREV }
@@ -105,12 +161,13 @@ scripted_gui = {
 						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.6 days = 0}
-				}
 				bst_count_civf = yes
 			}
 			smt_transfer_resource_click = {
+				set_temp_variable = { tp_id = 244 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
 				every_state = {
 					limit = { has_state_flag = smt_marked }
 					OWNER = {			#owner of the state
@@ -133,258 +190,371 @@ scripted_gui = {
 						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.7 days = 0}
-				}
 				bst_count_civf = yes
 			}
 			smt_set_capital_click = {
 				random_country = {
 					limit = { owns_state = FROM.FROM }
+					set_temp_variable = { tp_id = 245 }
+					set_temp_variable = { tp_target = FROM.FROM }
+					set_temp_variable = { tp_from = THIS }
+					tp_log_action = yes
 					set_capital = { state = FROM.FROM }
-				}
-				owner={
-					news_event = { id = toolpacknews.8 days = 0}
 				}
 			}
 			smt_core_states_click = {
-				every_state = {
-					limit = { has_state_flag = smt_marked }
-					FROM.OWNER = { add_state_core = PREV }
-					if = {
-						limit = {
-							NOT = {
-								has_global_flag = smt_turned_off_autoclear
-							}
+				set_temp_variable = { tp_id = 246 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked }
+						FROM.OWNER = { add_state_core = PREV }
+						if = {
+							limit = { NOT = { has_global_flag = smt_turned_off_autoclear } }
+							clr_state_flag = smt_marked
 						}
-						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.9 days = 0}
+				else = {
+					OWNER = { add_state_core = PREV }
 				}
 			}
 			smt_uncore_states_click = {
-				every_state = {
-					limit = { has_state_flag = smt_marked }
-					FROM.OWNER = { remove_state_core = PREV }
-					if = {
-						limit = {
-							NOT = {
-								has_global_flag = smt_turned_off_autoclear
-							}
+				set_temp_variable = { tp_id = 247 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked }
+						FROM.OWNER = { remove_state_core = PREV }
+						if = {
+							limit = { NOT = { has_global_flag = smt_turned_off_autoclear } }
+							clr_state_flag = smt_marked
 						}
-						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.10 days = 0}
+				else = {
+					OWNER = { remove_state_core = PREV }
 				}
 			}
 			smt_claim_states_click = {
-				every_state = {
-					limit = { has_state_flag = smt_marked }
-					FROM.OWNER = { add_state_claim = PREV }
-					if = {
-						limit = {
-							NOT = {
-								has_global_flag = smt_turned_off_autoclear
-							}
+				set_temp_variable = { tp_id = 248 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked }
+						FROM.OWNER = { add_state_claim = PREV }
+						if = {
+							limit = { NOT = { has_global_flag = smt_turned_off_autoclear } }
+							clr_state_flag = smt_marked
 						}
-						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.11 days = 0}
+				else = {
+					OWNER = { add_state_claim = PREV }
 				}
 			}
 			smt_unclaim_states_click = {
-				every_state = {
-					limit = { has_state_flag = smt_marked }
-					FROM.OWNER = { remove_state_claim = PREV }
-					if = {
-						limit = {
-							NOT = {
-								has_global_flag = smt_turned_off_autoclear
-							}
+				set_temp_variable = { tp_id = 249 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked }
+						FROM.OWNER = { remove_state_claim = PREV }
+						if = {
+							limit = { NOT = { has_global_flag = smt_turned_off_autoclear } }
+							clr_state_flag = smt_marked
 						}
-						clr_state_flag = smt_marked
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.12 days = 0}
+				else = {
+					OWNER = { remove_state_claim = PREV }
 				}
 			}
 			smt_demilitarize_click = {
-				FROM.OWNER = {
+				set_temp_variable = { tp_id = 250 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
 					every_state = {
 						limit = { has_state_flag = smt_marked }
 						set_demilitarized_zone = yes
 						if = {
-							limit = {
-								NOT = {
-									has_global_flag = smt_turned_off_autoclear
-								}
-							}
+							limit = { NOT = { has_global_flag = smt_turned_off_autoclear } }
 							clr_state_flag = smt_marked
 						}
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.13 days = 0}
+				else = {
+					set_demilitarized_zone = yes
 				}
 			}
 			smt_remilitarize_click = {
-				FROM.OWNER = {
+				set_temp_variable = { tp_id = 251 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
 					every_state = {
 						limit = { has_state_flag = smt_marked }
 						set_demilitarized_zone = no
 						if = {
-							limit = {
-								NOT = {
-									has_global_flag = smt_turned_off_autoclear
-								}
-							}
+							limit = { NOT = { has_global_flag = smt_turned_off_autoclear } }
 							clr_state_flag = smt_marked
 						}
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.14 days = 0}
+				else = {
+					set_demilitarized_zone = no
 				}
 			}
 			smt_upgrade_state_category_click = {
-				FROM.OWNER = {
+				set_temp_variable = { tp_id = 252 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
 					every_state = {
 						limit = { has_state_flag = smt_marked }
 						smt_upgrade_state_category = yes
-						#clr_state_flag = smt_marked	#needs repeated use
 					}
 				}
-				owner={
-					news_event = { id = toolpacknews.15 days = 0}
+				else = {
+					smt_upgrade_state_category = yes
 				}
 			}
 			smt_downgrade_state_category_click = {
-				FROM.OWNER = {
+				set_temp_variable = { tp_id = 253 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
 					every_state = {
 						limit = { has_state_flag = smt_marked }
 						smt_downgrade_state_category = yes
-						#clr_state_flag = smt_marked	#needs repeated use
 					}
+				}
+				else = {
+					smt_downgrade_state_category = yes
 				}
 			}
 			smt_increase_resistance_1_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 254 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_resistance = 1
 					}
-					add_resistance = 1
 				}
-				owner={
-					news_event = { id = toolpacknews.16 days = 0}
+				else_if = {
+					limit = { has_resistance = yes }
+					add_resistance = 1
 				}
 			}
 			smt_increase_resistance_5_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 255 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_resistance = 5
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_resistance = 5
 				}
 			}
 			smt_increase_resistance_20_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 256 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_resistance = 20
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_resistance = 20
 				}
 			}
 			smt_decrease_resistance_1_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 257 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_resistance = -1
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_resistance = -1
 				}
 			}
 			smt_decrease_resistance_5_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 258 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_resistance = -5
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_resistance = -5
 				}
 			}
 			smt_decrease_resistance_20_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 259 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_resistance = -20
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_resistance = -20
 				}
 			}
-
-
-			#####
 			smt_increase_compliance_1_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 260 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_compliance = 1
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_compliance = 1
 				}
 			}
 			smt_increase_compliance_5_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 261 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_compliance = 5
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_compliance = 5
 				}
 			}
 			smt_increase_compliance_20_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 262 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_compliance = 20
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_compliance = 20
 				}
 			}
 			smt_decrease_compliance_1_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 263 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_compliance = -1
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_compliance = -1
 				}
 			}
 			smt_decrease_compliance_5_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 264 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_compliance = -5
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_compliance = -5
 				}
 			}
 			smt_decrease_compliance_20_click = {
-				every_state = {
-					limit = {
-						has_state_flag = smt_marked
-						has_resistance = yes
+				set_temp_variable = { tp_id = 265 }
+				set_temp_variable = { tp_target = FROM.OWNER }
+				set_temp_variable = { tp_from = FROM }
+				smt_log_states = yes
+				if = {
+					limit = { any_state = { has_state_flag = smt_marked } }
+					every_state = {
+						limit = { has_state_flag = smt_marked has_resistance = yes }
+						add_compliance = -20
 					}
+				}
+				else_if = {
+					limit = { has_resistance = yes }
 					add_compliance = -20
 				}
 			}
@@ -467,38 +637,52 @@ scripted_gui = {
 				always = yes
 			}
 			smt_core_states_click_enabled = {
-				any_state = { has_state_flag = smt_marked }
+				always = yes
 			}
 			smt_uncore_states_click_enabled = {
-				any_state = { has_state_flag = smt_marked }
+				always = yes
 			}
 			smt_claim_states_click_enabled = {
-				any_state = { has_state_flag = smt_marked }
+				always = yes
 			}
 			smt_unclaim_states_click_enabled = {
-				any_state = { has_state_flag = smt_marked }
+				always = yes
 			}
 			smt_demilitarize_click_enabled = {
-				any_state = { has_state_flag = smt_marked }
+				always = yes
 			}
 			smt_remilitarize_click_enabled = {
-				any_state = { has_state_flag = smt_marked }
+				always = yes
 			}
 			smt_upgrade_state_category_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					NOT = {
-						has_state_category = megalopolis
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						NOT = { has_state_category = megalopolis }
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						NOT = { has_state_category = megalopolis }
 					}
 				}
 			}
 			smt_downgrade_state_category_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					NOT = {
-						has_state_category = enclave
-						has_state_category = wasteland
-						has_state_category = tiny_island
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						NOT = {
+							has_state_category = enclave
+							has_state_category = wasteland
+							has_state_category = tiny_island
+						}
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						NOT = {
+							has_state_category = enclave
+							has_state_category = wasteland
+							has_state_category = tiny_island
+						}
 					}
 				}
 			}
@@ -588,75 +772,147 @@ scripted_gui = {
 			}
 
 			smt_increase_resistance_1_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_increase_resistance_5_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_increase_resistance_20_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_decrease_resistance_1_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_decrease_resistance_5_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_decrease_resistance_20_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_increase_compliance_1_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_increase_compliance_5_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_increase_compliance_20_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_decrease_compliance_1_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_decrease_compliance_5_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 			smt_decrease_compliance_20_click_enabled = {
-				any_state = {
-					has_state_flag = smt_marked
-					has_resistance = yes
+				OR = {
+					any_state = {
+						has_state_flag = smt_marked
+						has_resistance = yes
+					}
+					AND = {
+						all_state = { NOT = { has_state_flag = smt_marked } }
+						has_resistance = yes
+					}
 				}
 			}
 		}

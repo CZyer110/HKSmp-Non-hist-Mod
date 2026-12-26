@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = sst_enabled
+				has_global_flag = sst_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -22,21 +22,22 @@ scripted_gui = {
 		effects = {
 ### SHIP TYPES ###
 			sst_add_xp_click = {
+				set_temp_variable = { tp_id = 126 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				OWNER = {
 					navy_experience = 50
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			sst_clear_xp_click = {
+				set_temp_variable = { tp_id = 127 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				OWNER = {
 					navy_experience = -50000
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
+
 			sst_help_button_click = {
 				ROOT = {
 					country_event = toolpack.4
@@ -99,6 +100,7 @@ scripted_gui = {
 				set_global_flag = sst_confirm_ship_deletion
 				set_country_flag = sst_ship_deletion_target
 			}
+
 ### DESIGN YEAR ###
 			sst_y1_off_click = {
 				clr_global_flag = sst_y1_enabled
@@ -156,156 +158,101 @@ scripted_gui = {
 				clr_global_flag = sst_y4_enabled
 			}
 ### SPAWN BUTTONS ###
-			sst_spawn_1_click = {
+			sst_add_design_button_click = {
+				set_temp_variable = { tp_id = 128 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
+				sst_design_ship = yes
+			}
+
+						sst_spawn_1_click = {
+				set_temp_variable = { tp_id = 129 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				sst_spawn_ship = yes
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}		#SCRIPTED EFFECTS
 			}
 			sst_spawn_5_click = {
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
+				set_temp_variable = { tp_id = 130 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
+				for_loop_effect = {
+					end = 5
+					sst_spawn_ship = yes
 				}
 			}
 			sst_spawn_20_click = {
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
+				set_temp_variable = { tp_id = 131 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
+				for_loop_effect = {
+					end = 20
+					sst_spawn_ship = yes
 				}
 			}
 			sst_spawn_50_click = {
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				sst_spawn_ship = yes
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
+				set_temp_variable = { tp_id = 132 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
+				for_loop_effect = {
+					end = 50
+					sst_spawn_ship = yes
 				}
 			}
 			sst_spawn_convoys_10_click = {
+				set_temp_variable = { tp_id = 133 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				add_equipment_to_stockpile = {
 					type = convoy
 					amount = 10
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			sst_spawn_convoys_50_click = {
+				set_temp_variable = { tp_id = 134 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				add_equipment_to_stockpile = {
 					type = convoy
 					amount = 50
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			sst_spawn_convoys_200_click = {
+				set_temp_variable = { tp_id = 135 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				add_equipment_to_stockpile = {
 					type = convoy
 					amount = 200
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			sst_spawn_convoys__10_click = {
+				set_temp_variable = { tp_id = 136 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				add_equipment_to_stockpile = {
 					type = convoy
 					amount = -10
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			sst_spawn_convoys__50_click = {
+				set_temp_variable = { tp_id = 137 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				add_equipment_to_stockpile = {
 					type = convoy
 					amount = -50
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			sst_spawn_convoys__200_click = {
+				set_temp_variable = { tp_id = 138 }
+				set_temp_variable = { tp_target = THIS }
+				tp_log_action = yes
 				add_equipment_to_stockpile = {
 					type = convoy
 					amount = -200
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
+
 		}
 		### SHIP TYPES ###
 		triggers = {
@@ -413,16 +360,56 @@ scripted_gui = {
 				}
 			}
 			sst_y5_off_visible = {
+				OR = {
+					is_r56 = yes
+					has_dlc = "Gotterdammerung"
+				}
 				has_global_flag = sst_y5_enabled
-				always = no
 			}
 			sst_y5_on_visible = {
+				OR = {
+					is_r56 = yes
+					has_dlc = "Gotterdammerung"
+				}
 				NOT = {
 					has_global_flag = sst_y5_enabled
 				}
-				always = no
+			}
+			sst_y5_text_visible = {
+				OR = {
+					is_r56 = yes
+					has_dlc = "Gotterdammerung"
+				}
+			}
+### DESIGN BUTTONS ###
+			sst_designer_text_visible = {
+				has_dlc = "Man the Guns"
+			}
+			sst_add_design_button_visible = {
+				has_dlc = "Man the Guns"
+			}
+			sst_add_design_text_text_visible = {
+				has_dlc = "Man the Guns"
 			}
 ### SPAWN BUTTONS ###
+			sst_add_design_button_click_enabled = {
+				OR = {
+					has_global_flag = sst_y1_enabled
+					has_global_flag = sst_y2_enabled
+					has_global_flag = sst_y3_enabled
+					has_global_flag = sst_y4_enabled
+					has_global_flag = sst_y5_enabled
+				}
+				OR = {
+					has_global_flag = sst_destroyer_enabled
+					has_global_flag = sst_lc_enabled
+					has_global_flag = sst_hc_enabled
+					has_global_flag = sst_bc_enabled
+					has_global_flag = sst_bs_enabled
+					has_global_flag = sst_carrier_enabled
+					has_global_flag = sst_sub_enabled
+				}
+			}
 			sst_spawn_1_click_enabled = {
 				OR = {
 					has_global_flag = sst_y1_enabled

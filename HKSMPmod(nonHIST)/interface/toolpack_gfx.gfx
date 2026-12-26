@@ -549,14 +549,15 @@ spriteTypes = {
 		name = "GFX_bst_country_name_bg"
 		texturefile = "gfx/toolpack_interface/bst_interface/bst_country_name_bg.dds"
 	}
-	SpriteType = { 
-		name = "GFX_bst_very_weak_glow"
-		texturefile = "gfx/toolpack_interface/bst_interface/bst_very_weak_glow.dds"
-	}
-	SpriteType = { 
-		name = "GFX_bst_weak_glow"
-		texturefile = "gfx/toolpack_interface/bst_interface/bst_weak_glow.dds"
-	}
+	# Unused files cut to save filesize
+	# SpriteType = { 
+	# 	name = "GFX_bst_very_weak_glow"
+	# 	texturefile = "gfx/toolpack_interface/bst_interface/bst_very_weak_glow.dds"
+	# }
+	# SpriteType = { 
+	# 	name = "GFX_bst_weak_glow"
+	# 	texturefile = "gfx/toolpack_interface/bst_interface/bst_weak_glow.dds"
+	# }
 	SpriteType = { 
 		name = "GFX_bst_semi_weak_glow"
 		texturefile = "gfx/toolpack_interface/bst_interface/bst_semi_weak_glow.dds"
@@ -759,20 +760,8 @@ spriteTypes = {
 		texturefile = "gfx/toolpack_interface/other/ca_tool_bg.dds"
 	}
 	SpriteType = { 
-		name = "GFX_ict_fascist_pop"
-		texturefile = "gfx/toolpack_interface/other/ict_fascist_pop.dds"
-	}
-	SpriteType = { 
-		name = "GFX_ict_communist_pop"
-		texturefile = "gfx/toolpack_interface/other/ict_communist_pop.dds"
-	}
-	SpriteType = { 
-		name = "GFX_ict_democratic_pop"
-		texturefile = "gfx/toolpack_interface/other/ict_democratic_pop.dds"
-	}
-	SpriteType = { 
-		name = "GFX_ict_neutral_pop"
-		texturefile = "gfx/toolpack_interface/other/ict_neutral_pop.dds"
+		name = "GFX_header_228x25"
+		texturefile = "gfx/toolpack_interface/other/header_228x25.dds"
 	}
 	SpriteType = { 
 		name = "GFX_dst_fourstar"

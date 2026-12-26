@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = tpt_enabled
+				has_global_flag = tpt_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -146,9 +146,10 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					add_research_slot = -1
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 1 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 				}
 				if = {
 					limit = {
@@ -164,10 +165,11 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						add_research_slot = -1
+						set_temp_variable = { tp_id = 1 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -186,9 +188,10 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					add_research_slot = -5
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 2 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 				}
 				if = {
 					limit = {
@@ -204,10 +207,11 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						add_research_slot = -5
+						set_temp_variable = { tp_id = 2 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -226,9 +230,10 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					add_research_slot = 1
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 3 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 				}
 				if = {
 					limit = {
@@ -244,10 +249,11 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						add_research_slot = 1
+						set_temp_variable = { tp_id = 3 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -266,9 +272,10 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					add_research_slot = 5
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 4 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 				}
 				if = {
 					limit = {
@@ -284,10 +291,11 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						add_research_slot = 5
+						set_temp_variable = { tp_id = 4 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -306,9 +314,10 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					set_research_slots = 0
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 5 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 				}
 				if = {
 					limit = {
@@ -324,10 +333,11 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						set_research_slots = 0
+						set_temp_variable = { tp_id = 5 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -346,9 +356,10 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					set_research_slots = 100
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 6 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 				}
 				if = {
 					limit = {
@@ -364,10 +375,11 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						set_research_slots = 100
+						set_temp_variable = { tp_id = 6 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -386,10 +398,11 @@ scripted_gui = {
 						set_country_flag = original_amount_rs_slots
 					}
 					set_research_slots = original_amount_rs_slots
+					set_temp_variable = { tp_id = 7 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					clr_country_flag = original_amount_rs_slots
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
 				}
 				if = {
 					limit = {
@@ -405,11 +418,12 @@ scripted_gui = {
 							set_country_flag = original_amount_rs_slots
 						}
 						set_research_slots = original_amount_rs_slots
+						set_temp_variable = { tp_id = 7 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
 						clr_country_flag = original_amount_rs_slots
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -418,394 +432,82 @@ scripted_gui = {
 					specialization = specialization_land
 					value = 1
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 8 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_land_5_click = {
 				add_breakthrough_points = {
 					specialization = specialization_land
 					value = 5
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 9 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_navy_1_click = {
 				add_breakthrough_points = {
 					specialization = specialization_naval
 			    	value = 1
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 8 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_navy_5_click = {
 				add_breakthrough_points = {
 					specialization = specialization_naval
 			    	value = 5
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 9 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_air_1_click = {
 				add_breakthrough_points = {
 					specialization = specialization_air
 			    	value = 1
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 8 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_air_5_click = {
 				add_breakthrough_points = {
 					specialization = specialization_air
 			    	value = 5
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 9 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_nuclear_1_click = {
 				add_breakthrough_points = {
 					specialization = specialization_nuclear
 			    	value = 1
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 8 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_breakthrough_nuclear_5_click = {
 				add_breakthrough_points = {
 					specialization = specialization_nuclear
 			    	value = 5
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 9 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 ### COUNTRY ###
-			tpt_add_fascism_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_fascist_nation }
-						}
-						add_ideas = tp_fascist_nation
-						else = { remove_ideas = tp_fascist_nation }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_fascist_nation }
-						}
-						add_ideas = tp_fascist_nation
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_fascist_nation
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_ban_fascism_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_fascism_banned }
-						}
-						add_ideas = tp_fascism_banned
-						else = { remove_ideas = tp_fascism_banned }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_fascism_banned }
-						}
-						add_ideas = tp_fascism_banned
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_fascism_banned
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_add_communism_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_communist_nation }
-						}
-						add_ideas = tp_communist_nation
-						else = { remove_ideas = tp_communist_nation }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_communist_nation }
-						}
-						add_ideas = tp_communist_nation
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_communist_nation
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_ban_communism_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_communism_banned }
-						}
-						add_ideas = tp_communism_banned
-						else = { remove_ideas = tp_communism_banned }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_communism_banned }
-						}
-						add_ideas = tp_communism_banned
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_communism_banned
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_add_democratic_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_democratic_nation }
-						}
-						add_ideas = tp_democratic_nation
-						else = { remove_ideas = tp_democratic_nation }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_democratic_nation }
-						}
-						add_ideas = tp_democratic_nation
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_democratic_nation
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_ban_democratic_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_democratic_banned }
-						}
-						add_ideas = tp_democratic_banned
-						else = { remove_ideas = tp_democratic_banned }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_democratic_banned }
-						}
-						add_ideas = tp_democratic_banned
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_democratic_banned
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_add_neutrality_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_neutral_nation }
-						}
-						add_ideas = tp_neutral_nation
-						else = { remove_ideas = tp_neutral_nation }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_neutral_nation }
-						}
-						add_ideas = tp_neutral_nation
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_neutral_nation
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
-			tpt_ban_neutrality_click = {
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = tpt_actor }
-						}
-					}
-					if = {
-						limit = {
-							NOT = { has_idea = tp_neutrality_banned }
-						}
-						add_ideas = tp_neutrality_banned
-						else = { remove_ideas = tp_neutrality_banned }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = tpt_actor }
-					}
-					every_country = {
-						limit = {
-							has_country_flag = tpt_actor
-							NOT = { has_idea = tp_neutrality_banned }
-						}
-						add_ideas = tp_neutrality_banned
-						every_other_country = {
-							limit = { has_country_flag = tpt_actor }
-							remove_ideas = tp_neutrality_banned
-							clr_country_flag = tpt_actor
-						}
-						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
-				}
-			}
 			tpt_fascist_on_click = {
 				set_global_flag = tpt_fascist
 			}
@@ -841,9 +543,11 @@ scripted_gui = {
 						ruling_party = THIS
 						elections_allowed = yes
 					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 10 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -858,9 +562,11 @@ scripted_gui = {
 							elections_allowed = yes
 						}
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
+						set_temp_variable = { tp_id = 10 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
 				}
 			}
@@ -875,9 +581,11 @@ scripted_gui = {
 						ruling_party = THIS
 						elections_allowed = no
 					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 11 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -892,9 +600,11 @@ scripted_gui = {
 							elections_allowed = no
 						}
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
+						set_temp_variable = { tp_id = 11 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
 				}
 			}
@@ -906,9 +616,11 @@ scripted_gui = {
 						}
 					}
 					kill_country_leader = yes
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
-					}
+					set_temp_variable = { tp_id = 12 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -920,9 +632,11 @@ scripted_gui = {
 						}
 						kill_country_leader = yes
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
+						set_temp_variable = { tp_id = 12 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
 				}
 			}
@@ -938,27 +652,40 @@ scripted_gui = {
 							has_global_flag = tpt_fascist
 						}
 						set_politics = { ruling_party = fascism }
+						set_temp_variable = { tp_id = 13 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
 							has_global_flag = tpt_communist
 						}
 						set_politics = { ruling_party = communism }
+						set_temp_variable = { tp_id = 14 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
 							has_global_flag = tpt_democratic
 						}
 						set_politics = { ruling_party = democratic }
+						set_temp_variable = { tp_id = 15 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
 							has_global_flag = tpt_neutral
 						}
 						set_politics = { ruling_party = neutrality }
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
+						set_temp_variable = { tp_id = 16 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -972,29 +699,42 @@ scripted_gui = {
 								has_global_flag = tpt_fascist
 							}
 							set_politics = { ruling_party = fascism }
+							set_temp_variable = { tp_id = 13 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
 								has_global_flag = tpt_communist
 							}
 							set_politics = { ruling_party = communism }
+							set_temp_variable = { tp_id = 14 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
 								has_global_flag = tpt_democratic
 							}
 							set_politics = { ruling_party = democratic }
+							set_temp_variable = { tp_id = 15 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
 								has_global_flag = tpt_neutral
 							}
 							set_politics = { ruling_party = neutrality }
+							set_temp_variable = { tp_id = 16 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -1013,6 +753,10 @@ scripted_gui = {
 							ideology = fascism
 							popularity = 0.05
 						}
+						set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1022,6 +766,10 @@ scripted_gui = {
 							ideology = communism
 							popularity = 0.05
 						}
+						set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1031,6 +779,10 @@ scripted_gui = {
 							ideology = democratic
 							popularity = 0.05
 						}
+						set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1040,9 +792,10 @@ scripted_gui = {
 							ideology = neutrality
 							popularity = 0.05
 						}
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -1059,6 +812,10 @@ scripted_gui = {
 								ideology = fascism
 								popularity = 0.05
 							}
+							set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1068,6 +825,10 @@ scripted_gui = {
 								ideology = communism
 								popularity = 0.05
 							}
+							set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1077,6 +838,10 @@ scripted_gui = {
 								ideology = democratic
 								popularity = 0.05
 							}
+							set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1086,11 +851,12 @@ scripted_gui = {
 								ideology = neutrality
 								popularity = 0.05
 							}
+							set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						clr_country_flag = tpt_actor
-					}
-					every_country={
-						news_event = { id = toolpacknews.301 days = 0}
 					}
 				}
 			}
@@ -1109,6 +875,10 @@ scripted_gui = {
 							ideology = fascism
 							popularity = -0.05
 						}
+						set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1118,6 +888,10 @@ scripted_gui = {
 							ideology = communism
 							popularity = -0.05
 						}
+						set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1127,6 +901,10 @@ scripted_gui = {
 							ideology = democratic
 							popularity = -0.05
 						}
+						set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1136,6 +914,10 @@ scripted_gui = {
 							ideology = neutrality
 							popularity = -0.05
 						}
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -1152,6 +934,10 @@ scripted_gui = {
 								ideology = fascism
 								popularity = -0.05
 							}
+							set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1161,6 +947,10 @@ scripted_gui = {
 								ideology = communism
 								popularity = -0.05
 							}
+							set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1170,6 +960,10 @@ scripted_gui = {
 								ideology = democratic
 								popularity = -0.05
 							}
+							set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1179,12 +973,13 @@ scripted_gui = {
 								ideology = neutrality
 								popularity = -0.05
 							}
+							set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_10_click = {
@@ -1202,6 +997,10 @@ scripted_gui = {
 							ideology = fascism
 							popularity = 0.10
 						}
+						set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1211,6 +1010,10 @@ scripted_gui = {
 							ideology = communism
 							popularity = 0.10
 						}
+						set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1220,6 +1023,10 @@ scripted_gui = {
 							ideology = democratic
 							popularity = 0.10
 						}
+						set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1229,6 +1036,10 @@ scripted_gui = {
 							ideology = neutrality
 							popularity = 0.10
 						}
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -1245,6 +1056,10 @@ scripted_gui = {
 								ideology = fascism
 								popularity = 0.10
 							}
+							set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1254,6 +1069,10 @@ scripted_gui = {
 								ideology = communism
 								popularity = 0.10
 							}
+							set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1263,6 +1082,10 @@ scripted_gui = {
 								ideology = democratic
 								popularity = 0.10
 							}
+							set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1272,12 +1095,13 @@ scripted_gui = {
 								ideology = neutrality
 								popularity = 0.10
 							}
+							set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_subtract_10_click = {
@@ -1295,6 +1119,10 @@ scripted_gui = {
 							ideology = fascism
 							popularity = -0.10
 						}
+						set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1304,6 +1132,10 @@ scripted_gui = {
 							ideology = communism
 							popularity = -0.10
 						}
+						set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1313,6 +1145,10 @@ scripted_gui = {
 							ideology = democratic
 							popularity = -0.10
 						}
+						set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1322,6 +1158,10 @@ scripted_gui = {
 							ideology = neutrality
 							popularity = -0.10
 						}
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -1338,6 +1178,10 @@ scripted_gui = {
 								ideology = fascism
 								popularity = -0.10
 							}
+							set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1347,6 +1191,10 @@ scripted_gui = {
 								ideology = communism
 								popularity = -0.10
 							}
+							set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1356,6 +1204,10 @@ scripted_gui = {
 								ideology = democratic
 								popularity = -0.10
 							}
+							set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1365,12 +1217,13 @@ scripted_gui = {
 								ideology = neutrality
 								popularity = -0.10
 							}
+							set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_50_click = {
@@ -1388,6 +1241,10 @@ scripted_gui = {
 							ideology = fascism
 							popularity = 0.50
 						}
+						set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1397,6 +1254,10 @@ scripted_gui = {
 							ideology = communism
 							popularity = 0.50
 						}
+						set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1406,6 +1267,10 @@ scripted_gui = {
 							ideology = democratic
 							popularity = 0.50
 						}
+						set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1415,6 +1280,10 @@ scripted_gui = {
 							ideology = neutrality
 							popularity = 0.50
 						}
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -1431,6 +1300,10 @@ scripted_gui = {
 								ideology = fascism
 								popularity = 0.50
 							}
+							set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1440,6 +1313,10 @@ scripted_gui = {
 								ideology = communism
 								popularity = 0.50
 							}
+							set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1449,6 +1326,10 @@ scripted_gui = {
 								ideology = democratic
 								popularity = 0.50
 							}
+							set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1458,12 +1339,13 @@ scripted_gui = {
 								ideology = neutrality
 								popularity = 0.50
 							}
+							set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_subtract_50_click = {
@@ -1481,6 +1363,10 @@ scripted_gui = {
 							ideology = fascism
 							popularity = -0.50
 						}
+						set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1490,6 +1376,10 @@ scripted_gui = {
 							ideology = communism
 							popularity = -0.50
 						}
+						set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1499,6 +1389,10 @@ scripted_gui = {
 							ideology = democratic
 							popularity = -0.50
 						}
+						set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 					if = {
 						limit = {
@@ -1508,6 +1402,10 @@ scripted_gui = {
 							ideology = neutrality
 							popularity = -0.50
 						}
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
 				}
 				if = {
@@ -1524,6 +1422,10 @@ scripted_gui = {
 								ideology = fascism
 								popularity = -0.50
 							}
+							set_temp_variable = { tp_id = 17 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1533,6 +1435,10 @@ scripted_gui = {
 								ideology = communism
 								popularity = -0.50
 							}
+							set_temp_variable = { tp_id = 18 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1542,6 +1448,10 @@ scripted_gui = {
 								ideology = democratic
 								popularity = -0.50
 							}
+							set_temp_variable = { tp_id = 19 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						}
 						if = {
 							limit = {
@@ -1553,10 +1463,11 @@ scripted_gui = {
 							}
 						}
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 20 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 ### DIPLOMACY ###
@@ -1564,17 +1475,22 @@ scripted_gui = {
 				custom_effect_tooltip = TPT_GUARANTEE
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 21 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					give_guarantee = FROM
 					clr_country_flag = tpt_actor
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_no_guarantee_click = {
 				custom_effect_tooltip = TPT_UNGUARANTEE
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 22 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					diplomatic_relation = {
 						country = FROM
 						relation = guarantee
@@ -1582,10 +1498,8 @@ scripted_gui = {
 					}
 					clr_country_flag = tpt_actor
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
+
 			tpt_remove_all_guarantees_click = {
 				custom_effect_tooltip = TPT_REMOVE_ALL_GUARANTEES
 				if = {
@@ -1594,6 +1508,10 @@ scripted_gui = {
 							NOT = { has_country_flag = tpt_actor }
 						}
 					}
+					set_temp_variable = { tp_id = 23 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					every_country = {
 						diplomatic_relation = {
 							country = FROM
@@ -1608,7 +1526,12 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
+						set_temp_variable = { tp_id = 23 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						every_country = {
+							limit = { has_guaranteed = PREV }
 							diplomatic_relation = {
 								country = PREV
 								relation = guarantee
@@ -1618,36 +1541,59 @@ scripted_gui = {
 						clr_country_flag = tpt_actor
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_access_click = {
 				custom_effect_tooltip = TPT_ACCESS
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
-					FROM = { give_military_access = PREV }
+					set_temp_variable = { tp_id = 24 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
+					FROM = {
+						give_military_access = PREV
+					}
+					diplomatic_relation = {
+						country = FROM
+						relation = docking_rights
+						active = yes
+					}
+					diplomatic_relation = {
+						country = FROM
+						relation = air_base_access
+						active = yes
+					}
 					clr_country_flag = tpt_actor
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_no_access_click = {
 				custom_effect_tooltip = TPT_UNACCESS
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 25 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					FROM = {
 						diplomatic_relation = {
 							country = PREV
 							relation = military_access
 							active = no
 						}
+						diplomatic_relation = {
+							country = PREV
+							relation = docking_rights
+							active = no
+						}
+						diplomatic_relation = {
+							country = PREV
+							relation = air_base_access
+							active = no
+						}
 					}
 					clr_country_flag = tpt_actor
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_remove_all_access_click = {
@@ -1658,10 +1604,24 @@ scripted_gui = {
 							NOT = { has_country_flag = tpt_actor }
 						}
 					}
+					set_temp_variable = { tp_id = 26 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					every_country = {
 						diplomatic_relation = {
 							country = FROM
 							relation = military_access
+							active = no
+						}
+						diplomatic_relation = {
+							country = FROM
+							relation = docking_rights
+							active = no
+						}
+						diplomatic_relation = {
+							country = FROM
+							relation = air_base_access
 							active = no
 						}
 					}
@@ -1672,24 +1632,40 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
+						set_temp_variable = { tp_id = 26 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						every_country = {
 							diplomatic_relation = {
 								country = PREV
 								relation = military_access
 								active = no
 							}
+							diplomatic_relation = {
+								country = PREV
+								relation = docking_rights
+								active = no
+							}
+							diplomatic_relation = {
+								country = PREV
+								relation = air_base_access
+								active = no
+							}
 						}
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_nap_click = {
 				custom_effect_tooltip = TPT_NAP
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 27 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					FROM = {
 						diplomatic_relation = {
 							country = PREV
@@ -1699,14 +1675,16 @@ scripted_gui = {
 					}
 					clr_country_flag = tpt_actor
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_no_nap_click = {
 				custom_effect_tooltip = TPT_UNNAP
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 28 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					FROM = {
 						diplomatic_relation = {
 							country = PREV
@@ -1721,9 +1699,6 @@ scripted_gui = {
 					}
 					clr_country_flag = tpt_actor
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_remove_all_naps_click = {
 				custom_effect_tooltip = TPT_REMOVE_ALL_NAPS
@@ -1733,6 +1708,10 @@ scripted_gui = {
 							NOT = { has_country_flag = tpt_actor }
 						}
 					}
+					set_temp_variable = { tp_id = 29 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 					every_country = {
 						diplomatic_relation = {
 							country = FROM
@@ -1754,6 +1733,10 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
+						set_temp_variable = { tp_id = 29 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						every_country = {
 							diplomatic_relation = {
 								country = PREV
@@ -1763,9 +1746,6 @@ scripted_gui = {
 						}
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_decrease_opinion_click = {
@@ -1787,9 +1767,6 @@ scripted_gui = {
 						value = 10
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_increase_opinion_click = {
 				if = {
@@ -1809,9 +1786,6 @@ scripted_gui = {
 						var = global.tpt_op_value
 						value = 10
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_op_on_click = {
@@ -1845,9 +1819,6 @@ scripted_gui = {
 						value = 10
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_increase_trade_click = {
 				if = {
@@ -1868,48 +1839,59 @@ scripted_gui = {
 						value = 10
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 ### STANCE ###
 			tpt_war_button_click = {
 				custom_effect_tooltip = TPT_WAR
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 30 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					declare_war_on = {
 						target = FROM
 						type = annex_everything
 					}
 					clr_country_flag = tpt_actor
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_peace_button_click = {
-				custom_effect_tooltip = TPT_PEACE
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 31 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					white_peace = FROM
 					clr_country_flag = tpt_actor
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+			}
+			tpt_peace_button_shift_click = {
+				set_temp_variable = { tp_id = 52 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+				
+				every_enemy_country = { white_peace = FROM }
+				clr_country_flag = tpt_actor
 			}
 			tpt_truce_button_click = {
 				custom_effect_tooltip = TPT_TRUCE
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 33 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					set_truce = {
 						target = FROM
 						days = 90
 					}
 					clr_country_flag = tpt_actor
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 
@@ -1920,9 +1902,6 @@ scripted_gui = {
 					}
 					set_global_flag = tpt_cw_window_open
 					else = { clr_global_flag = tpt_cw_window_open }
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_cw_button_click = {
@@ -1939,6 +1918,11 @@ scripted_gui = {
 								NOT = { has_country_flag = tpt_actor }
 							}
 						}
+						set_temp_variable = { tp_id = 32 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						if = {
 							limit = { has_government = democratic }
 							if = {
@@ -2054,6 +2038,12 @@ scripted_gui = {
 						}
 						every_country = {
 							limit = { has_country_flag = tpt_actor }
+
+							set_temp_variable = { tp_id = 32 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+							
 							
 							if = {
 								limit = { has_government = democratic }
@@ -2175,6 +2165,10 @@ scripted_gui = {
 							}
 						}
 						PREV = {
+							set_temp_variable = { tp_id = 34 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 							create_dynamic_country = {
 								original_tag = PREV.PREV.PREV
 								transfer_state = PREV.PREV
@@ -2226,63 +2220,66 @@ scripted_gui = {
 						}
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_add_threat_1_click = {
 				add_named_threat = {
 					threat = 1
 					name = Toolpack
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 35 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_threat_5_click = {
 				add_named_threat = {
 					threat = 5
-					
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}name = Toolpack
+					name = Toolpack
 				}
+				set_temp_variable = { tp_id = 35 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_add_threat_20_click = {
 				add_named_threat = {
 					threat = 20
 					name = Toolpack
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 35 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_sub_threat_1_click = {
 				add_named_threat = {
 					threat = -1
 					name = Toolpack
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 35 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_sub_threat_5_click = {
 				add_named_threat = {
 					threat = -5
 					name = Toolpack
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 35 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 			tpt_sub_threat_20_click = {
 				add_named_threat = {
 					threat = -20
 					name = Toolpack
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
+				set_temp_variable = { tp_id = 35 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 			}
 ### COUNTRY ###
 			tpt_add_stability_1_click = {
@@ -2293,6 +2290,11 @@ scripted_gui = {
 						}
 					}
 					add_stability = 0.01
+					set_temp_variable = { tp_id = 36 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2301,10 +2303,12 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_stability = 0.01
+						set_temp_variable = { tp_id = 36 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_stability_5_click = {
@@ -2315,6 +2319,11 @@ scripted_gui = {
 						}
 					}
 					add_stability = 0.05
+					set_temp_variable = { tp_id = 36 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2323,11 +2332,13 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_stability = 0.05
+						set_temp_variable = { tp_id = 36 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_stability_20_click = {
@@ -2338,6 +2349,11 @@ scripted_gui = {
 						}
 					}
 					add_stability = 0.20
+					set_temp_variable = { tp_id = 36 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2346,11 +2362,13 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_stability = 0.20
+						set_temp_variable = { tp_id = 36 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_stability_1_click = {
@@ -2361,6 +2379,11 @@ scripted_gui = {
 						}
 					}
 					add_stability = -0.01
+					set_temp_variable = { tp_id = 37 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2369,11 +2392,13 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_stability = -0.01
+						set_temp_variable = { tp_id = 37 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_stability_5_click = {
@@ -2384,6 +2409,11 @@ scripted_gui = {
 						}
 					}
 					add_stability = -0.05
+					set_temp_variable = { tp_id = 37 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2392,11 +2422,13 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_stability = -0.05
+						set_temp_variable = { tp_id = 37 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_stability_20_click = {
@@ -2407,6 +2439,11 @@ scripted_gui = {
 						}
 					}
 					add_stability = -0.20
+					set_temp_variable = { tp_id = 37 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2416,12 +2453,17 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_stability = -0.20
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 37 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
+
+			#WAR SUPPORT
+
 			tpt_add_war_support_1_click = {
 				if = {
 					limit = {
@@ -2430,6 +2472,11 @@ scripted_gui = {
 						}
 					}
 					add_war_support = 0.01
+					set_temp_variable = { tp_id = 38 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2439,10 +2486,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_war_support = 0.01
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 38 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_war_support_5_click = {
@@ -2453,6 +2502,11 @@ scripted_gui = {
 						}
 					}
 					add_war_support = 0.05
+					set_temp_variable = { tp_id = 38 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2462,10 +2516,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_war_support = 0.05
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 38 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_war_support_20_click = {
@@ -2476,6 +2532,11 @@ scripted_gui = {
 						}
 					}
 					add_war_support = 0.20
+					set_temp_variable = { tp_id = 38 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2485,10 +2546,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_war_support = 0.20
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 38 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_war_support_1_click = {
@@ -2499,6 +2562,11 @@ scripted_gui = {
 						}
 					}
 					add_war_support = -0.01
+					set_temp_variable = { tp_id = 39 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2508,10 +2576,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_war_support = -0.01
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 39 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_war_support_5_click = {
@@ -2522,6 +2592,11 @@ scripted_gui = {
 						}
 					}
 					add_war_support = -0.05
+					set_temp_variable = { tp_id = 39 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2531,10 +2606,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_war_support = -0.05
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 39 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_war_support_20_click = {
@@ -2545,6 +2622,11 @@ scripted_gui = {
 						}
 					}
 					add_war_support = -0.20
+					set_temp_variable = { tp_id = 39 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2554,10 +2636,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_war_support = -0.20
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 39 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 
@@ -2569,6 +2653,11 @@ scripted_gui = {
 						}
 					}
 					add_political_power = 20
+					set_temp_variable = { tp_id = 40 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2578,10 +2667,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						add_political_power = 20
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 40 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_political_power_20_click = {
@@ -2592,6 +2683,11 @@ scripted_gui = {
 						}
 					}
 					add_political_power = -20
+					set_temp_variable = { tp_id = 41 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2600,11 +2696,13 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_political_power = -20
+						set_temp_variable = { tp_id = 41 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_add_political_power_100_click = {
@@ -2615,6 +2713,11 @@ scripted_gui = {
 						}
 					}
 					add_political_power = 100
+					set_temp_variable = { tp_id = 40 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2623,11 +2726,13 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_political_power = 100
+						set_temp_variable = { tp_id = 40 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_sub_political_power_100_click = {
@@ -2638,6 +2743,11 @@ scripted_gui = {
 						}
 					}
 					add_political_power = -100
+					set_temp_variable = { tp_id = 41 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -2646,474 +2756,74 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						add_political_power = -100
+						set_temp_variable = { tp_id = 41 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 
 			tpt_create_faction_click = {
-				custom_effect_tooltip = TPT_CREATE_FACTION
 				if = {
 					limit = {
 						all_country = {
 							NOT = { has_country_flag = tpt_actor }
 						}
 					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_geneva }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 3
-								tag = SWI
-								AND = {
-									NOT = { country_exists = SWI }
-									all_state = {
-										if = {
-											limit = { is_core_of = SWI }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
+					set_temp_variable = { tp_id = 42 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					meta_effect = {
+						text = {
+							create_faction = "Альянс: [LEADER_NAME]"
 						}
-						create_faction = "Treaty of Geneva"
-						set_global_flag = tpt_taken_treaty_geneva
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_nato }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 16
-								tag = FRA
-								AND = {
-									NOT = { country_exists = FRA }
-									all_state = {
-										if = {
-											limit = { is_core_of = FRA }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of Paris"
-						set_global_flag = tpt_taken_treaty_paris
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_london }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 126
-								tag = ENG
-								AND = {
-									NOT = { country_exists = ENG }
-									all_state = {
-										if = {
-											limit = { is_core_of = ENG }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of London"
-						set_global_flag = tpt_taken_treaty_london
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_berlin }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 64
-								tag = GER
-								AND = {
-									NOT = { country_exists = GER }
-									all_state = {
-										if = {
-											limit = { is_core_of = GER }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of Berlin"
-						set_global_flag = tpt_taken_treaty_berlin
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_rome }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 2
-								tag = ITA
-								AND = {
-									NOT = { country_exists = ITA }
-									all_state = {
-										if = {
-											limit = { is_core_of = ITA }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of Rome"
-						set_global_flag = tpt_taken_treaty_rome
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_moscow }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 219
-								tag = SOV
-								AND = {
-									NOT = { country_exists = SOV }
-									all_state = {
-										if = {
-											limit = { is_core_of = SOV }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of Moscow"
-						set_global_flag = tpt_taken_treaty_moscow
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_vienna }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 4
-								tag = AUS
-								AND = {
-									NOT = { country_exists = AUS }
-									all_state = {
-										if = {
-											limit = { is_core_of = AUS }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of Vienna"
-						set_global_flag = tpt_taken_treaty_vienna
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_treaty_warsaw }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								owns_state = 10
-								tag = POL
-								AND = {
-									NOT = { country_exists = POL }
-									all_state = {
-										if = {
-											limit = { is_core_of = POL }
-											is_owned_by = FROM
-										}
-									}
-								}
-							}
-						}
-						create_faction = "Treaty of Warsaw"
-						set_global_flag = tpt_taken_treaty_warsaw
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_nato }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = democratic
-							tag = USA
-						}
-						create_faction = "NATO"
-						set_global_flag = tpt_taken_nato
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_lebensraum }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							OR = {
-								tag = POL
-								tag = SOV
-							}
-						}
-						create_faction = "Lebensraum"
-						set_global_flag = tpt_taken_lebensraum
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_fifth_international }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = communism
-							NOT = { tag = SOV }
-							NOT = {
-								has_country_leader = {
-									name = "Leon Trotsky"
-									ruling_only = yes
-								}
-							}
-						}
-						create_faction = "Fifth International"
-						set_global_flag = tpt_taken_fifth_international
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_532_international }
-							has_global_flag = tpt_taken_fifth_international
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = communism
-							NOT = { tag = SOV }
-							NOT = {
-								has_country_leader = {
-									name = "Leon Trotsky"
-									ruling_only = yes
-								}
-							}
-						}
-						create_faction = "Five Hundred Thirty-Second International"
-						set_global_flag = tpt_taken_532_international
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_communist_vanguard }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = communism
-						}
-						create_faction = "Communist Vanguard"
-						set_global_flag = tpt_taken_communist_vanguard
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_brownshirts }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = fascism
-						}
-						create_faction = "Brownshirts"
-						set_global_flag = tpt_taken_brownshirts
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_blackshirts }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = fascism
-						}
-						create_faction = "Blackshirts"
-						set_global_flag = tpt_taken_blackshirts
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_red_front }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = communism
-						}
-						create_faction = "Red Front"
-						set_global_flag = tpt_taken_red_front
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_liberation_pact }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = democratic
-						}
-						create_faction = "Liberation Pact"
-						set_global_flag = tpt_taken_liberation_pact
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_home_of_the_free }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = democratic
-						}
-						create_faction = "Home of the Free"
-						set_global_flag = tpt_taken_home_of_the_free
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_vertical_axis }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = fascism
-						}
-						create_faction = "Vertical Axis"
-						set_global_flag = tpt_taken_vertical_axis
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_peoples_united_republics }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = communism
-						}
-						create_faction = "People's United Republics"
-						set_global_flag = tpt_taken_peoples_united_republics
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_peacekeepers }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = democratic
-						}
-						create_faction = "Peacekeepers"
-						set_global_flag = tpt_taken_peacekeepers
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_global_defensive_alliance }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = democratic
-						}
-						create_faction = "Global Defensive Alliance"
-						set_global_flag = tpt_taken_global_defensive_alliance
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_central_states }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = neutrality
-						}
-						create_faction = "Central States"
-						set_global_flag = tpt_taken_central_states
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_iron_guard }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-							has_government = neutrality
-						}
-						create_faction = "Iron Guard"
-						set_global_flag = tpt_taken_iron_guard
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_entente_cordiale }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-						}
-						create_faction = "Entente Cordiale"
-						set_global_flag = tpt_taken_entente_cordiale
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_central_powers }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-						}
-						create_faction = "Central Powers"
-						set_global_flag = tpt_taken_central_powers
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_iron_front }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-						}
-						create_faction = "Iron Front"
-						set_global_flag = tpt_taken_iron_front
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_entente }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-						}
-						create_faction = "Entente"
-						set_global_flag = tpt_taken_entente
-						set_global_flag = tpt_stop_faction_names
-					}
-					if = {
-						limit = {
-							NOT = { has_global_flag = tpt_taken_new_world_order }
-							NOT = { has_global_flag = tpt_stop_faction_names }
-						}
-						create_faction = "New World Order"
-						set_global_flag = tpt_taken_new_world_order
-						set_global_flag = tpt_stop_faction_names
-					}
-					clr_global_flag = tpt_stop_faction_names
-					if = {
-						limit = {							
-							has_global_flag = tpt_taken_communist_vanguard
-							has_global_flag = tpt_taken_brownshirts
-							has_global_flag = tpt_taken_blackshirts
-							has_global_flag = tpt_taken_red_front
-							has_global_flag = tpt_taken_liberation_pact
-							has_global_flag = tpt_taken_home_of_the_free
-							has_global_flag = tpt_taken_peoples_united_republics
-							has_global_flag = tpt_taken_peacekeepers
-							has_global_flag = tpt_taken_global_defensive_alliance
-							has_global_flag = tpt_taken_central_states
-							has_global_flag = tpt_taken_iron_guard
-							has_global_flag = tpt_taken_entente_cordiale
-							has_global_flag = tpt_taken_central_powers
-							has_global_flag = tpt_taken_iron_front
-							has_global_flag = tpt_taken_entente
-							has_global_flag = tpt_taken_new_world_order
-						}
-						clr_global_flag = tpt_taken_communist_vanguard
-						clr_global_flag = tpt_taken_brownshirts
-						clr_global_flag = tpt_taken_blackshirts
-						clr_global_flag = tpt_taken_red_front
-						clr_global_flag = tpt_taken_liberation_pact
-						clr_global_flag = tpt_taken_home_of_the_free
-						clr_global_flag = tpt_taken_peoples_united_republics
-						clr_global_flag = tpt_taken_peacekeepers
-						clr_global_flag = tpt_taken_global_defensive_alliance
-						clr_global_flag = tpt_taken_central_states
-						clr_global_flag = tpt_taken_iron_guard
-						clr_global_flag = tpt_taken_entente_cordiale
-						clr_global_flag = tpt_taken_central_powers
-						clr_global_flag = tpt_taken_iron_front
-						clr_global_flag = tpt_taken_entente
-						clr_global_flag = tpt_taken_new_world_order
+						LEADER_NAME = "[This.GetName]"
 					}
 				}
 				if = {
 					limit = {
 						any_country = { has_country_flag = tpt_actor }
 					}
+					set_variable = { global.tpt_max_factories = -1 }
+					clear_variable = global.tpt_best_faction_leader
+
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
-						create_faction = "Toolpack"
-						clr_country_flag = tpt_actor
+						if = {
+							limit = { check_variable = { num_of_factories > global.tpt_max_factories } }
+							set_variable = { global.tpt_max_factories = num_of_factories }
+							set_variable = { global.tpt_best_faction_leader = THIS }
+						}
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
+					var:global.tpt_best_faction_leader = {
+						set_temp_variable = { tp_id = 42 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						meta_effect = {
+							text = {
+								create_faction = "Альянс: [LEADER_NAME]"
+							}
+							LEADER_NAME = "[This.GetName]"
+						}
+						clr_country_flag = tpt_actor
+
+						every_other_country = {
+							limit = { has_country_flag = tpt_actor }
+							PREV = { add_to_faction = PREV }
+							clr_country_flag = tpt_actor
+						}
+					}
+					clear_variable = global.tpt_max_factories
+					clear_variable = global.tpt_best_faction_leader
 				}
 			}
+
+
 			tpt_dismantle_faction_click = {
 				custom_effect_tooltip = TPT_DISMANTLE_FACTION
 				if = {
@@ -3123,6 +2833,11 @@ scripted_gui = {
 						}
 					}
 					dismantle_faction = yes
+					set_temp_variable = { tp_id = 43 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -3132,10 +2847,12 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						dismantle_faction = yes
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 43 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_dismantle_all_factions_click = {
@@ -3148,14 +2865,16 @@ scripted_gui = {
 						dismantle_faction = yes
 					}
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_add_to_faction_click = {
 				custom_effect_tooltip = TPT_ADD_TO_FACTION
 				every_country = {
 					limit = { has_country_flag = tpt_actor }
+					set_temp_variable = { tp_id = 45 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 					FROM = {
 						if = {
 							limit = {
@@ -3167,9 +2886,6 @@ scripted_gui = {
 					}
 					clr_country_flag = tpt_actor
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
 			tpt_leave_faction_click = {
 				custom_effect_tooltip = TPT_LEAVE_FACTION
@@ -3180,6 +2896,11 @@ scripted_gui = {
 						}
 					}
 					leave_faction = yes
+					set_temp_variable = { tp_id = 1 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -3191,16 +2912,60 @@ scripted_gui = {
 						limit = { has_country_flag = tpt_actor }
 						leave_faction = yes
 						clr_country_flag = tpt_actor
+						set_temp_variable = { tp_id = 46 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_make_faction_leader_click = {
 				set_faction_leader = yes
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
+				set_temp_variable = { tp_id = 47 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
+			}
+			tpt_set_supermajor_button_click = {
+				custom_effect_tooltip = TPT_SET_MAJOR
+				if = {
+					limit = {
+						all_country = {
+							NOT = { has_country_flag = tpt_actor }
+						}
+					}
+					set_major = yes
+					# Для custom_status.gui
+					set_country_flag = custom_status_supermajor
+					clr_country_flag = custom_status_major
+					clr_country_flag = custom_status_minor
+
+					set_temp_variable = { tp_id = 48 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
+				}
+				if = {
+					limit = {
+						any_country = { has_country_flag = tpt_actor }
+					}
+					every_country = {
+						limit = { has_country_flag = tpt_actor }
+						set_major = yes
+						# Для custom_status.gui
+						set_country_flag = custom_status_supermajor
+						clr_country_flag = custom_status_major
+						clr_country_flag = custom_status_minor
+						
+						set_temp_variable = { tp_id = 48 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+						clr_country_flag = tpt_actor
+					}
 				}
 			}
 			tpt_set_major_button_click = {
@@ -3212,9 +2977,16 @@ scripted_gui = {
 						}
 					}
 					set_major = yes
-					set_country_flag = tpt_major
-					clr_country_flag = tpt_not_major
-					clr_country_flag = tpt_actor
+					# Для custom_status.gui
+					clr_country_flag = custom_status_supermajor
+					set_country_flag = custom_status_major
+					clr_country_flag = custom_status_minor
+
+					set_temp_variable = { tp_id = 49 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -3223,13 +2995,17 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						set_major = yes
-						set_country_flag = tpt_major
-						clr_country_flag = tpt_not_major
+						# Для custom_status.gui
+						clr_country_flag = custom_status_supermajor
+						set_country_flag = custom_status_major
+						clr_country_flag = custom_status_minor
+						
+						set_temp_variable = { tp_id = 49 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			tpt_unmajor_button_click = {
@@ -3241,9 +3017,16 @@ scripted_gui = {
 						}
 					}
 					set_major = no
-					set_country_flag = tpt_not_major
-					clr_country_flag = tpt_major
-					clr_country_flag = tpt_actor
+					# Для custom_status.gui
+					clr_country_flag = custom_status_supermajor
+					clr_country_flag = custom_status_major
+					set_country_flag = custom_status_minor
+					
+					set_temp_variable = { tp_id = 50 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
+					
 				}
 				if = {
 					limit = {
@@ -3252,13 +3035,17 @@ scripted_gui = {
 					every_country = {
 						limit = { has_country_flag = tpt_actor }
 						set_major = no
-						set_country_flag = tpt_not_major
-						clr_country_flag = tpt_major
+						# Для custom_status.gui
+						clr_country_flag = custom_status_supermajor
+						clr_country_flag = custom_status_major
+						set_country_flag = custom_status_minor
+						
+						set_temp_variable = { tp_id = 50 }
+set_temp_variable = { tp_target = THIS }
+set_temp_variable = { tp_from = FROM }
+tp_log_action = yes
 						clr_country_flag = tpt_actor
 					}
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 		}
@@ -3984,7 +3771,6 @@ scripted_gui = {
 			}
 			tpt_peace_button_click_enabled = {
 				any_other_country = {
-					has_country_flag = tpt_actor
 					has_war_with = FROM
 				}
 				NOT = { has_country_flag = tpt_actor }
@@ -4111,16 +3897,20 @@ scripted_gui = {
 			tpt_set_major_button_visible = {
 				has_global_flag = tpt_window_d
 			}
+			tpt_set_supermajor_button_visible = {
+				has_global_flag = tpt_window_d
+			}
+			tpt_set_supermajor_button_click_enabled = {
+				NOT = { has_country_flag = custom_status_supermajor }
+			}
 			tpt_set_major_button_click_enabled = {
-				is_major = no
-				NOT = { has_country_flag = tpt_major }
+				NOT = { has_country_flag = custom_status_major }
 			}
 			tpt_unmajor_button_visible = {
 				has_global_flag = tpt_window_d
 			}
 			tpt_unmajor_button_click_enabled = {
-				has_country_flag = tpt_major
-				NOT = { has_country_flag = tpt_not_major }
+				NOT = { has_country_flag = custom_status_minor }
 			}
 			tpt_major_text_visible = {
 				has_global_flag = tpt_window_d

@@ -69,34 +69,84 @@ scripted_gui = {
 
 		effects = {
 			SOV_focus_change_button_click = {
-				owner = { load_focus_tree = soviet_focus }
+				owner = {
+					load_focus_tree = soviet_focus
+					set_temp_variable = { tp_id = 159 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			GER_focus_change_button_click = {
-				owner = { load_focus_tree = german_focus }
+				owner = {
+					load_focus_tree = german_focus
+					set_temp_variable = { tp_id = 160 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			ENG_focus_change_button_click = {
-				owner = { load_focus_tree = british_focus }
+				owner = {
+					load_focus_tree = british_focus
+					set_temp_variable = { tp_id = 161 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			USA_focus_change_button_click = {
-				owner = { load_focus_tree = usa_focus }
+				owner = {
+					load_focus_tree = usa_focus
+					set_temp_variable = { tp_id = 162 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			JAP_focus_change_button_click = {
-				owner = { load_focus_tree = japan_wtt_focus }
+				owner = {
+					load_focus_tree = japan_wtt_focus
+					set_temp_variable = { tp_id = 163 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			ITA_focus_change_button_click = {
-				owner = { load_focus_tree = italian_focus }
+				owner = {
+					load_focus_tree = italian_focus
+					set_temp_variable = { tp_id = 164 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			FRA_focus_change_button_click = {
-				owner = { load_focus_tree = french_focus }
+				owner = {
+					load_focus_tree = french_focus
+					set_temp_variable = { tp_id = 165 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			GENERIC_focus_change_button_click = {
-				owner = { load_focus_tree = generic_focus }
+				owner = {
+					load_focus_tree = generic_focus
+					set_temp_variable = { tp_id = 166 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			GENERIC_ETHIOPIA_focus_change_button_click = {
-				owner = { load_focus_tree = horn_of_africa_tree }
+				owner = {
+					load_focus_tree = horn_of_africa_tree
+					set_temp_variable = { tp_id = 167 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 			GENERIC_IMPROVED_focus_change_button_click = {
-				owner = { load_focus_tree = RCP_generic_focus }
+				owner = {
+					load_focus_tree = RCP_generic_focus
+					set_temp_variable = { tp_id = 168 }
+					set_temp_variable = { tp_target = THIS }
+					tp_log_action = yes
+				}
 			}
 		}
 	}

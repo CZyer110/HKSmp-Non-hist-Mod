@@ -1,0 +1,840 @@
+defined_text = {
+	name = TOOLPACK_MP_LOG_MESSAGE
+	text = {
+		trigger = { check_variable = { v = 1 } }
+		localization_key = "toolpack_action_remove_1_rs_slot"
+	}
+	text = {
+		trigger = { check_variable = { v = 2 } }
+		localization_key = toolpack_action_remove_5_rs_slot
+	}
+	text = {
+		trigger = { check_variable = { v = 3 } }
+		localization_key = toolpack_action_add_1_rs_slot
+	}
+	text = {
+		trigger = { check_variable = { v = 4 } }
+		localization_key = toolpack_action_add_5_rs_slot
+	}
+	text = {
+		trigger = { check_variable = { v = 5 } }
+		localization_key = toolpack_action_set_0_rs_slot
+	}
+	text = {
+		trigger = { check_variable = { v = 6 } }
+		localization_key = toolpack_action_add_100_rs_slot
+	}
+	text = {
+		trigger = { check_variable = { v = 7 } }
+		localization_key = toolpack_action_reset_rs_slot
+	}
+	text = {
+		trigger = { check_variable = { v = 8 } }
+		localization_key = toolpack_action_add_breakthrough_1
+	}
+	text = {
+		trigger = { check_variable = { v = 9 } }
+		localization_key = toolpack_action_add_breakthrough_5
+	}
+	text = {
+		trigger = { check_variable = { v = 10 } }
+		localization_key = toolpack_action_enable_elections
+	}
+
+	text = {
+		trigger = { check_variable = { v = 11 } }
+		localization_key = toolpack_action_disable_elections
+	}
+	text = {
+		trigger = { check_variable = { v = 12 } }
+		localization_key = toolpack_action_kill_country_leader
+	}
+	text = {
+		trigger = { check_variable = { v = 13 } }
+		localization_key = toolpack_action_change_party_fascism
+	}
+	text = {
+		trigger = { check_variable = { v = 14 } }
+		localization_key = toolpack_action_change_party_communism
+	}
+	text = {
+		trigger = { check_variable = { v = 15 } }
+		localization_key = toolpack_action_change_party_democracy
+	}
+	text = {
+		trigger = { check_variable = { v = 16 } }
+		localization_key = toolpack_action_change_party_neutrality
+	}
+	text = {
+		trigger = { check_variable = { v = 17 } }
+		localization_key = toolpack_action_add_5_fascism
+	}
+	text = {
+		trigger = { check_variable = { v = 18 } }
+		localization_key = toolpack_action_add_5_communism
+	}
+	text = {
+		trigger = { check_variable = { v = 19 } }
+		localization_key = toolpack_action_add_5_democracy
+	}
+	text = {
+		trigger = { check_variable = { v = 20 } }
+		localization_key = toolpack_action_add_5_neutrality
+	}
+	text = {
+		trigger = { check_variable = { v = 21 } }
+		localization_key = toolpack_action_add_guarantee
+	}
+	text = {
+		trigger = { check_variable = { v = 22 } }
+		localization_key = toolpack_action_remove_guarantee
+	}
+	text = {
+		trigger = { check_variable = { v = 23 } }
+		localization_key = toolpack_action_remove_all_guarantee
+	}
+	text = {
+		trigger = { check_variable = { v = 24 } }
+		localization_key = toolpack_action_add_access
+	}
+	text = {
+		trigger = { check_variable = { v = 25 } }
+		localization_key = toolpack_action_remove_access
+	}
+	text = {
+		trigger = { check_variable = { v = 26 } }
+		localization_key = toolpack_action_remove_all_access
+	}
+	text = {
+		trigger = { check_variable = { v = 27 } }
+		localization_key = toolpack_action_add_nap
+	}
+	text = {
+		trigger = { check_variable = { v = 28 } }
+		localization_key = toolpack_action_remove_nap
+	}
+	text = {
+		trigger = { check_variable = { v = 29 } }
+		localization_key = toolpack_action_remove_all_nap
+	}
+	text = {
+		trigger = { check_variable = { v = 30 } }
+		localization_key = toolpack_action_war
+	}
+	text = {
+		trigger = { check_variable = { v = 31 } }
+		localization_key = toolpack_action_peace
+	}
+	text = {
+		trigger = { check_variable = { v = 32 } }
+		localization_key = toolpack_action_civil_war
+	}
+	text = {
+		trigger = { check_variable = { v = 33 } }
+		localization_key = toolpack_action_truce
+	}
+	text = {
+		trigger = { check_variable = { v = 34 } }
+		localization_key = toolpack_action_split
+	}
+	text = {
+		trigger = { check_variable = { v = 35 } }
+		localization_key = toolpack_action_threat
+	}
+	text = {
+		trigger = { check_variable = { v = 36 } }
+		localization_key = toolpack_action_add_stability
+	}
+	text = {
+		trigger = { check_variable = { v = 37 } }
+		localization_key = toolpack_action_remove_stability
+	}
+	text = {
+		trigger = { check_variable = { v = 38 } }
+		localization_key = toolpack_action_add_war_support
+	}
+	text = {
+		trigger = { check_variable = { v = 39 } }
+		localization_key = toolpack_action_remove_war_support
+	}
+	text = {
+		trigger = { check_variable = { v = 40 } }
+		localization_key = toolpack_action_add_politic_power
+	}
+	text = {
+		trigger = { check_variable = { v = 41 } }
+		localization_key = toolpack_action_remove_politic_power
+	}
+	text = {
+		trigger = { check_variable = { v = 42 } }
+		localization_key = toolpack_action_create_faction
+	}
+	text = {
+		trigger = { check_variable = { v = 43 } }
+		localization_key = toolpack_action_dismantle_faction
+	}
+	text = {
+		trigger = { check_variable = { v = 44 } }
+		localization_key = toolpack_action_dismantle_all_factions
+	}
+	text = {
+		trigger = { check_variable = { v = 45 } }
+		localization_key = toolpack_action_add_to_faction
+	}
+	text = {
+		trigger = { check_variable = { v = 46 } }
+		localization_key = toolpack_action_leave_faction
+	}
+	text = {
+		trigger = { check_variable = { v = 47 } }
+		localization_key = toolpack_action_make_faction_leader
+	}
+	text = {
+		trigger = { check_variable = { v = 48 } }
+		localization_key = toolpack_action_set_supermajor
+	}
+	text = {
+		trigger = { check_variable = { v = 49 } }
+		localization_key = toolpack_action_set_major
+	}
+	text = {
+		trigger = { check_variable = { v = 50 } }
+		localization_key = toolpack_action_set_minor
+	}
+	text = {
+		trigger = { check_variable = { v = 51 } }
+		localization_key = toolpack_action_capitulate_faction
+	}
+	text = {
+		trigger = { check_variable = { v = 52 } }
+		localization_key = toolpack_action_peace_all
+	}
+	text = {
+		trigger = { check_variable = { v = 53 } }
+		localization_key = toolpack_action_transfer_ownership
+	}
+	text = {
+		trigger = { check_variable = { v = 54 } }
+		localization_key = toolpack_action_annex_country
+	}
+	text = {
+		trigger = { check_variable = { v = 55 } }
+		localization_key = toolpack_action_annex_and_core_country
+	}
+	text = {
+		trigger = { check_variable = { v = 56 } }
+		localization_key = toolpack_action_core_country
+	}
+	text = {
+		trigger = { check_variable = { v = 57 } }
+		localization_key = toolpack_action_transfer_army
+	}
+	text = {
+		trigger = { check_variable = { v = 58 } }
+		localization_key = toolpack_action_transfer_navy
+	}
+	text = {
+		trigger = { check_variable = { v = 59 } }
+		localization_key = toolpack_action_transfer_characters
+	}
+	text = {
+		trigger = { check_variable = { v = 60 } }
+		localization_key = toolpack_action_cosmetic_communism
+	}
+	text = {
+		trigger = { check_variable = { v = 61 } }
+		localization_key = toolpack_action_cosmetic_democratic
+	}
+	text = {
+		trigger = { check_variable = { v = 62 } }
+		localization_key = toolpack_action_cosmetic_fascism
+	}
+	text = {
+		trigger = { check_variable = { v = 63 } }
+		localization_key = toolpack_action_cosmetic_neutrality
+	}
+	text = {
+		trigger = { check_variable = { v = 64 } }
+		localization_key = toolpack_action_cosmetic_target
+	}
+	text = {
+		trigger = { check_variable = { v = 65 } }
+		localization_key = toolpack_action_cosmetic_clear
+	}
+	text = {
+		trigger = { check_variable = { v = 66 } }
+		localization_key = toolpack_action_unlock_templates
+	}
+	text = {
+		trigger = { check_variable = { v = 67 } }
+		localization_key = toolpack_action_enable_faction_creation
+	}
+	text = {
+		trigger = { check_variable = { v = 68 } }
+		localization_key = toolpack_action_disable_faction_creation
+	}
+	text = {
+		trigger = { check_variable = { v = 69 } }
+		localization_key = toolpack_action_enable_faction_joining
+	}
+	text = {
+		trigger = { check_variable = { v = 70 } }
+		localization_key = toolpack_action_disable_faction_joining
+	}
+	text = {
+		trigger = { check_variable = { v = 71 } }
+		localization_key = toolpack_action_enable_puppeting
+	}
+	text = {
+		trigger = { check_variable = { v = 72 } }
+		localization_key = toolpack_action_disable_puppeting
+	}
+	text = {
+		trigger = { check_variable = { v = 73 } }
+		localization_key = toolpack_action_enable_coup
+	}
+	text = {
+		trigger = { check_variable = { v = 74 } }
+		localization_key = toolpack_action_disable_coup
+	}
+	text = {
+		trigger = { check_variable = { v = 75 } }
+		localization_key = toolpack_action_enable_kamikaze
+	}
+	text = {
+		trigger = { check_variable = { v = 76 } }
+		localization_key = toolpack_action_disable_kamikaze
+	}
+	text = {
+		trigger = { check_variable = { v = 77 } }
+		localization_key = toolpack_action_enable_female_ace
+	}
+	text = {
+		trigger = { check_variable = { v = 78 } }
+		localization_key = toolpack_action_disable_female_ace
+	}
+	text = {
+		trigger = { check_variable = { v = 79 } }
+		localization_key = toolpack_action_enable_democratic_justify
+	}
+	text = {
+		trigger = { check_variable = { v = 80 } }
+		localization_key = toolpack_action_disable_democratic_justify
+	}
+	text = {
+		trigger = { check_variable = { v = 81 } }
+		localization_key = toolpack_action_enable_boost_all
+	}
+	text = {
+		trigger = { check_variable = { v = 82 } }
+		localization_key = toolpack_action_disable_boost_all
+	}
+	text = {
+		trigger = { check_variable = { v = 83 } }
+		localization_key = toolpack_action_enable_guarantee_all
+	}
+	text = {
+		trigger = { check_variable = { v = 84 } }
+		localization_key = toolpack_action_disable_guarantee_all
+	}
+	text = {
+		trigger = { check_variable = { v = 85 } }
+		localization_key = toolpack_action_enable_volunteer
+	}
+	text = {
+		trigger = { check_variable = { v = 86 } }
+		localization_key = toolpack_action_disable_volunteer
+	}
+	text = {
+		trigger = { check_variable = { v = 87 } }
+		localization_key = toolpack_action_enable_collab_gov
+	}
+	text = {
+		trigger = { check_variable = { v = 88 } }
+		localization_key = toolpack_action_disable_collab_gov
+	}
+	text = {
+		trigger = { check_variable = { v = 89 } }
+		localization_key = toolpack_action_spawn_1_div
+	}
+	text = {
+		trigger = { check_variable = { v = 90 } }
+		localization_key = toolpack_action_spawn_5_div
+	}
+	text = {
+		trigger = { check_variable = { v = 91 } }
+		localization_key = toolpack_action_spawn_10_div
+	}
+	text = {
+		trigger = { check_variable = { v = 92 } }
+		localization_key = toolpack_action_spawn_50_div
+	}
+	text = {
+		trigger = { check_variable = { v = 93 } }
+		localization_key = toolpack_action_add_custom_template
+	}
+	text = {
+		trigger = { check_variable = { v = 94 } }
+		localization_key = toolpack_action_add_army_exp
+	}
+	text = {
+		trigger = { check_variable = { v = 95 } }
+		localization_key = toolpack_action_remove_army_exp
+	}
+	text = {
+		trigger = { check_variable = { v = 96 } }
+		localization_key = toolpack_action_add_air_exp
+	}
+	text = {
+		trigger = { check_variable = { v = 97 } }
+		localization_key = toolpack_action_remove_air_exp
+	}
+	text = {
+		trigger = { check_variable = { v = 98 } }
+		localization_key = toolpack_action_add_command_power
+	}
+	text = {
+		trigger = { check_variable = { v = 99 } }
+		localization_key = toolpack_action_remove_command_power
+	}
+	text = {
+		trigger = { check_variable = { v = 100 } }
+		localization_key = toolpack_action_add_autonomy
+	}
+	text = {
+		trigger = { check_variable = { v = 101 } }
+		localization_key = toolpack_action_sub_autonomy
+	}
+	text = {
+		trigger = { check_variable = { v = 102 } }
+		localization_key = toolpack_action_autonomy_free
+	}
+	text = {
+		trigger = { check_variable = { v = 103 } }
+		localization_key = toolpack_action_autonomy_puppet
+	}
+	text = {
+		trigger = { check_variable = { v = 104 } }
+		localization_key = toolpack_action_autonomy_integrated_puppet
+	}
+	text = {
+		trigger = { check_variable = { v = 105 } }
+		localization_key = toolpack_action_autonomy_colony
+	}
+	text = {
+		trigger = { check_variable = { v = 106 } }
+		localization_key = toolpack_action_autonomy_dominion
+	}
+	text = {
+		trigger = { check_variable = { v = 107 } }
+		localization_key = toolpack_action_autonomy_collab
+	}
+	text = {
+		trigger = { check_variable = { v = 108 } }
+		localization_key = toolpack_action_autonomy_supervised
+	}
+	text = {
+		trigger = { check_variable = { v = 109 } }
+		localization_key = toolpack_action_autonomy_personal_union
+	}
+	text = {
+		trigger = { check_variable = { v = 110 } }
+		localization_key = toolpack_action_autonomy_reichskommissariat
+	}
+	text = {
+		trigger = { check_variable = { v = 111 } }
+		localization_key = toolpack_action_autonomy_reichsprotectorate
+	}
+	text = {
+		trigger = { check_variable = { v = 112 } }
+		localization_key = toolpack_action_autonomy_satellite
+	}
+	text = {
+		trigger = { check_variable = { v = 113 } }
+		localization_key = toolpack_action_autonomy_imperial_protectorate
+	}
+	text = {
+		trigger = { check_variable = { v = 114 } }
+		localization_key = toolpack_action_autonomy_imperial_associate
+	}
+	text = {
+		trigger = { check_variable = { v = 115 } }
+		localization_key = toolpack_action_autonomy_imperial_subject
+	}
+	text = {
+		trigger = { check_variable = { v = 116 } }
+		localization_key = toolpack_action_release_country_here
+	}
+	text = {
+		trigger = { check_variable = { v = 117 } }
+		localization_key = toolpack_action_release_country_within
+	}
+	text = {
+		trigger = { check_variable = { v = 118 } }
+		localization_key = toolpack_action_add_1_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 119 } }
+		localization_key = toolpack_action_add_5_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 120 } }
+		localization_key = toolpack_action_add_25_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 121 } }
+		localization_key = toolpack_action_add_200_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 122 } }
+		localization_key = toolpack_action_sub_1_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 123 } }
+		localization_key = toolpack_action_sub_5_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 124 } }
+		localization_key = toolpack_action_sub_25_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 125 } }
+		localization_key = toolpack_action_sub_200_resource
+	}
+	text = {
+		trigger = { check_variable = { v = 126 } }
+		localization_key = toolpack_action_add_navy_exp
+	}
+	text = {
+		trigger = { check_variable = { v = 127 } }
+		localization_key = toolpack_action_remove_navy_exp
+	}
+	text = {
+		trigger = { check_variable = { v = 128 } }
+		localization_key = toolpack_action_add_ship_design
+	}
+	text = {
+		trigger = { check_variable = { v = 129 } }
+		localization_key = toolpack_action_spawn_1_ship
+	}
+	text = {
+		trigger = { check_variable = { v = 130 } }
+		localization_key = toolpack_action_spawn_5_ship
+	}
+	text = {
+		trigger = { check_variable = { v = 131 } }
+		localization_key = toolpack_action_spawn_20_ship
+	}
+	text = {
+		trigger = { check_variable = { v = 132 } }
+		localization_key = toolpack_action_spawn_50_ship
+	}
+	text = {
+		trigger = { check_variable = { v = 133 } }
+		localization_key = toolpack_action_add_10_convoys
+	}
+	text = {
+		trigger = { check_variable = { v = 134 } }
+		localization_key = toolpack_action_add_50_convoys
+	}
+	text = {
+		trigger = { check_variable = { v = 135 } }
+		localization_key = toolpack_action_add_200_convoys
+	}
+	text = {
+		trigger = { check_variable = { v = 136 } }
+		localization_key = toolpack_action_sub_10_convoys
+	}
+	text = {
+		trigger = { check_variable = { v = 137 } }
+		localization_key = toolpack_action_sub_50_convoys
+	}
+	text = {
+		trigger = { check_variable = { v = 138 } }
+		localization_key = toolpack_action_sub_200_convoys
+	}
+
+	text = {
+		trigger = { check_variable = { v = 139 } }
+		localization_key = toolpack_action_add_1k_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 140 } }
+		localization_key = toolpack_action_add_10k_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 141 } }
+		localization_key = toolpack_action_add_100k_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 142 } }
+		localization_key = toolpack_action_add_1m_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 143 } }
+		localization_key = toolpack_action_sub_1k_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 144 } }
+		localization_key = toolpack_action_sub_10k_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 145 } }
+		localization_key = toolpack_action_sub_100k_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 146 } }
+		localization_key = toolpack_action_sub_1m_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 147 } }
+		localization_key = toolpack_action_add_var_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 148 } }
+		localization_key = toolpack_action_sub_var_manpower
+	}
+
+	text = {
+		trigger = { check_variable = { v = 149 } }
+		localization_key = toolpack_action_add_1k_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 150 } }
+		localization_key = toolpack_action_add_10k_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 151 } }
+		localization_key = toolpack_action_add_100k_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 152 } }
+		localization_key = toolpack_action_add_1m_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 153 } }
+		localization_key = toolpack_action_sub_1k_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 154 } }
+		localization_key = toolpack_action_sub_10k_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 155 } }
+		localization_key = toolpack_action_sub_100k_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 156 } }
+		localization_key = toolpack_action_sub_1m_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 157 } }
+		localization_key = toolpack_action_add_var_state_manpower
+	}
+	text = {
+		trigger = { check_variable = { v = 158 } }
+		localization_key = toolpack_action_sub_var_state_manpower
+	}
+
+	text = {
+		trigger = { check_variable = { v = 159 } }
+		localization_key = toolpack_action_focus_sov
+	}
+	text = {
+		trigger = { check_variable = { v = 160 } }
+		localization_key = toolpack_action_focus_ger
+	}
+	text = {
+		trigger = { check_variable = { v = 161 } }
+		localization_key = toolpack_action_focus_eng
+	}
+	text = {
+		trigger = { check_variable = { v = 162 } }
+		localization_key = toolpack_action_focus_usa
+	}
+	text = {
+		trigger = { check_variable = { v = 163 } }
+		localization_key = toolpack_action_focus_jap
+	}
+	text = {
+		trigger = { check_variable = { v = 164 } }
+		localization_key = toolpack_action_focus_ita
+	}
+	text = {
+		trigger = { check_variable = { v = 165 } }
+		localization_key = toolpack_action_focus_fra
+	}
+	text = {
+		trigger = { check_variable = { v = 166 } }
+		localization_key = toolpack_action_focus_generic
+	}
+	text = {
+		trigger = { check_variable = { v = 167 } }
+		localization_key = toolpack_action_focus_ethiopia
+	}
+	text = {
+		trigger = { check_variable = { v = 168 } }
+		localization_key = toolpack_action_focus_generic_improved
+	}
+	
+	text = {
+		trigger = { check_variable = { v = 169 } }
+		localization_key = toolpack_action_send_to_observer
+	}
+	text = {
+		trigger = { check_variable = { v = 170 } }
+		localization_key = toolpack_action_capitulate_faction
+	}
+	text = {
+		trigger = { check_variable = { v = 171 } }
+		localization_key = toolpack_action_capitulate_country
+	}
+	text = {
+		trigger = { check_variable = { v = 172 } }
+		localization_key = toolpack_action_change_host
+	}
+	text = {
+		trigger = { check_variable = { v = 173 } }
+		localization_key = toolpack_action_add_50_convoys_horst
+	}
+	text = {
+		trigger = { check_variable = { v = 174 } }
+		localization_key = toolpack_action_fix_production
+	}
+	text = {
+		trigger = { check_variable = { v = 175 } }
+		localization_key = toolpack_action_remove_offsite_mil
+	}
+	text = {
+		trigger = { check_variable = { v = 176 } }
+		localization_key = toolpack_action_remove_offsite_civ
+	}
+	text = {
+		trigger = { check_variable = { v = 177 } }
+		localization_key = toolpack_action_pause_all
+	}
+	text = {
+		trigger = { check_variable = { v = 178 } }
+		localization_key = toolpack_action_pause_host
+	}
+	text = {
+		trigger = { check_variable = { v = 179 } }
+		localization_key = toolpack_action_pause_majors
+	}
+	
+	text = { trigger = { check_variable = { v = 180 } } localization_key = toolpack_action_min_civ }
+	text = { trigger = { check_variable = { v = 181 } } localization_key = toolpack_action_sub_civ }
+	text = { trigger = { check_variable = { v = 182 } } localization_key = toolpack_action_add_civ }
+	text = { trigger = { check_variable = { v = 183 } } localization_key = toolpack_action_max_civ }
+	text = { trigger = { check_variable = { v = 184 } } localization_key = toolpack_action_min_mil }
+	text = { trigger = { check_variable = { v = 185 } } localization_key = toolpack_action_sub_mil }
+	text = { trigger = { check_variable = { v = 186 } } localization_key = toolpack_action_add_mil }
+	text = { trigger = { check_variable = { v = 187 } } localization_key = toolpack_action_max_mil }
+	text = { trigger = { check_variable = { v = 188 } } localization_key = toolpack_action_min_dockyard }
+	text = { trigger = { check_variable = { v = 189 } } localization_key = toolpack_action_sub_dockyard }
+	text = { trigger = { check_variable = { v = 190 } } localization_key = toolpack_action_add_dockyard }
+	text = { trigger = { check_variable = { v = 191 } } localization_key = toolpack_action_max_dockyard }
+	text = { trigger = { check_variable = { v = 192 } } localization_key = toolpack_action_min_infra }
+	text = { trigger = { check_variable = { v = 193 } } localization_key = toolpack_action_sub_infra }
+	text = { trigger = { check_variable = { v = 194 } } localization_key = toolpack_action_add_infra }
+	text = { trigger = { check_variable = { v = 195 } } localization_key = toolpack_action_max_infra }
+	text = { trigger = { check_variable = { v = 196 } } localization_key = toolpack_action_min_air_base }
+	text = { trigger = { check_variable = { v = 197 } } localization_key = toolpack_action_sub_air_base }
+	text = { trigger = { check_variable = { v = 198 } } localization_key = toolpack_action_add_air_base }
+	text = { trigger = { check_variable = { v = 199 } } localization_key = toolpack_action_max_air_base }
+	text = { trigger = { check_variable = { v = 200 } } localization_key = toolpack_action_min_aa }
+	text = { trigger = { check_variable = { v = 201 } } localization_key = toolpack_action_sub_aa }
+	text = { trigger = { check_variable = { v = 202 } } localization_key = toolpack_action_add_aa }
+	text = { trigger = { check_variable = { v = 203 } } localization_key = toolpack_action_max_aa }
+	text = { trigger = { check_variable = { v = 204 } } localization_key = toolpack_action_min_radar }
+	text = { trigger = { check_variable = { v = 205 } } localization_key = toolpack_action_sub_radar }
+	text = { trigger = { check_variable = { v = 206 } } localization_key = toolpack_action_add_radar }
+	text = { trigger = { check_variable = { v = 207 } } localization_key = toolpack_action_max_radar }
+	text = { trigger = { check_variable = { v = 208 } } localization_key = toolpack_action_tech_radar }
+	text = { trigger = { check_variable = { v = 209 } } localization_key = toolpack_action_min_refinery }
+	text = { trigger = { check_variable = { v = 210 } } localization_key = toolpack_action_sub_refinery }
+	text = { trigger = { check_variable = { v = 211 } } localization_key = toolpack_action_add_refinery }
+	text = { trigger = { check_variable = { v = 212 } } localization_key = toolpack_action_max_refinery }
+	text = { trigger = { check_variable = { v = 213 } } localization_key = toolpack_action_tech_refinery }
+	text = { trigger = { check_variable = { v = 214 } } localization_key = toolpack_action_min_rocket }
+	text = { trigger = { check_variable = { v = 215 } } localization_key = toolpack_action_sub_rocket }
+	text = { trigger = { check_variable = { v = 216 } } localization_key = toolpack_action_add_rocket }
+	text = { trigger = { check_variable = { v = 217 } } localization_key = toolpack_action_max_rocket }
+	text = { trigger = { check_variable = { v = 218 } } localization_key = toolpack_action_tech_rocket }
+	text = { trigger = { check_variable = { v = 219 } } localization_key = toolpack_action_min_reactor }
+	text = { trigger = { check_variable = { v = 220 } } localization_key = toolpack_action_sub_reactor }
+	text = { trigger = { check_variable = { v = 221 } } localization_key = toolpack_action_add_reactor }
+	text = { trigger = { check_variable = { v = 222 } } localization_key = toolpack_action_max_reactor }
+	text = { trigger = { check_variable = { v = 223 } } localization_key = toolpack_action_tech_reactor }
+	text = { trigger = { check_variable = { v = 224 } } localization_key = toolpack_action_min_bunker }
+	text = { trigger = { check_variable = { v = 225 } } localization_key = toolpack_action_add_bunker }
+	text = { trigger = { check_variable = { v = 226 } } localization_key = toolpack_action_max_bunker }
+	text = { trigger = { check_variable = { v = 227 } } localization_key = toolpack_action_min_coastal_bunker }
+	text = { trigger = { check_variable = { v = 228 } } localization_key = toolpack_action_add_coastal_bunker }
+	text = { trigger = { check_variable = { v = 229 } } localization_key = toolpack_action_max_coastal_bunker }
+	text = { trigger = { check_variable = { v = 230 } } localization_key = toolpack_action_min_naval_base }
+	text = { trigger = { check_variable = { v = 231 } } localization_key = toolpack_action_add_naval_base }
+	text = { trigger = { check_variable = { v = 232 } } localization_key = toolpack_action_max_naval_base }
+	text = { trigger = { check_variable = { v = 233 } } localization_key = toolpack_action_min_fuel_silo }
+	text = { trigger = { check_variable = { v = 234 } } localization_key = toolpack_action_sub_fuel_silo }
+	text = { trigger = { check_variable = { v = 235 } } localization_key = toolpack_action_add_fuel_silo }
+	text = { trigger = { check_variable = { v = 236 } } localization_key = toolpack_action_max_fuel_silo }
+	text = { trigger = { check_variable = { v = 237 } } localization_key = toolpack_action_tech_fuel_silo }
+	text = { trigger = { check_variable = { v = 238 } } localization_key = toolpack_action_add_railway }
+	text = { trigger = { check_variable = { v = 239 } } localization_key = toolpack_action_max_railway }
+	text = { trigger = { check_variable = { v = 240 } } localization_key = toolpack_action_sub_slot }
+	text = { trigger = { check_variable = { v = 241 } } localization_key = toolpack_action_add_slot }
+	
+	text = { trigger = { check_variable = { v = 242 } } localization_key = toolpack_action_launch_nuke }
+	text = { trigger = { check_variable = { v = 243 } } localization_key = toolpack_action_transfer_control }
+	text = { trigger = { check_variable = { v = 244 } } localization_key = toolpack_action_transfer_resource_rights }
+	text = { trigger = { check_variable = { v = 245 } } localization_key = toolpack_action_set_capital }
+	text = { trigger = { check_variable = { v = 246 } } localization_key = toolpack_action_core_states }
+	text = { trigger = { check_variable = { v = 247 } } localization_key = toolpack_action_uncore_states }
+	text = { trigger = { check_variable = { v = 248 } } localization_key = toolpack_action_claim_states }
+	text = { trigger = { check_variable = { v = 249 } } localization_key = toolpack_action_unclaim_states }
+	text = { trigger = { check_variable = { v = 250 } } localization_key = toolpack_action_demilitarize_states }
+	text = { trigger = { check_variable = { v = 251 } } localization_key = toolpack_action_remilitarize_states }
+	text = { trigger = { check_variable = { v = 252 } } localization_key = toolpack_action_upgrade_state_cat }
+	text = { trigger = { check_variable = { v = 253 } } localization_key = toolpack_action_downgrade_state_cat }
+	text = { trigger = { check_variable = { v = 254 } } localization_key = toolpack_action_add_1_resistance }
+	text = { trigger = { check_variable = { v = 255 } } localization_key = toolpack_action_add_5_resistance }
+	text = { trigger = { check_variable = { v = 256 } } localization_key = toolpack_action_add_20_resistance }
+	text = { trigger = { check_variable = { v = 257 } } localization_key = toolpack_action_sub_1_resistance }
+	text = { trigger = { check_variable = { v = 258 } } localization_key = toolpack_action_sub_5_resistance }
+	text = { trigger = { check_variable = { v = 259 } } localization_key = toolpack_action_sub_20_resistance }
+	text = { trigger = { check_variable = { v = 260 } } localization_key = toolpack_action_add_1_compliance }
+	text = { trigger = { check_variable = { v = 261 } } localization_key = toolpack_action_add_5_compliance }
+	text = { trigger = { check_variable = { v = 262 } } localization_key = toolpack_action_add_20_compliance }
+	text = { trigger = { check_variable = { v = 263 } } localization_key = toolpack_action_sub_1_compliance }
+	text = { trigger = { check_variable = { v = 264 } } localization_key = toolpack_action_sub_5_compliance }
+	text = { trigger = { check_variable = { v = 265 } } localization_key = toolpack_action_sub_20_compliance }
+
+}
+defined_text = {
+	name = SMT_LOG_STATES_LIST
+	text = {
+		trigger = { check_variable = { global.toolpack_mp_action_count^i = 1 } }
+		localization_key = "smt_states_list_1"
+	}
+	text = {
+		trigger = { check_variable = { global.toolpack_mp_action_count^i = 2 } }
+		localization_key = "smt_states_list_2"
+	}
+	text = {
+		trigger = { check_variable = { global.toolpack_mp_action_count^i = 3 } }
+		localization_key = "smt_states_list_3"
+	}
+	text = {
+		trigger = { check_variable = { global.toolpack_mp_action_count^i = 4 } }
+		localization_key = "smt_states_list_4"
+	}
+	text = {
+		trigger = { check_variable = { global.toolpack_mp_action_count^i = 5 } }
+		localization_key = "smt_states_list_5"
+	}
+	text = {
+		trigger = { check_variable = { global.toolpack_mp_action_count^i > 5 } }
+		localization_key = "smt_states_list_many"
+	}
+}

@@ -13,7 +13,7 @@ rcpnew.1.a:0 "What will they do now?"
  ########
  unaligned:0 "Revanchist Influence"
  pope:0 "Holy Wars"
- king:0 "The Royal Guard"
+ rcp_king:0 "The Royal Guard"
  fasc_0:0 "Save Ethnic Peoples"
  fasc_1:0 "Fascist State"
  fasc_2:0 "Economy For the Army"

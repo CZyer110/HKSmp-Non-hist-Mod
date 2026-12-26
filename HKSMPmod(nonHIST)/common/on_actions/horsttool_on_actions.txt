@@ -1,13 +1,7 @@
 on_actions = {
 	on_startup = {
 		effect = {
-			every_country = {
-				limit = {
-					exists = yes
-					#is_ai = no 
-				}
-				add_to_array = { global.exist_countries = THIS }
-			}
+			COL = { set_variable = { var = pause_blocker_variable value = 3 } }  # Кто может паузить 1 - Все, 2 - Только хост, 3 - Мажоры	
 			
 			if = {
 				limit = {has_game_rule = {rule = horst_host_country option = GER}}
@@ -145,17 +139,5 @@ on_actions = {
 			}
 		}
 	}
-	on_monthly = {
-        effect = {
-			clear_array = global.exist_countries
-            every_country = {
-				limit = {
-					exists = yes
-					#is_ai = no 
-				}
-				add_to_array = { global.exist_countries = THIS }
-			}
-        }
-    }
 } 
 

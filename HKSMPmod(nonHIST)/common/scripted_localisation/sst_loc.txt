@@ -3,7 +3,7 @@ defined_text = {
 
 	text = {
 		trigger = {
-			has_country_flag = sst_enabled
+			has_global_flag = sst_enabled
 		}
 		localization_key = SST_ACTIVITY_OFF
 	}
@@ -17,7 +17,7 @@ defined_text = {
 
 	text = {
 		trigger = {
-			has_country_flag = sst_enabled
+			has_global_flag = sst_enabled
 		}
 		localization_key = SST_OPEN
 	}
@@ -49,15 +49,16 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_global_flag = sst_y4_enabled
+			has_global_flag = sst_y5_enabled
+			is_r56 = yes
 		}
-		localization_key = "4"
+		localization_key = "5"
 	}
 	text = {
 		trigger = {
-			has_global_flag = sst_y5_enabled
+			#has_global_flag = sst_y4_enabled
 		}
-		localization_key = "5"
+		localization_key = "4"
 	}
 }
 
@@ -84,14 +85,34 @@ defined_text = {
 	}
 	text = {
 		trigger = {
-			has_global_flag = sst_y4_enabled
+			has_global_flag = sst_y5_enabled
+			has_dlc = "Gotterdammerung"
 		}
-		localization_key = toolpack_carrier_hull_tier_4 #"ship_hull_carrier_3"
+		localization_key = toolpack_carrier_hull_tier_5 #"ship_hull_carrier_modern"
 	}
 	text = {
 		trigger = {
 			has_global_flag = sst_y5_enabled
+			is_r56 = yes
 		}
-		localization_key = toolpack_carrier_hull_tier_5 #"ship_hull_carrier_4"
+		localization_key = toolpack_carrier_hull_tier_r56	#"ship_hull_carrier_4"
+	}
+	text = {
+		trigger = {
+			#has_global_flag = sst_y4_enabled
+		}
+		localization_key = toolpack_carrier_hull_tier_4 #"ship_hull_carrier_3"
+	}
+}
+defined_text = {
+	name = GetRoadStatus
+	text = {
+		trigger = {
+			is_r56 = no
+		}
+		localization_key = "#"
+	}
+	text = {
+		localization_key = ""
 	}
 }

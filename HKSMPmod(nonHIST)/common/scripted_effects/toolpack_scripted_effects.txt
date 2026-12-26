@@ -1756,6 +1756,9 @@ tpt_remove_template_lock = {
 			division_template = "Camicie Nere"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Camicie Nere"
+		}
 	}
 	if = {
 		limit = {
@@ -1764,6 +1767,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Camicie Rosse"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Camicie Rosse"
 		}
 	}
 	if = {
@@ -2341,6 +2347,9 @@ tpt_remove_template_lock = {
 			division_template = "Chitet Sefari"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Chitet Sefari"
+		}
 	}
 	if = {
 		limit = {
@@ -2395,14 +2404,20 @@ tpt_remove_template_lock = {
 			division_template = "Irregular Cavalry Division"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Irregular Cavalry Division"
+		}
 	}
-	if = {	#might be a typo here
+	if = {
 		limit = {
-			has_template = "Irregular Camalry Division"
+			has_template = "Irregular Camelry Division"
 		}
 		set_division_template_lock = {
-			division_template = "Irregular Camalry Division"
+			division_template = "Irregular Camelry Division"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Irregular Camelry Division"
 		}
 	}
 	if = {
@@ -2439,16 +2454,6 @@ tpt_remove_template_lock = {
 		}
 		set_division_template_lock = {
 			division_template = "Resistance"
-			is_locked = no
-		}
-	}
-	#India
-	if = {
-		limit = {
-			has_template = "Battaglione Azad Hindoustan"
-		}
-		set_division_template_lock = {
-			division_template = "Battaglione Azad Hindoustan"
 			is_locked = no
 		}
 	}
@@ -2498,6 +2503,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Swiss Citizen Militia"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Swiss Citizen Militia"
 		}
 	}
 	#Mixed
@@ -2631,6 +2639,9 @@ tpt_remove_template_lock = {
 			division_template = "Mustapaidat"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Mustapaidat"
+		}
 	}
 	if = {
 		limit = {
@@ -2639,6 +2650,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Punakaarti"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Punakaarti"
 		}
 	}
 	if = {
@@ -2657,6 +2671,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Rangaistusdivisioona"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Rangaistusdivisioona"
 		}
 	}
 	if = {
@@ -2694,6 +2711,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Stormtrupper"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Stormtrupper"
 		}
 	}
 	if = {
@@ -2797,6 +2817,15 @@ tpt_remove_template_lock = {
 			is_locked = no
 		}
 	}
+	#Argentina
+	if = {
+		limit = {
+			has_template = "Ligas Patrióticas"
+		}
+		clear_division_template_cap = { 
+			division_template = "Ligas Patrióticas"
+		}
+	}
 	#Chile
 	if = {
 		limit = {
@@ -2834,6 +2863,9 @@ tpt_remove_template_lock = {
 			division_template = "Rongyos Gárda"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Rongyos Gárda"
+		}
 	}
 	if = {
 		limit = {
@@ -2842,6 +2874,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Volksbundmiliz"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Volksbundmiliz"
 		}
 	}
 	if = {
@@ -2888,6 +2923,9 @@ tpt_remove_template_lock = {
 			division_template = "Lenin-fiúk"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Lenin-fiúk"
+		}
 	}
 	#Congo
 	if = {
@@ -2907,6 +2945,9 @@ tpt_remove_template_lock = {
 		set_division_template_lock = {
 			division_template = "Straf-Division"
 			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Straf-Division"
 		}
 	}
 	if = {
@@ -2962,6 +3003,9 @@ tpt_remove_template_lock = {
 			division_template = "Freikorps"
 			is_locked = no
 		}
+		clear_division_template_cap = { 
+			division_template = "Freikorps"
+		}
 	}
 	if = {
 		limit = {
@@ -2972,9 +3016,931 @@ tpt_remove_template_lock = {
 			is_locked = no
 		}
 	}
+	#India
+	if = {	#pre-DLC
+		limit = {
+			has_template = "Battaglione Azad Hindoustan"
+		}
+		set_division_template_lock = {
+			division_template = "Battaglione Azad Hindoustan"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Royal Indian Infantry"
+		}
+		set_division_template_lock = {
+			division_template = "Royal Indian Infantry"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Princely Personal Guard"
+		}
+		set_division_template_lock = {
+			division_template = "Princely Personal Guard"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Ahadi Division"
+		}
+		set_division_template_lock = {
+			division_template = "Ahadi Division"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Loyalist Infantry Division"
+		}
+		set_division_template_lock = {
+			division_template = "Loyalist Infantry Division"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Firqat Aljaysh Aleiraqii"
+		}
+		set_division_template_lock = {
+			division_template = "Firqat Aljaysh Aleiraqii"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Arab Free Legion"
+		}
+		set_division_template_lock = {
+			division_template = "Arab Free Legion"
+			is_locked = no
+		}
+	}
+	#Iran
+	if = {
+		limit = {
+			has_template = "Vafadaran"
+		}
+		set_division_template_lock = {
+			division_template = "Vafadaran"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Shorshian"
+		}
+		set_division_template_lock = {
+			division_template = "Shorshian"
+			is_locked = no
+		}
+	}
+	#Afghanistan
+	if = {
+		limit = {
+			has_template = "Tribal Militia"
+		}
+		set_division_template_lock = {
+			division_template = "Tribal Militia"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Pashtun Levy"
+		}
+		set_division_template_lock = {
+			division_template = "Pashtun Levy"
+			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Pashtun Levy"
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Royal Guard"
+		}
+		set_division_template_lock = {
+			division_template = "Royal Guard"
+			is_locked = no
+		}
+	}
+	##The two below were presumably added after DLC release
+	if = {
+		limit = {
+			has_template = "Turkestan Legion"
+		}
+		set_division_template_lock = {
+			division_template = "Turkestan Legion"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Sikh Division"
+		}
+		set_division_template_lock = {
+			division_template = "Sikh Division"
+			is_locked = no
+		}
+	}
+	#SEA
+	#Mengukuo
+	if = {
+		limit = {
+			has_template = "Mongol Levy"
+		}
+		set_division_template_lock = {
+			division_template = "Mongol Levy"
+			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Mongol Levy"
+		}
+	}
+	#Japan
+	if = {
+		limit = {
+			has_template = "Kantō-gun Hohei Shidan"
+		}
+		set_division_template_lock = {
+			division_template = "Kantō-gun Hohei Shidan"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Dai-Nippon Teikoku Rikugun Hohei Shidan"
+		}
+		set_division_template_lock = {
+			division_template = "Dai-Nippon Teikoku Rikugun Hohei Shidan"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Ashigaru Levy"
+		}
+		set_division_template_lock = {
+			division_template = "Ashigaru Levy"
+			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Ashigaru Levy"
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Kokumin Giyū Sentōtai"
+		}
+		set_division_template_lock = {
+			division_template = "Kokumin Giyū Sentōtai"
+			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Kokumin Giyū Sentōtai"
+		}
+	}
+	#Manchuria
+	if = {
+		limit = {
+			has_template = "Yong Ying"
+		}
+		set_division_template_lock = {
+			division_template = "Yong Ying"
+			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Yong Ying"
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Rebel Forces"
+		}
+		set_division_template_lock = {
+			division_template = "Rebel Forces"
+			is_locked = no
+		}
+	}
+	#China
+	if = {
+		limit = {
+			has_template = "Blueshirt Militia"
+		}
+		set_division_template_lock = {
+			division_template = "Blueshirt Militia"
+			is_locked = no
+		}
+	}
+	#Rt56
+	if = {
+		limit = {
+			has_template = "Tribal Levy"
+		}
+		set_division_template_lock = {
+			division_template = "Tribal Levy"
+			is_locked = no
+		}
+	}
+	#TaoG
+	#INS
+	if = {
+		limit = {
+			has_template = "Indigenous Auxiliary Corps"
+		}
+		set_division_template_lock = {
+			division_template = "Indigenous Auxiliary Corps"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Exile Division"
+		}
+		set_division_template_lock = {
+			division_template = "Exile Division"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Freedom Fighter Militia"
+		}
+		set_division_template_lock = {
+			division_template = "Freedom Fighter Militia"
+			is_locked = no
+		}
+		clear_division_template_cap = { 
+			division_template = "Freedom Fighter Militia"
+		}
+	}
+	#HOL
+	if = {
+		limit = {
+			has_template = "Indian Division"
+		}
+		set_division_template_lock = {
+			division_template = "Indian Division"
+			is_locked = no
+		}
+	}
+	if = {
+		limit = {
+			has_template = "Australian Division"
+		}
+		set_division_template_lock = {
+			division_template = "Australian Division"
+			is_locked = no
+		}
+	}
+	#SIA
+	if = {
+		limit = {
+			has_template = "Expeditionary Paratrooper Division"
+		}
+		set_division_template_lock = {
+			division_template = "Expeditionary Paratrooper Division"
+			is_locked = no
+		}
+	}
+}
+sst_design_ship = {
+	meta_effect = {
+		text = {
+			if = {
+				limit = {
+					has_global_flag = sst_destroyer_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_light }
+					}
+					set_technology = {
+						early_ship_hull_light = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_light }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_light = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_light }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_light = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_light }
+						OR = {
+							has_global_flag = sst_y4_enabled
+							AND = {
+								has_global_flag = sst_y5_enabled
+								is_r56 = no
+							}
+						}
+					}
+					set_technology = {
+						advanced_ship_hull_light = 1
+					}
+				}
+				if = {
+					limit = {
+						is_r56 = yes
+			[r56only]	NOT = { has_tech = modern_ship_hull_light }
+						has_global_flag = sst_y5_enabled
+					}
+					set_technology = {
+			[r56only]	modern_ship_hull_light = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_destroyer_design_[EQ_LEVEL]
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Destroyer [EQ_LEVEL]"
+						type = ship_hull_light_[EQ_LEVEL]
+						modules = {	#Gabianno Class
+							fixed_ship_battery_slot = ship_light_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_2
+							fixed_ship_fire_control_system_slot = ship_sonar_2
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = light_ship_engine_1
+							fixed_ship_torpedo_slot = ship_torpedo_1
+							mid_1_custom_slot = ship_depth_charge_2
+							rear_1_custom_slot = ship_depth_charge_2
+							#front_1_custom_slot = ship_light_battery_2
+						}
+					}
+					set_country_flag = toolpack_has_destroyer_design_[EQ_LEVEL]
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = sst_lc_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_cruiser }
+					}
+					set_technology = {
+						early_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_cruiser }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_cruiser }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_cruiser }
+						OR = {
+							has_global_flag = sst_y4_enabled
+							AND = {
+								has_global_flag = sst_y5_enabled
+								is_r56 = no
+							}
+						}
+					}
+					set_technology = {
+						advanced_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						is_r56 = yes
+			[r56only]	NOT = { has_tech = modern_ship_hull_cruiser }
+						has_global_flag = sst_y5_enabled
+					}
+					set_technology = {
+			[r56only]	modern_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_lcruiser_design_[EQ_LEVEL]
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Light Cruiser [EQ_LEVEL]"
+						type = ship_hull_cruiser_[EQ_LEVEL]
+						modules = {	#from British AI
+							fixed_ship_battery_slot = ship_light_medium_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_1
+							fixed_ship_armor_slot = ship_armor_cruiser_1
+							mid_1_custom_slot = ship_torpedo_1
+							mid_2_custom_slot = empty
+							rear_1_custom_slot = empty
+						}
+					}
+					set_country_flag = toolpack_has_lcruiser_design_[EQ_LEVEL]
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = sst_hc_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_cruiser }
+					}
+					set_technology = {
+						early_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_cruiser }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_cruiser }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_cruiser }
+						OR = {
+							has_global_flag = sst_y4_enabled
+							AND = {
+								has_global_flag = sst_y5_enabled
+								is_r56 = no
+							}
+						}
+					}
+					set_technology = {
+						advanced_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						is_r56 = yes
+			[r56only]	NOT = { has_tech = modern_ship_hull_cruiser }
+						has_global_flag = sst_y5_enabled
+					}
+					set_technology = {
+			[r56only]	modern_ship_hull_cruiser = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_hcruiser_design_[EQ_LEVEL]
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Heavy Cruiser [EQ_LEVEL]"
+						type = ship_hull_cruiser_[EQ_LEVEL]
+						modules = {
+							fixed_ship_battery_slot = ship_medium_battery_1	#should turn it into heavy
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = cruiser_ship_engine_1
+							fixed_ship_armor_slot = ship_armor_cruiser_1
+							fixed_ship_secondaries_slot = empty
+							mid_1_custom_slot = ship_torpedo_1
+							mid_2_custom_slot = ship_medium_battery_1
+							rear_1_custom_slot = ship_mine_layer_1
+						}
+					}
+					set_country_flag = toolpack_has_hcruiser_design_[EQ_LEVEL]
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = sst_bc_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_heavy }
+					}
+					set_technology = {
+						early_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_heavy }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_heavy }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_heavy }
+						has_global_flag = sst_y4_enabled
+					}
+					set_technology = {
+						advanced_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						has_dlc = "Gotterdammerung"
+						has_global_flag = sst_y5_enabled
+					}
+					if = {
+						limit = {
+							NOT = { is_special_project_completed = sp:sp_naval_modern_battleship }
+						}
+						complete_special_project = sp:sp_naval_modern_battleship
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = toolpack_has_battlecruiser_design_modern
+							}
+						}
+						create_equipment_variant = {
+							name = "Toolpack Modern Battlecruiser"
+							type = ship_hull_heavy_modern
+							modules = { #From Salami's class
+								fixed_ship_battery_slot = ship_heavy_battery_2
+								fixed_ship_anti_air_slot = ship_anti_air_1 
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = heavy_ship_engine_2 
+								fixed_ship_secondaries_slot = ship_secondaries_2
+								fixed_ship_armor_slot = ship_armor_bc_2 
+								front_1_custom_slot = ship_anti_air_1
+								mid_1_custom_slot = ship_secondaries_2
+								mid_2_custom_slot = empty
+								rear_1_custom_slot = ship_heavy_battery_2 
+							}
+						}
+						set_country_flag = toolpack_has_battlecruiser_design_modern
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_bcruiser_design_[EQ_LEVEL]
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Battlecruiser [EQ_LEVEL]"
+						type = ship_hull_heavy_[EQ_LEVEL]
+						modules = { #From Salami's class
+							fixed_ship_battery_slot = ship_heavy_battery_2
+							fixed_ship_anti_air_slot = ship_anti_air_1 
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = heavy_ship_engine_2 
+							fixed_ship_secondaries_slot = ship_secondaries_2
+							fixed_ship_armor_slot = ship_armor_bc_2 
+							front_1_custom_slot = ship_anti_air_1
+							mid_1_custom_slot = ship_secondaries_2
+							mid_2_custom_slot = empty
+							rear_1_custom_slot = ship_heavy_battery_2 
+						}
+					}
+					set_country_flag = toolpack_has_bcruiser_design_[EQ_LEVEL]
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = sst_bs_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_heavy }
+					}
+					set_technology = {
+						early_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_heavy }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_heavy }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_heavy }
+						has_global_flag = sst_y4_enabled
+					}
+					set_technology = {
+						advanced_ship_hull_heavy = 1
+					}
+				}
+				if = {
+					limit = {
+						has_dlc = "Gotterdammerung"
+						has_global_flag = sst_y5_enabled
+					}
+					if = {
+						limit = {
+							NOT = { is_special_project_completed = sp:sp_naval_modern_battleship }
+						}
+						complete_special_project = sp:sp_naval_modern_battleship
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = toolpack_has_battleship_design_modern
+							}
+						}
+						create_equipment_variant = {
+							name = "Toolpack Modern Battleship"
+							type = ship_hull_heavy_modern
+							modules = { #random Greek battleship, with some edits
+								fixed_ship_battery_slot = ship_heavy_battery_1
+								fixed_ship_anti_air_slot = ship_anti_air_1 
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = heavy_ship_engine_1 
+								fixed_ship_secondaries_slot = ship_secondaries_1
+								fixed_ship_armor_slot = ship_armor_bb_1
+								front_1_custom_slot = ship_anti_air_1
+								mid_1_custom_slot = ship_secondaries_1 
+								mid_2_custom_slot = empty
+								rear_1_custom_slot = empty
+							} 
+						}
+						set_country_flag = toolpack_has_battleship_design_modern
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_battleship_design_[EQ_LEVEL]
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Battleship [EQ_LEVEL]"
+						type = ship_hull_heavy_[EQ_LEVEL]
+						modules = { #random Greek battleship, with some edits
+							fixed_ship_battery_slot = ship_heavy_battery_1
+							fixed_ship_anti_air_slot = ship_anti_air_1 
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = heavy_ship_engine_1 
+							fixed_ship_secondaries_slot = ship_secondaries_1
+							fixed_ship_armor_slot = ship_armor_bb_1
+							front_1_custom_slot = ship_anti_air_1
+							mid_1_custom_slot = ship_secondaries_1 
+							mid_2_custom_slot = empty
+							rear_1_custom_slot = empty
+						}
+					}
+					set_country_flag = toolpack_has_battleship_design_[EQ_LEVEL]
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = sst_carrier_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_carrier }
+					}
+					set_technology = {
+						early_ship_hull_carrier = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_carrier }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_carrier = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_carrier }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_carrier = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_carrier }
+						has_global_flag = sst_y4_enabled
+					}
+					set_technology = {
+						advanced_ship_hull_carrier = 1
+					}
+				}
+				if = {
+					limit = {
+						has_dlc = "Gotterdammerung"
+						has_global_flag = sst_y5_enabled
+						NOT = { is_special_project_completed = sp:sp_naval_modern_carrier }
+					}
+					complete_special_project = sp:sp_naval_modern_carrier
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_dlc = "Gotterdammerung"
+						}
+						is_r56 = yes
+			[r56only]	NOT = { has_tech = modern_ship_hull_carrier }
+						has_global_flag = sst_y5_enabled
+					}
+					set_technology = {
+			[r56only]	modern_ship_hull_carrier = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_carrier_design_[EQ_LEVEL]
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Carrier [EQ_LEVEL]"
+						type = [CARRIER_HULL]
+						modules = { #Joffre class
+							fixed_ship_deck_slot_1 = ship_deck_space
+							fixed_ship_deck_slot_2 = ship_deck_space
+							fixed_ship_anti_air_slot = ship_anti_air_1
+							fixed_ship_radar_slot = empty
+							fixed_ship_engine_slot = carrier_ship_engine_2
+							fixed_ship_secondaries_slot = dp_ship_secondaries_2
+							front_1_custom_slot = empty
+						}
+					}
+					set_country_flag = toolpack_has_carrier_design_[EQ_LEVEL]
+				}
+			}
+			if = {
+				limit = {
+					has_global_flag = sst_sub_enabled
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = early_ship_hull_submarine }
+					}
+					set_technology = {
+						early_ship_hull_submarine = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = basic_ship_hull_submarine }
+						has_global_flag = sst_y2_enabled
+					}
+					set_technology = {
+						basic_ship_hull_submarine = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = improved_ship_hull_submarine }
+						has_global_flag = sst_y3_enabled
+					}
+					set_technology = {
+						improved_ship_hull_submarine = 1
+					}
+				}
+				if = {
+					limit = {
+						NOT = { has_tech = advanced_ship_hull_submarine }
+						has_global_flag = sst_y4_enabled
+					}
+					set_technology = {
+						advanced_ship_hull_submarine = 1
+					}
+				}
+				if = {
+					limit = {
+						has_dlc = "Gotterdammerung"
+						has_global_flag = sst_y5_enabled
+					}
+					if = {
+						limit = {
+							NOT = { is_special_project_completed = sp:sp_naval_nuclear_submarine }
+						}
+						complete_special_project = sp:sp_naval_nuclear_submarine
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_country_flag = toolpack_has_submarine_design_5
+							}
+						}
+						create_equipment_variant = {
+							name = "Toolpack Submarine 5"
+							type = ship_hull_nuclear_submarine
+							modules = {
+								#fixed_ship_engine_slot = sub_ship_nuclear_engine_1	#automatic
+								fixed_ship_torpedo_slot = ship_torpedo_sub_nuclear
+								rear_1_custom_slot = slbm_launcher	#sub_missile_launcher
+							}
+						}
+						set_country_flag = toolpack_has_submarine_design_5
+					}
+				}
+				else_if = {
+					limit = {
+						NOT = {
+							has_country_flag = toolpack_has_submarine_design_[EQ_LEVEL]
+						}
+					}
+					if = {
+						limit = {
+							is_r56 = yes
+				[r56only]	NOT = { has_tech = modern_ship_hull_submarine }
+							has_global_flag = sst_y5_enabled
+						}
+						set_technology = {
+				[r56only]	modern_ship_hull_submarine = 1
+						}
+					}
+					create_equipment_variant = {
+						name = "Toolpack Submarine [EQ_LEVEL]"
+						type = ship_hull_submarine_[EQ_LEVEL]
+						modules = {	#taken from submarine_early
+							fixed_ship_engine_slot = sub_ship_engine_1
+							fixed_ship_torpedo_slot = ship_torpedo_sub_1
+							rear_1_custom_slot = empty
+						}
+					}
+					set_country_flag = toolpack_has_submarine_design_[EQ_LEVEL]
+				}
+			}
+		}
+		EQ_LEVEL = "[This.GetSSTShipTier]"
+		CARRIER_HULL = "[This.GetSSTCarrierTier]"	#Carriers dont start at 1 for MTG owners
+	}
 }
 sst_spawn_ship = {
 	meta_effect = {
+		debug = yes
 		text = {
 			if = {	#Non-MTG
 				limit = {
@@ -3186,6 +4152,7 @@ sst_spawn_ship = {
 							OR = {
 								has_global_flag = sst_y3_enabled
 								has_global_flag = sst_y4_enabled
+								has_global_flag = sst_y5_enabled
 							}
 						}
 						set_technology = {
@@ -3197,6 +4164,7 @@ sst_spawn_ship = {
 							OR = {
 								has_global_flag = sst_y3_enabled
 								has_global_flag = sst_y4_enabled
+								has_global_flag = sst_y5_enabled
 							}
 						}
 						if = {
@@ -3468,10 +4436,26 @@ sst_spawn_ship = {
 					if = {
 						limit = {
 							NOT = { has_tech = advanced_ship_hull_light }
-							has_global_flag = sst_y4_enabled
+							OR = {
+								has_global_flag = sst_y4_enabled
+								AND = {
+									has_global_flag = sst_y5_enabled
+									is_r56 = no
+								}
+							}
 						}
 						set_technology = {
 							advanced_ship_hull_light = 1
+						}
+					}
+					if = {
+						limit = {
+							is_r56 = yes
+				[r56only]	NOT = { has_tech = modern_ship_hull_light }
+							has_global_flag = sst_y5_enabled
+						}
+						set_technology = {
+				[r56only]	modern_ship_hull_light = 1
 						}
 					}
 					if = {
@@ -3535,10 +4519,26 @@ sst_spawn_ship = {
 					if = {
 						limit = {
 							NOT = { has_tech = advanced_ship_hull_cruiser }
-							has_global_flag = sst_y4_enabled
+							OR = {
+								has_global_flag = sst_y4_enabled
+								AND = {
+									has_global_flag = sst_y5_enabled
+									is_r56 = no
+								}
+							}
 						}
 						set_technology = {
 							advanced_ship_hull_cruiser = 1
+						}
+					}
+					if = {
+						limit = {
+							is_r56 = yes
+				[r56only]	NOT = { has_tech = modern_ship_hull_cruiser }
+							has_global_flag = sst_y5_enabled
+						}
+						set_technology = {
+				[r56only]	modern_ship_hull_cruiser = 1
 						}
 					}
 					if = {
@@ -3602,10 +4602,26 @@ sst_spawn_ship = {
 					if = {
 						limit = {
 							NOT = { has_tech = advanced_ship_hull_cruiser }
-							has_global_flag = sst_y4_enabled
+							OR = {
+								has_global_flag = sst_y4_enabled
+								AND = {
+									has_global_flag = sst_y5_enabled
+									is_r56 = no
+								}
+							}
 						}
 						set_technology = {
 							advanced_ship_hull_cruiser = 1
+						}
+					}
+					if = {
+						limit = {
+							is_r56 = yes
+				[r56only]	NOT = { has_tech = modern_ship_hull_cruiser }
+							has_global_flag = sst_y5_enabled
+						}
+						set_technology = {
+				[r56only]	modern_ship_hull_cruiser = 1
 						}
 					}
 					if = {
@@ -3678,32 +4694,85 @@ sst_spawn_ship = {
 					}
 					if = {
 						limit = {
-							NOT = {
-								has_country_flag = toolpack_has_bcruiser_design_[EQ_LEVEL]
-							}
+							has_dlc = "Gotterdammerung"
+							has_global_flag = sst_y5_enabled
 						}
-						create_equipment_variant = {
-							name = "Toolpack Battlecruiser [EQ_LEVEL]"
-							type = ship_hull_heavy_[EQ_LEVEL]
-							modules = { #From Salami's class
-								fixed_ship_battery_slot = ship_heavy_battery_2
-								fixed_ship_anti_air_slot = ship_anti_air_1 
-								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
-								fixed_ship_radar_slot = empty
-								fixed_ship_engine_slot = heavy_ship_engine_2 
-								fixed_ship_secondaries_slot = ship_secondaries_2
-								fixed_ship_armor_slot = ship_armor_bc_2 
-								front_1_custom_slot = ship_anti_air_1
-								mid_1_custom_slot = ship_secondaries_2
-								mid_2_custom_slot = empty
-								rear_1_custom_slot = ship_heavy_battery_2 
+						if = {
+							limit = {
+								NOT = { is_special_project_completed = sp:sp_naval_modern_battleship }
 							}
+							complete_special_project = sp:sp_naval_modern_battleship
 						}
-						set_country_flag = toolpack_has_bcruiser_design_[EQ_LEVEL]
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = toolpack_has_battlecruiser_design_modern
+								}
+							}
+							create_equipment_variant = {
+								name = "Toolpack Modern Battlecruiser"
+								type = ship_hull_heavy_modern
+								modules = { #From Salami's class
+									fixed_ship_battery_slot = ship_heavy_battery_2
+									fixed_ship_anti_air_slot = ship_anti_air_1 
+									fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+									fixed_ship_radar_slot = empty
+									fixed_ship_engine_slot = heavy_ship_engine_2 
+									fixed_ship_secondaries_slot = ship_secondaries_2
+									fixed_ship_armor_slot = ship_armor_bc_2 
+									front_1_custom_slot = ship_anti_air_1
+									mid_1_custom_slot = ship_secondaries_2
+									mid_2_custom_slot = empty
+									rear_1_custom_slot = ship_heavy_battery_2 
+								}
+							}
+							set_country_flag = toolpack_has_battlecruiser_design_modern
+						}
+						create_ship = {
+							type = ship_hull_heavy_modern
+							equipment_variant = "Toolpack Modern Battlecruiser"
+						}
 					}
-					create_ship = {
-						type = ship_hull_heavy_[EQ_LEVEL]
-						equipment_variant = "Toolpack Battlecruiser [EQ_LEVEL]"
+					else = {
+						if = {
+							limit = {
+								is_r56 = yes
+					[r56only]	NOT = { has_tech = modern_ship_hull_heavy }
+								has_global_flag = sst_y5_enabled
+							}
+							set_technology = {
+					[r56only]	modern_ship_hull_heavy = 1
+							}
+						}
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = toolpack_has_bcruiser_design_[EQ_LEVEL]
+								}
+							}
+							create_equipment_variant = {
+								name = "Toolpack Battlecruiser [EQ_LEVEL]"
+								type = ship_hull_heavy_[EQ_LEVEL]
+								modules = { #From Salami's class
+									fixed_ship_battery_slot = ship_heavy_battery_2
+									fixed_ship_anti_air_slot = ship_anti_air_1 
+									fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+									fixed_ship_radar_slot = empty
+									fixed_ship_engine_slot = heavy_ship_engine_2 
+									fixed_ship_secondaries_slot = ship_secondaries_2
+									fixed_ship_armor_slot = ship_armor_bc_2 
+									front_1_custom_slot = ship_anti_air_1
+									mid_1_custom_slot = ship_secondaries_2
+									mid_2_custom_slot = empty
+									rear_1_custom_slot = ship_heavy_battery_2 
+								}
+							}
+							set_country_flag = toolpack_has_bcruiser_design_[EQ_LEVEL]
+						}
+						create_ship = {
+							type = ship_hull_heavy_[EQ_LEVEL]
+							equipment_variant = "Toolpack Battlecruiser [EQ_LEVEL]"
+						}
 					}
 				}
 				if = {
@@ -3747,32 +4816,85 @@ sst_spawn_ship = {
 					}
 					if = {
 						limit = {
-							NOT = {
-								has_country_flag = toolpack_has_battleship_design_[EQ_LEVEL]
+							has_dlc = "Gotterdammerung"
+							has_global_flag = sst_y5_enabled
+						}
+						if = {
+							limit = {
+								NOT = { is_special_project_completed = sp:sp_naval_modern_battleship }
+							}
+							complete_special_project = sp:sp_naval_modern_battleship
+						}
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = toolpack_has_battleship_design_modern
+								}
+							}
+							create_equipment_variant = {
+								name = "Toolpack Modern Battleship"
+								type = ship_hull_heavy_modern
+								modules = { #random Greek battleship, with some edits
+									fixed_ship_battery_slot = ship_heavy_battery_1
+									fixed_ship_anti_air_slot = ship_anti_air_1 
+									fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+									fixed_ship_radar_slot = empty
+									fixed_ship_engine_slot = heavy_ship_engine_1 
+									fixed_ship_secondaries_slot = ship_secondaries_1
+									fixed_ship_armor_slot = ship_armor_bb_1
+									front_1_custom_slot = ship_anti_air_1
+									mid_1_custom_slot = ship_secondaries_1 
+									mid_2_custom_slot = empty
+									rear_1_custom_slot = empty
+								} 
+							}
+							set_country_flag = toolpack_has_battleship_design_modern
+						}
+						create_ship = {
+							type = ship_hull_heavy_modern
+							equipment_variant = "Toolpack Modern Battleship"
+						}
+					}
+					else = {
+						if = {
+							limit = {
+								is_r56 = yes
+					[r56only]	NOT = { has_tech = modern_ship_hull_heavy }
+								has_global_flag = sst_y5_enabled
+							}
+							set_technology = {
+					[r56only]	modern_ship_hull_heavy = 1
 							}
 						}
-						create_equipment_variant = {
-							name = "Toolpack Battleship [EQ_LEVEL]"
-							type = ship_hull_heavy_[EQ_LEVEL]
-							modules = { #random Greek battleship, with some edits
-								fixed_ship_battery_slot = ship_heavy_battery_1
-								fixed_ship_anti_air_slot = ship_anti_air_1 
-								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
-								fixed_ship_radar_slot = empty
-								fixed_ship_engine_slot = heavy_ship_engine_1 
-								fixed_ship_secondaries_slot = ship_secondaries_1
-								fixed_ship_armor_slot = ship_armor_bb_1
-								front_1_custom_slot = ship_anti_air_1
-								mid_1_custom_slot = ship_secondaries_1 
-								mid_2_custom_slot = empty
-								rear_1_custom_slot = empty
-							} 
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = toolpack_has_battleship_design_[EQ_LEVEL]
+								}
+							}
+							create_equipment_variant = {
+								name = "Toolpack Battleship [EQ_LEVEL]"
+								type = ship_hull_heavy_[EQ_LEVEL]
+								modules = { #random Greek battleship, with some edits
+									fixed_ship_battery_slot = ship_heavy_battery_1
+									fixed_ship_anti_air_slot = ship_anti_air_1 
+									fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+									fixed_ship_radar_slot = empty
+									fixed_ship_engine_slot = heavy_ship_engine_1 
+									fixed_ship_secondaries_slot = ship_secondaries_1
+									fixed_ship_armor_slot = ship_armor_bb_1
+									front_1_custom_slot = ship_anti_air_1
+									mid_1_custom_slot = ship_secondaries_1 
+									mid_2_custom_slot = empty
+									rear_1_custom_slot = empty
+								} 
+							}
+							set_country_flag = toolpack_has_battleship_design_[EQ_LEVEL]
 						}
-						set_country_flag = toolpack_has_battleship_design_[EQ_LEVEL]
-					}
-					create_ship = {
-						type = ship_hull_heavy_[EQ_LEVEL]
-						equipment_variant = "Toolpack Battleship [EQ_LEVEL]"
+						create_ship = {
+							type = ship_hull_heavy_[EQ_LEVEL]
+							equipment_variant = "Toolpack Battleship [EQ_LEVEL]"
+						}
 					}
 				}
 				if = {
@@ -3812,6 +4934,27 @@ sst_spawn_ship = {
 						}
 						set_technology = {
 							advanced_ship_hull_carrier = 1
+						}
+					}
+					if = {
+						limit = {
+							has_dlc = "Gotterdammerung"
+							has_global_flag = sst_y5_enabled
+							NOT = { is_special_project_completed = sp:sp_naval_modern_carrier }
+						}
+						complete_special_project = sp:sp_naval_modern_carrier
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_dlc = "Gotterdammerung"
+							}
+							is_r56 = yes
+				[r56only]	NOT = { has_tech = modern_ship_hull_carrier }
+							has_global_flag = sst_y5_enabled
+						}
+						set_technology = {
+				[r56only]	modern_ship_hull_carrier = 1
 						}
 					}
 					if = {
@@ -3881,30 +5024,76 @@ sst_spawn_ship = {
 					}
 					if = {
 						limit = {
-							NOT = {
-								has_country_flag = toolpack_has_submarine_design_[EQ_LEVEL]
-							}
+							has_dlc = "Gotterdammerung"
+							has_global_flag = sst_y5_enabled
 						}
-						create_equipment_variant = {
-							name = "Toolpack Submarine [EQ_LEVEL]"
-							type = ship_hull_submarine_[EQ_LEVEL]
-							modules = {	#taken from submarine_early
-								fixed_ship_engine_slot = sub_ship_engine_1
-								fixed_ship_torpedo_slot = ship_torpedo_sub_1
-								rear_1_custom_slot = empty
+						if = {
+							limit = {
+								NOT = { is_special_project_completed = sp:sp_naval_nuclear_submarine }
 							}
+							complete_special_project = sp:sp_naval_nuclear_submarine
 						}
-						set_country_flag = toolpack_has_submarine_design_[EQ_LEVEL]
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = toolpack_has_submarine_design_5
+								}
+							}
+							create_equipment_variant = {
+								name = "Toolpack Submarine 5"
+								type = ship_hull_nuclear_submarine
+								modules = {
+									#fixed_ship_engine_slot = sub_ship_nuclear_engine_1	#automatic
+									fixed_ship_torpedo_slot = ship_torpedo_sub_nuclear
+									rear_1_custom_slot = slbm_launcher	#sub_missile_launcher
+								}
+							}
+							set_country_flag = toolpack_has_submarine_design_5
+						}
+						create_ship = {
+							type = ship_hull_nuclear_submarine
+							equipment_variant = "Toolpack Submarine 5"
+						}
 					}
-					create_ship = {
-						type = ship_hull_submarine_[EQ_LEVEL]
-						equipment_variant = "Toolpack Submarine [EQ_LEVEL]"
+					else = {
+						if = {
+							limit = {
+								is_r56 = yes
+					[r56only]	NOT = { has_tech = modern_ship_hull_submarine }
+								has_global_flag = sst_y5_enabled
+							}
+							set_technology = {
+					[r56only]	modern_ship_hull_submarine = 1
+							}
+						}
+						if = {
+							limit = {
+								NOT = {
+									has_country_flag = toolpack_has_submarine_design_[EQ_LEVEL]
+								}
+							}
+							create_equipment_variant = {
+								name = "Toolpack Submarine [EQ_LEVEL]"
+								type = ship_hull_submarine_[EQ_LEVEL]
+								modules = {	#taken from submarine_early
+									fixed_ship_engine_slot = sub_ship_engine_1
+									fixed_ship_torpedo_slot = ship_torpedo_sub_1
+									rear_1_custom_slot = empty
+								}
+							}
+							set_country_flag = toolpack_has_submarine_design_[EQ_LEVEL]
+						}
+						create_ship = {
+							type = ship_hull_submarine_[EQ_LEVEL]
+							equipment_variant = "Toolpack Submarine [EQ_LEVEL]"
+						}
 					}
 				}
 			}
 		}
 		EQ_LEVEL = "[This.GetSSTShipTier]"
 		CARRIER_HULL = "[This.GetSSTCarrierTier]"	#Carriers dont start at 1 for MTG owners
+		r56only = "[This.GetRoadStatus]"
 	}
 }
 sst_destroy_ship = {	#edit to actually match types on cruisers

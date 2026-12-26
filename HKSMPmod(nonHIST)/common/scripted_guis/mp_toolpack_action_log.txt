@@ -1,0 +1,42 @@
+scripted_gui = {
+
+	toolpack_action_log_main_container = {
+	
+		context_type = player_context
+		
+		window_name = "toolpack_action_log_main_container"
+
+		visible = {
+			has_country_flag = show_tp_action_log
+		}
+		
+		effects = {
+			close_button_click = {
+				clr_country_flag = show_tp_action_log
+			}
+			clear_button_click = {
+				clear_array = global.toolpack_mp_action_array
+				clear_array = global.toolpack_mp_action_array_targets
+				clear_array = global.toolpack_mp_action_array_from
+				clear_array = global.toolpack_mp_action_dates
+				clear_array = global.toolpack_mp_action_count
+				clear_array = global.toolpack_mp_action_st1
+				clear_array = global.toolpack_mp_action_st2
+				clear_array = global.toolpack_mp_action_st3
+				clear_array = global.toolpack_mp_action_st4
+				clear_array = global.toolpack_mp_action_st5
+				clear_array = global.tp_mp_notif_5_list
+				clr_global_flag = toolpack_recently_written_to_log
+			}
+		}
+
+		dynamic_lists = {
+			toolpack_action_log_grid = {
+				array = global.toolpack_mp_action_array
+				index = i
+				value = v
+				entry_container = toolpack_action_log_container
+			}
+		}
+	}
+}

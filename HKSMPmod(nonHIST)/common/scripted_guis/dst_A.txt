@@ -9,7 +9,7 @@ scripted_gui = {
 		visible = {
 			ROOT = {
 				is_ai = no
-				has_country_flag = dst_A_enabled
+				has_global_flag = dst_A_enabled
 				OR = {
 					has_country_flag = tp_is_host
 					NOT = {
@@ -408,11 +408,8 @@ scripted_gui = {
 					limit = { owns_state = PREV }
 					set_country_flag = dsta_unit_deletion_target
 				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
-				}
 			}
-			dst_spawn_1_click = {
+						dst_spawn_1_click = {
 				set_variable = { dst_state_var = THIS }
 				OWNER = {
 					set_variable = { FROM.dst_state_original_owner = THIS }
@@ -435,7 +432,7 @@ scripted_gui = {
 								has_global_flag = dst_armor_enabled
 								NOT = { has_tech = gwtank }
 							}
-							set_technology = { gwtank = 1}
+							set_technology = { gwtank = 1 }
 						}
 					}
 				}
@@ -446,6 +443,10 @@ scripted_gui = {
 						}
 					}
 					var:dst_state_original_owner = {
+						set_temp_variable = { tp_id = 89 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -468,6 +469,10 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = dst_marked }
+						set_temp_variable = { tp_id = 89 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						dst_spawn_unit = yes
 					}
 				}
@@ -477,14 +482,13 @@ scripted_gui = {
 							NOT = { has_country_flag = dst_marked }
 						}
 					}
-					OWNER = { dst_spawn_unit = yes }
+					OWNER = {
+						dst_spawn_unit = yes
+					}
 				}
 				every_country = {
 					limit = { has_country_flag = dst_marked }
 					clr_country_flag = dst_marked
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			dst_spawn_5_click = {
@@ -498,6 +502,10 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = dst_marked }
+						set_temp_variable = { tp_id = 90 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -510,7 +518,7 @@ scripted_gui = {
 								has_global_flag = dst_armor_enabled
 								NOT = { has_tech = gwtank }
 							}
-							set_technology = { gwtank = 1}
+							set_technology = { gwtank = 1 }
 						}
 					}
 				}
@@ -521,6 +529,10 @@ scripted_gui = {
 						}
 					}
 					var:dst_state_original_owner = {
+						set_temp_variable = { tp_id = 90 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -565,9 +577,6 @@ scripted_gui = {
 				every_country = {
 					limit = { has_country_flag = dst_marked }
 					clr_country_flag = dst_marked
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			dst_spawn_10_click = {
@@ -581,6 +590,10 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = dst_marked }
+						set_temp_variable = { tp_id = 91 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -593,7 +606,7 @@ scripted_gui = {
 								has_global_flag = dst_armor_enabled
 								NOT = { has_tech = gwtank }
 							}
-							set_technology = { gwtank = 1}
+							set_technology = { gwtank = 1 }
 						}
 					}
 				}
@@ -604,6 +617,10 @@ scripted_gui = {
 						}
 					}
 					var:dst_state_original_owner = {
+						set_temp_variable = { tp_id = 91 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -658,9 +675,6 @@ scripted_gui = {
 				every_country = {
 					limit = { has_country_flag = dst_marked }
 					clr_country_flag = dst_marked
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 			dst_spawn_50_click = {
@@ -674,6 +688,10 @@ scripted_gui = {
 					}
 					every_country = {
 						limit = { has_country_flag = dst_marked }
+						set_temp_variable = { tp_id = 92 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -686,7 +704,11 @@ scripted_gui = {
 								has_global_flag = dst_armor_enabled
 								NOT = { has_tech = gwtank }
 							}
-							set_technology = { gwtank = 1}
+							set_technology = { gwtank = 1 }
+						}
+						for_loop_effect = {
+							end = 50
+							dst_spawn_unit = yes
 						}
 					}
 				}
@@ -697,6 +719,10 @@ scripted_gui = {
 						}
 					}
 					var:dst_state_original_owner = {
+						set_temp_variable = { tp_id = 92 }
+						set_temp_variable = { tp_target = THIS }
+						set_temp_variable = { tp_from = PREV }
+						tp_log_action = yes
 						if = {
 							limit = {
 								has_global_flag = dst_motorized_enabled
@@ -712,128 +738,16 @@ scripted_gui = {
 							set_technology = { gwtank = 1 }
 						}
 					}
-				}
-				if = {
-					limit = {
-						any_country = { has_country_flag = dst_marked }
-					}
-					every_country = {
-						limit = { has_country_flag = dst_marked }
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-						dst_spawn_unit = yes
-					}
-				}
-				if = {
-					limit = {
-						all_country = {
-							NOT = { has_country_flag = dst_marked }
+					OWNER = {
+						for_loop_effect = {
+							end = 50
+							dst_spawn_unit = yes
 						}
 					}
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
-					OWNER = { dst_spawn_unit = yes }
 				}
 				every_country = {
 					limit = { has_country_flag = dst_marked }
 					clr_country_flag = dst_marked
-				}
-				every_country={
-					news_event = { id = toolpacknews.301 days = 0}
 				}
 			}
 		}

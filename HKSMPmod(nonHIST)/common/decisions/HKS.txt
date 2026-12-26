@@ -31,30 +31,27 @@ HKS_decisions = {
 			}
 		}	
 	}
-	HKS_xp_mio = { #Опыт для КБ
-
-		icon = GFX_decision_generic_industry
-		
-		fire_only_once = yes
-		ai_will_do = {
-			factor = 0
-		}
-		
-		priority = 100
-		
-		complete_effect = {
-			army_experience = 10
-			navy_experience = 10
-			air_experience = 10
-		}	
-	}
-	HKS_add_convoy = { #спизжено by Лёхакал
+	HKS_show_log = {
+		priority = 102
+        icon = GFX_decision_eng_trade_unions_support
+		visible = { NOT = { has_global_flag = tp_is_multiplayer } }
+        complete_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = show_tp_action_log } }
+				set_country_flag = show_tp_action_log
+			}
+			else = {
+				clr_country_flag = show_tp_action_log
+			}
+        }
+    }
+	HKS_add_convoy = {
 		priority = 100
         icon = SWE_set_navy_budget
-        allowed = {
- 		}
 		visible = {
 			is_ai = no
+			has_navy_size = { size < 10 type = convoy }
+			any_controlled_state = { is_coastal = yes } 
 		}
         days_remove = 10
         cost = 0
@@ -86,26 +83,6 @@ HKS_decisions = {
 		
 		complete_effect = {
 			set_country_flag = show_industry_ranking
-		}	
-	}
-	HKS_show_change_tag_interface_decision = {
-		icon = GFX_decision_SWI_dismiss_council
-		available = {
-		}
-		visible = {
-			has_country_flag = host
-		}
-		
-		
-		fire_only_once = no
-		ai_will_do = {
-			factor = 0
-		}
-		
-		priority = 90
-		
-		complete_effect = {
-			set_country_flag = show_change_tag_gui
 		}	
 	}
 	sooo_ai_to_player = {

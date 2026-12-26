@@ -275,6 +275,10 @@ bst_move_up_section_position_1 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		add_to_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -571,6 +575,10 @@ bst_move_down_section_position_1 = {
 		}
 		subtract_from_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -871,6 +879,10 @@ bst_move_up_section_position_2 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		add_to_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -1167,6 +1179,10 @@ bst_move_down_section_position_2 = {
 		}
 		subtract_from_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -1467,6 +1483,10 @@ bst_move_up_section_position_3 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		add_to_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -1765,6 +1785,10 @@ bst_move_down_section_position_3 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -2042,6 +2066,10 @@ bst_move_up_section_position_4 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -2342,6 +2370,10 @@ bst_move_down_section_position_4 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -2638,6 +2670,10 @@ bst_move_up_section_position_5 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -2938,6 +2974,10 @@ bst_move_down_section_position_5 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -3233,6 +3273,10 @@ bst_move_up_section_position_6 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -3533,6 +3577,10 @@ bst_move_down_section_position_6 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -3829,6 +3877,10 @@ bst_move_up_section_position_7 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -4129,6 +4181,10 @@ bst_move_down_section_position_7 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -4426,6 +4482,10 @@ bst_move_up_section_position_8 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		add_to_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -4703,6 +4763,10 @@ bst_move_down_section_position_8 = {
 		}
 		subtract_from_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -5003,6 +5067,10 @@ bst_move_up_section_position_9 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		add_to_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -5301,6 +5369,10 @@ bst_move_down_section_position_9 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -5596,6 +5668,10 @@ bst_move_up_section_position_10 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -5896,6 +5972,10 @@ bst_move_down_section_position_10 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -6191,6 +6271,10 @@ bst_move_up_section_position_11 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -6491,6 +6575,10 @@ bst_move_down_section_position_11 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -6786,6 +6874,10 @@ bst_move_up_section_position_12 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -7086,6 +7178,10 @@ bst_move_down_section_position_12 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -7362,6 +7458,10 @@ bst_move_up_section_position_13 = {
 		}
 		add_to_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		add_to_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}
@@ -7662,6 +7762,10 @@ bst_move_down_section_position_13 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -7714,6 +7818,10 @@ bst_move_up_section_position_14 = {
 	}
 	subtract_from_variable = {
 		var = global.bst_position_14_3
+		value = 33
+	}
+	subtract_from_variable = {
+		var = global.bst_position_14_4
 		value = 33
 	}
 	if = {
@@ -8012,6 +8120,10 @@ bst_move_down_section_position_14 = {
 	}
 	add_to_variable = {
 		var = global.bst_position_14_3
+		value = 33
+	}
+	add_to_variable = {
+		var = global.bst_position_14_4
 		value = 33
 	}
 	if = {
@@ -8573,6 +8685,10 @@ bst_move_up_section_position_15 = {
 			var = global.bst_position_14_3
 			value = 33
 		}
+		add_to_variable = {
+			var = global.bst_position_14_4
+			value = 33
+		}
 	}
 	if = {
 		limit = {
@@ -8869,6 +8985,10 @@ bst_move_down_section_position_15 = {
 		}
 		subtract_from_variable = {
 			var = global.bst_position_14_3
+			value = 33
+		}
+		subtract_from_variable = {
+			var = global.bst_position_14_4
 			value = 33
 		}
 	}

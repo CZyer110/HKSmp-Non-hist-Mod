@@ -1,81 +1,71 @@
 on_actions = {
-    on_before_peace_conference_start = {
-        effect = {
-            # ROOT — победитель (игрок), FROM — страна, которая капитулировала
-            if = {
-                limit = {
+	on_before_peace_conference_start = {
+		effect = {
+			if = {
+				limit = {
 					has_game_rule = {
 						rule = hks_fast_conference
 						option = fast_conference_on
 					}
-					NOT = { has_global_flag = ai_event_active } # Нет такого ивента у других
-                    ROOT = {
-                        is_ai = no                          # Победитель — игрок
-                        any_war_score > 0       			# Есть вклад
+					ROOT = {
+						is_ai = no
+						any_war_score > 0
 						has_civil_war = no
-                    }
-                    FROM = {
-                        is_ai = yes                         # Капитулировавший — ИИ
-                        is_major = no                       # Минор
-                        is_subject = no                     # Не марионетка
+						NOT = { has_country_flag = ai_event_active }
+					}
+					FROM = {
+						is_ai = yes
+						is_major = no
+						is_subject = no
 						has_civil_war = no
-                        OR = {
-                            num_of_controlled_states < 6    # 5 и меньше регионов
-                            tag = ETH
-                            tag = INS
-                        }
-                    }
-                    # Против FROM воюет только ROOT (нет других значимых участников)
-                    FROM = {
-                        NOT = {
-                            any_country = {
-                                is_subject = no
-                                any_war_score > 10
-                                OR = {
-                                    AND = {
-                                        NOT = { tag = ROOT }
-                                        has_war_with = FROM
-                                    }
-                                    AND = {
-                                        NOT = { tag = FROM }
-                                        has_war_with = ROOT
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-				# Запускаем событие для игрока
-				set_global_flag = ai_event_active
-                ROOT = { 
-					save_event_target_as = boss_country 
-					every_owned_state = { set_state_flag = ai_boss_states }
+						OR = {
+							num_of_controlled_states < 6
+							tag = ETH
+							tag = INS
+						}
+						NOT = {
+							any_country = {
+								is_subject = no
+								NOT = { tag = ROOT }
+								has_war_with = FROM
+								any_war_score > 100
+							}
+						}
+					}
+				}
+				ROOT = {
+					set_country_flag = ai_event_active
 					country_event = { id = ai_capitulate.1 }
 				}
-                FROM = {
-					save_event_target_as = capitulated_country
-                    set_country_flag = ai_capitulated_country
-                    every_country = {
-                        limit = { is_subject_of = PREV }
-                        set_country_flag = ai_capitulated_country
-                    }
-                    every_state = {
-                        limit = { owner = { has_country_flag = ai_capitulated_country } }
-                        set_state_flag = ai_capitulate_states
-                    }
-                    every_country = {
-                        limit = { has_country_flag = ai_capitulated_country }
-                        white_peace = {
-                            tag = event_target:boss_country
-                            message = ai_capitulate_message
-                        }
-                    }
-                }
-            }
-        }
-    }
+				FROM = {
+					set_country_flag = ai_capitulated_to_@ROOT
+					every_country = {
+						limit = { is_subject_of = PREV }
+						set_country_flag = ai_capitulated_to_@ROOT
+					}
+					every_state = {
+						limit = { owner = { has_country_flag = ai_capitulated_to_@ROOT } }
+						set_state_flag = ai_capitulate_states_@ROOT
+					}
+					every_country = {
+						limit = { has_country_flag = ai_capitulated_to_@ROOT }
+						every_enemy_country = {
+							white_peace = {
+								tag = PREV
+								message = ai_capitulate_message
+							}
+						}
+					}
+				}
+			}
+		}
+	}
     on_startup = {
         effect = {
+			every_state = { # Сохраняем подчинение в начале игры для смены идеологии
+				limit = { has_resistance = yes }
+				set_variable = { saved_compliance_backup = compliance }
+			}
 			every_country = { # Открытие шаблонов для редактирования
 				country_lock_all_division_template = no
 				#USSR
@@ -299,13 +289,19 @@ on_actions = {
 				}
                 set_country_flag = custom_status_minor
             }
+			every_country = { # Опыт для кб
+				limit = { is_ai = no }
+				army_experience = 10
+				navy_experience = 10
+				air_experience = 10
+			}
 			random_country = {calculate_custom_statuses_effect = yes}
         }
     }
 	on_government_change = {
         effect = {
             ROOT = {
-				if = {
+				if = {  # При смене идеологии закон об оккупации также меняется
 					limit = { has_government = democratic }
 					set_occupation_law = autonomous_occupation
 				}
@@ -316,14 +312,17 @@ on_actions = {
 				else = {
 					set_occupation_law = foreign_civilian_oversight
 				}
-                every_controlled_state = {
-                    limit = { NOT = {is_core_of = ROOT} } 
-                    add_compliance = 50
-                }
+                every_controlled_state = {  # Даем подчинение при смене идеологии, равное стартовому
+					limit = {
+						NOT = { is_core_of = ROOT }
+						has_variable = saved_compliance_backup
+					}
+					set_compliance = var:saved_compliance_backup
+				}
             }
         }
     }
-    on_monthly = {
+    on_monthly = { # Расчет статуса стран каждый месяц
         effect = {
             random_country = {calculate_custom_statuses_effect = yes}
         }

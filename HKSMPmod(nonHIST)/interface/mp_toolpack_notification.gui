@@ -1,0 +1,67 @@
+guiTypes = {
+	containerWindowType = {
+		name = "toolpack_notification_window"
+		position = { x = -235 y = -700 }
+		size = { width = 230 height = 25 }
+		orientation = LOWER_RIGHT
+		moveable = yes
+		clipping = no
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_header_228x25"
+		}
+
+		instantTextBoxType = {
+			name = "header_title"
+			position = { x = 10 y = 4 }
+			font = "hoi_16mbs"
+			text = "Последние уведомления"
+			maxWidth = 185
+			maxHeight = 20
+			format = left
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "dismiss_all_notif_btn"
+			position = { x = 205 y = 1 }
+			quadTextureSprite = "GFX_closebutton_small"
+			pdx_tooltip = dismiss_single_notif_btn_tooltip
+			clicksound = click_close
+			scale = 0.9
+		}
+
+		gridBoxType = {
+			name = "tp_notifications_grid"
+			position = { x = 0 y = 22 }
+			size = { width = 230 height = 500 }
+			slotsize = { width = 230 height = 53 }
+			max_slots_horizontal = 1
+			format = "UPPER_LEFT"
+		}
+	}
+
+	containerWindowType = {
+		name = "tp_notification_entry"
+		position = { x = 0 y = 0 }
+		size = { width = 230 height = 57 }
+
+		background = {
+			name = "entry_bg"
+			quadTextureSprite = "GFX_mini_tooltip"
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "notification_text"
+			position = { x = 8 y = 5 }
+			font = "hoi_16mbs"
+			text = "[TOOLPACK_MP_LOG_MESSAGE]"
+			maxWidth = 214
+			maxHeight = 38
+			format = left
+			alwaystransparent = yes
+		}
+	}
+}

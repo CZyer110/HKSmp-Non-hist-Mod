@@ -1,4 +1,7 @@
 ﻿l_russian:
+  WarExhaustionMechanicLoc: "Прогресс капитуляции"
+  WarExhaustionMechanicLoc2: "Усталость от войны"
+
   PROPOSE_CEASEFIRE_TITLE: "Предложить мирный договор"
   PROPOSE_CEASEFIRE_ACTION_DESC: "Мы можем предложить прекратить военные действия."
   PROPOSE_CEASEFIRE_DEFENSIVE_TITLE: "Предложить мирный договор"

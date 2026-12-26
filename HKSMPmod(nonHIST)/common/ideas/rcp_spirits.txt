@@ -19,7 +19,7 @@ ideas = {
 				neutrality_drift = 0.1
 			}
 		}
-		king = {
+		rcp_king = {
 			allowed = {
 				always = no
 			}

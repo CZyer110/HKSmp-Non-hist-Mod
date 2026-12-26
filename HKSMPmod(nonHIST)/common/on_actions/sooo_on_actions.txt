@@ -82,8 +82,6 @@ on_actions = {
 						OR = {
 							#tag = LIB
 							tag = TIB
-							tag = NEP
-							tag = BHU
 							tag = GUA
 							tag = ELS
 							tag = HON
@@ -192,6 +190,17 @@ on_actions = {
 							limit = { is_core_of = BRM }
 							set_compliance = 30
 						}
+					}
+					TIB = {
+						if = { 
+							limit = { BHU = { exists = yes } }
+							annex_country = { target = BHU }
+						}
+						if = { 
+							limit = { NEP = { exists = yes } }
+							annex_country = { target = NEP }
+						}
+						every_owned_state = { add_core_of = PREV }
 					}
 					AST = {
 						if = { 
