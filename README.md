@@ -45,7 +45,7 @@ CZyer founded and owns the HKSmp community and publishes the mod. Steam Workshop
 
 ## Copyright and permissions
 
-© 2025–2026 HKSmp contributors. All rights reserved in their respective original contributions, subject to applicable law and permissions.
+© 2025–2027 HKSmp contributors. All rights reserved in their respective original contributions, subject to applicable law and permissions.
 
 The [HKS Proprietary Mod License (HKS-PML v1.0)](LICENSE.txt) is in effect for the authorized original contributions of CZyer, Kupina and Chaplygin. Coverage depends on the necessary rightsholder authorizations for each contribution. The [third-party notices](<HKSMPmod(nonHIST)/THIRD_PARTY_NOTICES.txt>) identify external material, including Toolpack and Horst Tool, and describe how those rights are handled. Hearts of Iron IV is a Paradox Interactive game. “Official” refers to the HKSmp community project and its authorized releases. HKSmp is independent of Valve and Paradox Interactive.
 
